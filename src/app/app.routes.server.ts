@@ -18,10 +18,5 @@ export const serverRoutes: ServerRoute[] = [
   {
     path: 'insights/:category/:slug',
     renderMode: RenderMode.Server
-  },
-  // fallback
-  {
-    path: '**',
-    renderMode: RenderMode.Server
   }
 ];
