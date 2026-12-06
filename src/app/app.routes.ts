@@ -23,9 +23,5 @@ export const routes: Routes = [
     loadComponent: () =>
       import('@pages/blog/common/article-details/article-details').then(m => m.ArticleDetails),
     // Title set dynamically via Angular Title service inside the component
-  },
-  {
-    path: '**',
-    redirectTo: '',
-  },
+  }
 ];
