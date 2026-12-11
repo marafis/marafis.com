@@ -101,6 +101,14 @@
   z-index: 50;
 }
 
+.language-notice {
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--gold-line);
+  color: var(--white-dim);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
 .filter-inner {
   max-width: 1280px;
   margin: 0 auto;

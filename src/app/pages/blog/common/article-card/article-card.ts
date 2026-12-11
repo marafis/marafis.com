@@ -3,6 +3,7 @@ import {DatePipe} from "@angular/common";
 import {Article} from '@shared/models/Content.model';
 import {Router, RouterLink} from '@angular/router';
 import {TranslatePipe} from '@ngx-translate/core';
+import {ContentService} from '@core/services/content.service';
 
 @Component({
   selector: 'mrf-article-card',
@@ -13,6 +14,7 @@ import {TranslatePipe} from '@ngx-translate/core';
 })
 export class ArticleCard {
   private router = inject(Router);
+  protected readonly content = inject(ContentService);
 
   @Input() article!: Article | null;
 

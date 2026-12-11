@@ -1,0 +1,91 @@
+<form class="form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+  <div class="form__row">
+    <div class="field">
+      <label for="contact-name">{{ 'contact.form.name' | translate }}</label>
+      <input
+        id="contact-name"
+        type="text"
+        formControlName="name"
+        autocomplete="name"
+        [attr.aria-invalid]="showError('name')"
+        [attr.aria-describedby]="showError('name') ? 'error-name' : null" />
+      @if (showError('name')) {
+        <p class="field__error" id="error-name">
+          {{ 'contact.form.errors.name' | translate }}
+        </p>
+      }
+    </div>
+
+    <div class="field">
+      <label for="contact-email">{{ 'contact.form.email' | translate }}</label>
+      <input
+        id="contact-email"
+        type="email"
+        formControlName="email"
+        autocomplete="email"
+        [attr.aria-invalid]="showError('email')"
+        [attr.aria-describedby]="showError('email') ? 'error-email' : null" />
+      @if (showError('email')) {
+        <p class="field__error" id="error-email">
+          {{ 'contact.form.errors.email' | translate }}
+        </p>
+      }
+    </div>
+  </div>
+
+  <div class="form__row">
+    <div class="field">
+      <label for="contact-company">{{ 'contact.form.company' | translate }}</label>
+      <input
+        id="contact-company"
+        type="text"
+        formControlName="company"
+        autocomplete="organization" />
+    </div>
+
+    <div class="field">
+      <label for="contact-service">{{ 'contact.form.service' | translate }}</label>
+      <select id="contact-service" formControlName="service">
+        <option value="unsure">{{ 'contact.form.serviceUnsure' | translate }}</option>
+        @for (service of services; track service.slug) {
+          <option [value]="service.slug">{{ service.nameKey | translate }}</option>
+        }
+      </select>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="contact-message">{{ 'contact.form.message' | translate }}</label>
+    <textarea
+      id="contact-message"
+      rows="6"
+      formControlName="message"
+      [attr.aria-invalid]="showError('message')"
+      [attr.aria-describedby]="showError('message') ? 'error-message' : 'message-hint'"></textarea>
+    @if (showError('message')) {
+      <p class="field__error" id="error-message">
+        {{ 'contact.form.errors.message' | translate }}
+      </p>
+    } @else {
+      <p class="field__hint" id="message-hint">{{ 'contact.form.hint' | translate }}</p>
+    }
+  </div>
+
+  <div class="form__actions">
+    <button type="submit" class="btn-primary" [disabled]="state() === 'sending'">
+      {{ 'contact.form.submit' | translate }}
+    </button>
+    <a class="form__fallback" href="mailto:hello@marafis.com">
+      {{ 'contact.form.emailFallback' | translate }}
+    </a>
+  </div>
+
+  <p class="form__status" role="status" aria-live="polite">
+    @switch (state()) {
+      @case ('sending') { {{ 'contact.form.statusSending' | translate }} }
+      @case ('sent') { {{ 'contact.form.statusSent' | translate }} }
+      @case ('mailto') { {{ 'contact.form.statusMailto' | translate }} }
+      @case ('error') { {{ 'contact.form.statusError' | translate }} }
+    }
+  </p>
+</form>

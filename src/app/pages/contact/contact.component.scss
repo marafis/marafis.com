@@ -1,0 +1,153 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.contact {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+  background: $black-2;
+}
+
+.contact__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 5rem;
+  align-items: start;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+// ── CHANNELS ─────────────────────────────────────────────────────────
+.channel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 0.5px solid $gold-line;
+
+  > li {
+    border-bottom: 0.5px solid $gold-line;
+  }
+}
+
+.channel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.5rem 0;
+  position: relative;
+  transition: padding-left $transition-base;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 0;
+    height: 0.5px;
+    background: $gold;
+    transition: width 0.35s;
+  }
+
+  &:hover {
+    padding-left: 0.75rem;
+
+    &::before {
+      width: 20px;
+    }
+
+    .channel__value {
+      color: $gold-light;
+    }
+  }
+}
+
+.channel__label {
+  font-family: $font-sans;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: $gold;
+}
+
+.channel__value {
+  font-family: $font-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: $white;
+  word-break: break-word;
+  transition: color $transition-base;
+}
+
+.channel__note {
+  font-family: $font-sans;
+  font-size: 0.76rem;
+  font-weight: 300;
+  color: $white-dim;
+  line-height: 1.7;
+}
+
+// ── NEXT STEPS ───────────────────────────────────────────────────────
+.contact__next-title {
+  margin: 2.5rem 0 0;
+  font-family: $font-sans;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $gold;
+}
+
+.next-list {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.next-step {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 0.5px solid $gold-line;
+
+  @include responsive($bp-mobile) {
+    grid-template-columns: 1.75rem 1fr;
+  }
+}
+
+.next-step__num {
+  font-family: $font-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  color: $gold;
+  padding-top: 0.25rem;
+}
+
+.next-step__title {
+  font-family: $font-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: $white;
+  margin: 0 0 0.3rem;
+}
+
+.next-step__body {
+  @include body-text;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.contact__note {
+  @include label-text;
+  display: block;
+  margin-top: 1.75rem;
+  letter-spacing: 0.16em;
+  line-height: 1.8;
+  color: $white-dim;
+  font-weight: 500;
+}

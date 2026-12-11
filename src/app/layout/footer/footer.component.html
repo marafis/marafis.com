@@ -4,40 +4,40 @@
 
       <!-- Brand -->
       <div class="footer-brand">
-        <a routerLink="/" class="nav-logo">
+        <a [routerLink]="localeRouting.equivalentUrl('/', localeRouting.currentLocale())" class="nav-logo">
           <span class="logo-mark">MARAFIS</span>
-          <span class="logo-sub">{{ 'nav.technology-consultancy' | translate}}</span>
+          <span class="logo-sub">{{ 'nav.brand-tagline' | translate}}</span>
         </a>
         <p>{{ 'footer.footer-brand' | translate }}</p>
       </div>
 
       <!-- Services -->
-      <div>
-        <div class="footer-col-title">{{ 'nav.services' | translate }}</div>
+      <nav aria-labelledby="footer-services-title">
+        <h2 id="footer-services-title" class="footer-col-title">{{ 'nav.services' | translate }}</h2>
         <ul class="footer-links">
           @for (item of content.footerServices; track item.label) {
             <li>
-              <a [routerLink]="['/']" [fragment]="item.fragment">{{ item.label }}</a>
+              <a [routerLink]="localeRouting.equivalentUrl(item.route, localeRouting.currentLocale())">{{ item.label | translate }}</a>
             </li>
           }
         </ul>
-      </div>
+      </nav>
 
       <!-- Company -->
-      <div>
-        <div class="footer-col-title">{{ 'footer.company' | translate }}</div>
+      <nav aria-labelledby="footer-company-title">
+        <h2 id="footer-company-title" class="footer-col-title">{{ 'footer.company' | translate }}</h2>
         <ul class="footer-links">
           @for (item of content.footerCompany; track item.label) {
             <li>
-              <a [routerLink]="['/']" [fragment]="item.fragment">{{ item.label | translate }}</a>
+              <a [routerLink]="localeRouting.equivalentUrl(item.route, localeRouting.currentLocale())">{{ item.label | translate }}</a>
             </li>
           }
         </ul>
-      </div>
+      </nav>
 
       <!-- Connect -->
-      <div>
-        <div class="footer-col-title">{{'footer.contact-us' | translate}}</div>
+      <div class="footer-contact">
+        <h2 class="footer-col-title">{{ 'footer.contact-us' | translate }}</h2>
         <ul class="footer-links">
           <li><a href="mailto:hello@marafis.com">hello&#64;marafis.com</a></li>
           <li><a href="https://marafis.com" target="_blank" rel="noopener">www.marafis.com</a></li>

@@ -68,7 +68,7 @@
 
         <div class="cta-actions">
           <a href="mailto:hello@marafis.com" class="btn-primary">{{ 'sections.cta.send' | translate}}</a>
-          <a [routerLink]="['/']" fragment="services" class="btn-secondary">{{ 'sections.cta.services' | translate}}</a>
+          <a [routerLink]="localeRouting.equivalentUrl('/services', localeRouting.currentLocale())" class="btn-secondary">{{ 'sections.cta.services' | translate}}</a>
         </div>
       </div>
 

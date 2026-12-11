@@ -1,17 +1,14 @@
-import {ApplicationConfig, provideZoneChangeDetection} from '@angular/core';
+import {ApplicationConfig, inject, provideAppInitializer, provideZoneChangeDetection, REQUEST} from '@angular/core';
+import {DOCUMENT} from '@angular/common';
 import { provideRouter, withViewTransitions, withInMemoryScrolling } from '@angular/router';
 
 import { routes } from './app.routes';
 import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
-import { strapiInterceptor } from '@core/interceptors/strapi.interceptor';
-import {provideHttpClient, withFetch, withInterceptors} from '@angular/common/http';
+import {provideHttpClient, withFetch} from '@angular/common/http';
 import {provideTranslateService} from '@ngx-translate/core';
 import {provideTranslateHttpLoader} from '@ngx-translate/http-loader';
-
-// Directly check localStorage BEFORE configuring the service
-const savedLanguage = typeof window !== 'undefined'
-  ? localStorage.getItem('marafis-lang') || 'en'
-  : 'en';
+import {firstValueFrom} from 'rxjs';
+import {LocaleRoutingService} from '@core/services/locale-routing.service';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -25,12 +22,22 @@ export const appConfig: ApplicationConfig = {
       })
     ),
     provideClientHydration(withEventReplay()),
+    provideAppInitializer(() => {
+      const localeRouting = inject(LocaleRoutingService);
+      const request = inject(REQUEST, {optional: true});
+      const document = inject(DOCUMENT);
+      const initialUrl = request?.url ?? document.defaultView?.location.pathname ?? '/';
+      return firstValueFrom(
+        localeRouting.activate(localeRouting.localeFromUrl(initialUrl)),
+      );
+    }),
+    // Strapi authentication is intentionally NOT registered here. A CMS token
+    // must never be reachable from the browser bundle; CMS access belongs
+    // server-side (SSR only) when publishing returns.
     provideHttpClient(
-      withFetch(),
-      withInterceptors([strapiInterceptor])
+      withFetch()
     ),
     provideTranslateService({
-      lang: savedLanguage,
       fallbackLang: 'en',
       // This automatically sets up the default /assets/i18n/*.json loader
       loader: provideTranslateHttpLoader()

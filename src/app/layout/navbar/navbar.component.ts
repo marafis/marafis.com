@@ -1,37 +1,51 @@
-import {Component, inject, PLATFORM_ID, signal} from '@angular/core';
-import {AsyncPipe, isPlatformBrowser} from '@angular/common';
-import { RouterLink }          from '@angular/router';
+import {Component, ElementRef, HostListener, inject, signal, ViewChild} from '@angular/core';
+import {AsyncPipe} from '@angular/common';
+import { Router, RouterLink, RouterLinkActive } from '@angular/router';
 import { ScrollService }        from '@core/services/scroll.service';
 import { ContentService }      from '@core/services/content.service';
-import {TranslatePipe, TranslateService} from '@ngx-translate/core';
+import { LocaleRoutingService, MarafisLocale } from '@core/services/locale-routing.service';
+import {TranslatePipe} from '@ngx-translate/core';
 
 @Component({
   selector: 'mrf-navbar',
   standalone: true,
-  imports: [AsyncPipe, RouterLink, TranslatePipe],
+  imports: [AsyncPipe, RouterLink, RouterLinkActive, TranslatePipe],
   templateUrl: './navbar.component.html',
   styleUrls: ['./navbar.component.scss'],
 })
 export class NavbarComponent {
-  private readonly translate = inject(TranslateService);
+  private readonly router = inject(Router);
+  @ViewChild('menuToggle') private menuToggle?: ElementRef<HTMLButtonElement>;
+
   protected readonly scroll   = inject(ScrollService);
   protected readonly content  = inject(ContentService);
+  protected readonly localeRouting = inject(LocaleRoutingService);
+  protected readonly currentLanguage = this.localeRouting.currentLocale;
+  protected readonly menuOpen = signal(false);
 
-  private readonly platformId = inject(PLATFORM_ID);
-  protected currentLanguage = signal(this.getInitialLanguage());
-
-  private getInitialLanguage(): string {
-    if (isPlatformBrowser(this.platformId)) {
-      return localStorage.getItem('marafis-lang') || this.translate.getCurrentLang() || 'en';
-    }
-    return 'en';
+  toggleMenu(): void {
+    this.menuOpen.update(open => !open);
   }
 
-  switchLanguage(lang: string): void {
-    this.translate.use(lang);
-    if (isPlatformBrowser(this.platformId)) {
-      localStorage.setItem('marafis-lang', lang);
+  closeMenu(): void {
+    this.menuOpen.set(false);
+  }
+
+  @HostListener('document:keydown', ['$event'])
+  onDocumentKeydown(event: KeyboardEvent): void {
+    if (event.key !== 'Escape' || !this.menuOpen()) {
+      return;
     }
-    this.currentLanguage.set(lang);
+
+    event.preventDefault();
+    this.closeMenu();
+    this.menuToggle?.nativeElement.focus();
+  }
+
+  switchLanguage(locale: MarafisLocale): void {
+    this.closeMenu();
+    void this.router.navigateByUrl(
+      this.localeRouting.equivalentUrl(this.router.url, locale),
+    );
   }
 }

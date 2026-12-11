@@ -1,185 +1,1055 @@
 {
   "nav": {
+    "primary": "Primaire navigatie",
     "home": "Home",
     "services": "Diensten",
-    "about": "Over Ons",
-    "approach": "Werkwijze",
+    "about": "Over ons",
+    "approach": "Aanpak",
     "industries": "Sectoren",
-    "insights": "Inzichten",
-    "engage": "Neem Contact Op",
-    "technology-consultancy": "Technologieconsultancy"
+    "how-we-work": "Werkwijze",
+    "contact": "Contact",
+    "engage": "Werk met ons",
+    "open-menu": "Menu openen",
+    "close-menu": "Menu sluiten",
+    "brand-tagline": "Praktische AI-engineering"
   },
-  "services": {
-    "label": "Onze Expertise",
-    "title": "Wat Wij Leveren",
-    "body": "Wij brengen tientallen jaren praktijkervaring in engineering en architectuur naar elke samenwerking."
+  "sections": {
+    "hero": {
+      "eyebrow": "AI-engineering consultancy",
+      "headline1": "Uw AI-engineeringpartner",
+      "headline2-part1": "Van idee tot ",
+      "headline2-part2": "productie",
+      "sub": "Marafis is een AI-engineeringconsultancy, geleid door één persoon. Wij helpen u de juiste AI-kans te vinden, de architectuur te ontwerpen, die te bouwen, in uw systemen te integreren en naar productie te brengen — en dragen daarna het eigenaarschap over.",
+      "cta1": "Bekijk diensten",
+      "cta2": "Start een gesprek",
+      "scroll": "Scroll"
+    },
+    "services": {
+      "section-label": "Onze expertise",
+      "section-title1": "Wat wij",
+      "section-title2": "leveren",
+      "section-body": "Zes disciplines, één resultaat: AI-systemen die betrouwbaar draaien binnen uw omgeving, onder uw governance, op uw data.",
+      "explore": "Ontdekken",
+      "view-all": "Alle diensten bekijken",
+      "service-item": {
+        "solution": {
+          "name": "AI-architectuur & gereedheid",
+          "description": "Triage van use-cases, doelarchitectuur en een verdedigbaar standpunt over bouwen versus inkopen — inclusief de guardrails, datagrenzen en het kostenmodel, nog vóór de eerste regel code."
+        },
+        "cloud": {
+          "name": "AI-applicatie-engineering",
+          "description": "Retrieval-assistenten, agents en copiloten die voor productie zijn gebouwd: retrievalkwaliteit, evaluatiekaders, human-in-the-loop en nauwkeurigheid die u kunt meten."
+        },
+        "microservices": {
+          "name": "Enterprise-integratie",
+          "description": "Verbind modellen met de systemen die uw bedrijf draaiende houden — events, API's en toollagen die bestaande contracten, legacy-beperkingen en beveiligingsgrenzen respecteren."
+        },
+        "digital": {
+          "name": "AI- en dataplatforms",
+          "description": "Retrieval-pipelines, vector- en relationele opslag, lineage en kwaliteitscontroles — het datafundament dat antwoorden gegrond en controleerbaar houdt."
+        },
+        "dev-ops": {
+          "name": "Cloud- en platformmodernisering",
+          "description": "Landing zones, beheersing van inferentiekosten en leveringspipelines voor modellen en services, zodat AI-workloads kunnen opschalen zonder budgetten of bedrijfsvoering te breken."
+        },
+        "ai": {
+          "name": "AI-operations in productie",
+          "description": "Evaluatiesuites, observability, guardrails en incidentgereedheid — de discipline die kwaliteit, latentie en kosten na de lancering onder controle houdt."
+        }
+      }
+    },
+    "about": {
+      "who-we-are": "Wie wij zijn",
+      "title-part1": "Een door engineers geleide",
+      "title-part2": "praktijk",
+      "title-part3": ", geen productiemachine",
+      "section-body-part1": "Marafis is een AI-engineeringconsultancy, geleid door één persoon. Wie het werk afbakent, doet het werk ook — architectuur, code, evaluatie en het gesprek met uw team.",
+      "section-body-part2": "Als een traject meer handen vraagt dan één engineer, betrekt Marafis specialisten voor de onderdelen die dat vragen, onder dezelfde verantwoordelijkheid. Er zit geen laag tussen u en het werk.",
+      "years-experience": "Jaar enterprise-engineering",
+      "projects-delivered": "Opgeleverde platforms",
+      "industry-sectors": "Bediende sectoren",
+      "cloud-platforms": "Cloudplatforms",
+      "pillar-text1-strong": "Architectuur eerst.",
+      "pillar-text1": "Modellen veranderen elk kwartaal; grenzen, contracten en datamodellering niet. Wij ontwerpen de naden voordat wij aan de prompts beginnen.",
+      "pillar-text2-strong": "Hands-on oplevering.",
+      "pillar-text2": "De engineer die de scope afspreekt, schrijft de code en draait de evaluaties — geen overdracht aan een team dat u nooit hebt ontmoet.",
+      "pillar-text3-strong": "Eerlijk over grenzen.",
+      "pillar-text3": "Als AI het verkeerde antwoord is, zeggen wij dat. Dat gesprek is veel goedkoper vóór de bouw dan erna."
+    },
+    "approach": {
+      "section-label": "Hoe wij opleveren",
+      "approach1-title1": "Zes fasen,",
+      "approach1-title2": "één lijn",
+      "section-body": "Elk traject volgt hetzelfde ritme — kort genoeg om vaart te houden, streng genoeg om productie nooit als verrassing te laten komen.",
+      "processSteps": {
+        "discovery": {
+          "title": "Kaderen",
+          "description": "Wij ondervragen de use-case, de data, de beperkingen en de economie — en bepalen samen wat werkelijk de moeite waard is om te bouwen."
+        },
+        "design": {
+          "title": "Prototype",
+          "description": "Een dunne verticale slice op uw echte data en systemen, binnen weken opgeleverd, zodat haalbaarheid en waarde bewezen zijn in plaats van aangenomen."
+        },
+        "delivery": {
+          "title": "Productieklaar maken",
+          "description": "Verstevigen: evaluatie, guardrails, observability, kosten en latentie. Het punt waarop een demonstratie een systeem wordt."
+        },
+        "evolution": {
+          "title": "Inbedden",
+          "description": "Documentatie, enablement en overdracht — of een voortgezet partnerschap als ingebedde engineeringcapaciteit."
+        },
+        "discover": {
+          "title": "Verkennen",
+          "description": "Inzicht krijgen in het bedrijfsprobleem, de betrokken systemen, de randvoorwaarden en het eigenaarschap van het resultaat."
+        },
+        "frame": {
+          "title": "Kaderen",
+          "description": "Afspreken wat succes betekent, wat buiten scope valt en welke architectuurkeuzes eerst moeten worden gemaakt."
+        },
+        "prototype": {
+          "title": "Prototypen",
+          "description": "Een dunne verticale slice bouwen op echte data en echte systemen, zodat haalbaarheid wordt aangetoond in plaats van aangenomen."
+        },
+        "productionise": {
+          "title": "Productieklaar maken",
+          "description": "Het verstevigen: evaluatie, guardrails, observeerbaarheid, kosten en faalgedrag. Hier wordt een demo een systeem."
+        },
+        "embed": {
+          "title": "Inbedden",
+          "description": "Werken binnen uw team en uw tools — samen programmeren, review en beslissingen vastgelegd waar uw engineers ze terugvinden."
+        },
+        "transfer": {
+          "title": "Overdragen",
+          "description": "Documentatie, opleiding en een bewuste overdracht, zodat het eigenaarschap bij u ligt en niet bij ons."
+        }
+      }
+    },
+    "industries": {
+      "section-label": "Sectoren die wij bedienen",
+      "industry": "Sector",
+      "expertise": "Expertise",
+      "industries-right-industries-quote": "De meest waardevolle AI-systemen zijn de minst glamoureuze: geworteld in schone data, begrensd door heldere regels en vertrouwd door de mensen die ze gebruiken.",
+      "industries-right-section-body": "Regelgeving, legacylandschappen en datagevoeligheid verschillen per sector. Wij brengen de domeinkennis om AI te ontwerpen die auditors net zo goed tevreden stelt als gebruikers bedient."
+    },
+    "cta": {
+      "title-part1": "Klaar om van",
+      "title-part2": "idee naar productie te gaan?",
+      "section-body": "Of u nu uw eerste use case kiest, een pilot verstevigt of het platform eronder moderniseert — begin met een gesprek over waar u werkelijk staat.",
+      "details": "Vertel ons het probleem, de randvoorwaarden en wat al is geprobeerd. Wij zeggen u eerlijk of wij kunnen helpen en wat de eerste stap moet zijn.",
+      "send": "Stuur een bericht",
+      "services": "Bekijk diensten"
+    },
+    "tech": {
+      "label": "Technologiestack",
+      "title": "Bewezen stacks, toegepast op AI",
+      "body": "Wij zijn pragmatisch over tooling: de platforms die u al draait, alleen uitgebreid waar AI echt iets nieuws vereist."
+    },
+    "engagement": {
+      "section-label": "Zo werken wij samen",
+      "section-title1": "Drie manieren om",
+      "section-title2": "samen te werken",
+      "section-body": "De scope volgt het probleem, niet andersom — van een gerichte adviessprint tot een engineer die is ingebed in uw team.",
+      "models": {
+        "advisory": {
+          "name": "Architectuursprint",
+          "duration": "2–4 weken",
+          "description": "Een traject met vaste scope: triage van use-cases, doelarchitectuur, delivery-roadmap en een eerlijk advies over bouwen versus inkopen."
+        },
+        "build": {
+          "name": "Bouwsprint",
+          "duration": "6–12 weken",
+          "description": "Eén productieklare capability, end-to-end opgeleverd — retrieval, integratie, evaluatie en de operationele waarborgen eromheen."
+        },
+        "embedded": {
+          "name": "Ingebedde engineering",
+          "duration": "Doorlopend",
+          "description": "Een senior engineer in uw team: architectuur, code, reviews en enablement, in het ritme van een collega in plaats van een leverancier."
+        }
+      }
+    },
+    "principles": {
+      "section-label": "Werkprincipes",
+      "section-title1": "Hoe wij",
+      "section-title2": "werken",
+      "section-body": "Een bewust kleine praktijk. Onze manier van werken is het product.",
+      "items": {
+        "evidence": {
+          "title": "Bewijs boven enthousiasme.",
+          "description": "Wat niet te evalueren is, is niet klaar. Succesmetrieken worden afgesproken voordat er iets wordt gebouwd."
+        },
+        "scope": {
+          "title": "Kleine systemen, klein gehouden.",
+          "description": "Nauwe scope, expliciete datagrenzen en componenten die vervangbaar zijn wanneer het modellandschap verschuift."
+        },
+        "transfer": {
+          "title": "Uw team, niet het onze.",
+          "description": "Kennisoverdracht is onderdeel van de oplevering. Wij laten documentatie, tests en mensen achter die het systeem kunnen draaien."
+        },
+        "honesty": {
+          "title": "Eerlijk over grenzen.",
+          "description": "Wij zeggen het wanneer AI het verkeerde antwoord is. Dat gesprek is veel goedkoper vóór de bouw dan erna."
+        }
+      }
+    },
+    "contact": {
+      "channels-label": "Direct",
+      "email-label": "E-mail",
+      "email-note": "De snelste route — persoonlijk gelezen en beantwoord.",
+      "linkedin-label": "LinkedIn",
+      "linkedin-note": "Achtergrond, publicaties en huidig werk.",
+      "web-label": "Website",
+      "web-note": "Diensten, aanpak en inzichten in detail.",
+      "next-title": "Wat er daarna gebeurt",
+      "step-1-title": "Uw bericht",
+      "step-1-body": "Een korte beschrijving van de uitdaging en waar u in het proces staat.",
+      "step-2-title": "Een gesprek",
+      "step-2-body": "Dertig minuten om te toetsen of het past en uw randvoorwaarden te begrijpen.",
+      "step-3-title": "Een uitgeschreven pad",
+      "step-3-body": "Opties, fasering en een realistische route naar productie — zonder verplichting.",
+      "note": "Elke aanvraag wordt persoonlijk gelezen en beantwoord."
+    },
+    "promise": {
+      "label": "Wat Marafis is",
+      "title": "Een engineeringpartner over het hele traject — geen leverancier aan één kant ervan.",
+      "body": "De meeste AI-initiatieven stranden tussen de pilot en de systemen die het bedrijf draaiende houden. Marafis overbrugt die kloof: de kans beoordelen, de oplossing bouwen, die integreren en aanspreekbaar blijven tot het systeem in productie draait."
+    },
+    "chain": {
+      "label": "De leveringsketen",
+      "title1": "Zes diensten,",
+      "title2": "één keten",
+      "body": "De diensten zijn geen menu. Ze vormen een geheel: fundamenten, een AI-laag, bouw en de operatie die het werkend houdt. Kies één discipline of het hele traject.",
+      "groups": {
+        "foundation": {
+          "title": "Fundamenten",
+          "body": "Platformen en data waarop AI daadwerkelijk kan vertrouwen."
+        },
+        "ai-layer": {
+          "title": "AI-laag",
+          "body": "Gedeelde, beheerde capaciteit die veel applicaties kunnen gebruiken."
+        },
+        "build": {
+          "title": "Bouw",
+          "body": "De applicaties en agents die het werk doen."
+        },
+        "sustain": {
+          "title": "Beheer",
+          "body": "Evaluatie, observeerbaarheid en kostenbeheersing in productie."
+        }
+      }
+    },
+    "gaps": {
+      "label": "Waar AI vastloopt",
+      "title1": "Drie hiaten tussen pilot",
+      "title2": "en productie",
+      "body": "Bijna elk AI-initiatief dat vastloopt, strandt op een van drie punten. Het zijn engineeringproblemen, geen modelproblemen.",
+      "items": {
+        "production": {
+          "title": "Productiediscipline",
+          "body": "Retrievalkwaliteit, evaluatie, guardrails en faalgedrag — bepaald vóór de lancering, niet na het eerste incident."
+        },
+        "integration": {
+          "title": "Integratievaardigheid",
+          "body": "Modellen doen er pas toe als ze de bronsystemen bereiken: API's, events, machtigingen en beperkingen van legacy."
+        },
+        "operation": {
+          "title": "Meetbare operatie",
+          "body": "Kwaliteit, latency en kosten per beslissing continu gemeten — zodat het systeem ook een jaar na overdracht nog te vertrouwen is."
+        }
+      }
+    },
+    "entry": {
+      "label": "Waar te beginnen",
+      "title1": "AI-architectuur &",
+      "title2": "Readiness",
+      "body": "Weet u niet zeker wat de moeite van het bouwen waard is? Begin dan hier. Een adviestraject dat een ambitie omzet in een afgebakend, verdedigbaar besluit — vóór enige verplichting tot oplevering.",
+      "includes": "Wat de beoordeling omvat",
+      "points": {
+        "scope": "Een geprioriteerde inventaris van kansrijke use cases, gescoord op waarde en haalbaarheid.",
+        "architecture": "Een schets van de doelarchitectuur en de belangrijkste architectuurkeuzes, met de afwegingen erbij.",
+        "data": "Een beoordeling van de gereedheid van data, integratiepunten, machtigingen en governance-eisen.",
+        "roadmap": "Een gefaseerde roadmap, een eerlijke positie over zelf bouwen versus inkopen en een aanbevolen volgende stap."
+      },
+      "note": "De scope wordt met u afgestemd voordat het werk begint. Voor werk dat wij niet hebben afgebakend, publiceren wij geen vaste prijs of doorlooptijd.",
+      "cta": "Vraag een beoordeling aan"
+    }
+  },
+  "pages": {
+    "services": {
+      "eyebrow": "Diensten",
+      "title1": "AI-engineering,",
+      "title-em": "van begin tot eind",
+      "sub": "Zes disciplines die samen één leveringsketen vormen — kies wat u nodig hebt, of het hele traject van beoordeling tot productie."
+    },
+    "howWeWork": {
+      "eyebrow": "Hoe wij werken",
+      "title1": "Rigoureus,",
+      "title-em": "zonder theater",
+      "sub": "Een door één persoon geleid werkmodel, gebouwd voor korte feedbackloops, expliciete beslissingen en overdracht op productieniveau."
+    },
+    "about": {
+      "eyebrow": "Over Marafis",
+      "title1": "Een door engineers geleide",
+      "title-em": "praktijk",
+      "sub": "Toegepast op de meest ingrijpende technologische verschuiving van dit decennium — met de persoon die het werk doet aan tafel."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title1": "Start een",
+      "title-em": "gesprek",
+      "sub": "Vertel ons waar u staat: een eerste use case, een vastgelopen pilot of een platform dat AI goed moet ondersteunen."
+    },
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Pagina niet gevonden",
+      "body": "De pagina die u opvroeg, kon niet worden gevonden. Mogelijk is deze verplaatst of is het adres onvolledig.",
+      "cta": "Terug naar home"
+    }
   },
   "cta": {
-    "title": "Klaar om Iets Uitzonderlijks te Bouwen?",
-    "email": "Stuur een Bericht",
-    "services": "Bekijk Diensten",
-    "contact": "Contact",
-    "linkedin": "Volg ons op LinkedIn",
-    "facebook": "Volg ons op Facebook"
+    "linkedin": "Verbinden op LinkedIn",
+    "facebook": "Volgen op Facebook"
   },
   "footer": {
-    "footer-brand": "Hoogwaardige technologische oplossingen voor organisaties die geen concessies doen aan kwaliteit. Architectuur, cloud en digitale transformatie – geleverd met vakmanschap en zorgvuldigheid.",
-    "tagline": "Ontworpen met precisie. Geleverd met integriteit.",
-    "copy": "Marafis Technology Consultancy. Alle rechten voorbehouden.",
+    "footer-brand": "Praktische AI-engineering voor organisaties die erop moeten kunnen bouwen. Architectuur, integratie en oplevering — geleid door de persoon die het werk doet.",
+    "tagline": "Met zorgvuldigheid gebouwd. Met integriteit opgeleverd.",
+    "copy": "Marafis. Alle rechten voorbehouden.",
     "company": "Bedrijf",
     "services": "Diensten",
-    "about": "Over Ons",
-    "our-approach": "Onze Werkwijze",
+    "about": "Over ons",
+    "our-approach": "Onze aanpak",
     "industries": "Sectoren",
-    "contact-us": "Contact"
+    "contact-us": "Contact opnemen",
+    "serviceItems": {
+      "aiArchitecture": "AI-architectuur & gereedheid",
+      "aiApplication": "AI-applicatie-engineering",
+      "enterpriseIntegration": "Enterprise-integratie",
+      "aiDataPlatforms": "AI- en dataplatforms",
+      "platformModernisation": "Platformmodernisering",
+      "aiOperations": "AI-operations in productie"
+    }
   },
   "blog": {
+    "allCategories": "Alle",
+    "englishStatus": "De artikelen in Inzichten verschijnen momenteel in het Engels.",
     "readMore": "Lees artikel",
-    "relatedTitle": "Gerelateerde Inzichten",
-    "relatedLabel": "Verder Lezen",
+    "relatedTitle": "Gerelateerde inzichten",
+    "relatedLabel": "Verder lezen",
     "notFound": "Artikel niet gevonden.",
-    "backToAll": "Alle Inzichten",
+    "backToAll": "Alle inzichten",
     "share": "Delen",
     "related": "Gerelateerd",
-    "insights": "Inzichten",
     "reading": "Leestijd",
-    "back-to-insights": "Terug naar Inzichten",
+    "back-to-insights": "Terug naar inzichten",
     "topics": "Onderwerpen",
-    "most-read": "Meest Gelezen",
-    "recent-articles": "Recente Artikelen",
-    "featured-article": "Uitgelicht Artikel",
-    "principal-architect": "Lead Architect",
+    "most-read": "Meest gelezen",
+    "recent-articles": "Recente artikelen",
+    "featured-article": "Uitgelicht artikel",
+    "principal-architect": "Principal architect",
     "read": "Lezen",
     "cta": {
-      "heading": "Bouwt u aan iets dat bedoeld is om",
-      "heading-sub": "lang mee te gaan?",
-      "body": "Marafis brengt meer dan 20 jaar ervaring in architectuur en engineering naar organisaties die systemen nodig hebben die ook op de lange termijn waarde blijven leveren.",
+      "heading": "Bouwt u iets dat",
+      "heading-sub": "moet blijven?",
+      "body": "Marafis brengt hands-on architectuur en engineering-leiderschap naar organisaties die systemen voor de lange termijn nodig hebben.",
       "contact": "Neem contact op",
       "services": "Bekijk diensten"
     },
     "hero": {
-      "eyebrow": "Inzichten & Perspectieven",
+      "eyebrow": "Inzichten &amp; Perspectieven",
       "title1": "Denken in",
-      "title2": "Systemen",
-      "sub": "Architectuurbeslissingen, cloudstrategie en technisch leiderschap – vanuit de expertise van Marafis."
+      "title2": "systemen",
+      "sub": "Architectuurkeuzes, AI-levering en engineering-leiderschap — vanuit het adviesbureau Marafis."
     }
   },
   "industries": {
-    "financial": "Financiële Dienstverlening",
+    "financial": "Financiële dienstverlening",
     "insurance": "Verzekeringen & InsurTech",
-    "e-commerce": "E-commerce & Retail",
+    "e-commerce": "E-commerce & retail",
     "telecommunications": "Telecommunicatie",
-    "cloud": "Cloud- & SaaS-platformen",
+    "cloud": "Cloud- en SaaS-platforms",
     "enterprise": "Enterprise & B2B"
   },
   "marqueeItems": {
-    "solution-architecture": "Solution Architecture",
-    "cloud-transformation": "Cloudtransformatie",
-    "microservices-design": "Microservices-ontwerp",
-    "ai-enabled-systems": "AI-gedreven Systemen",
-    "devops-observability": "DevOps & Observability",
-    "platform-engineering": "Platform Engineering",
-    "digital-modernisation": "Digitale Modernisering",
-    "event-driven-architecture": "Event-Driven Architectuur"
+    "ai-architecture": "AI-architectuur",
+    "retrieval-rag": "Retrieval & RAG",
+    "agentic-workflows": "Agentische workflows",
+    "enterprise-integration": "Enterprise-integratie",
+    "ai-data-platforms": "AI- en dataplatforms",
+    "model-evaluation": "Modelevaluatie",
+    "mlops-observability": "LLMOps & observability",
+    "production-readiness": "Productiegereedheid"
   },
-  "sections": {
-    "about": {
-      "who-we-are": "Wie Wij Zijn",
-      "title-part1": "Waar",
-      "title-part2": "Technische Diepgang",
-      "title-part3": "en Strategische Visie Samenkomen",
-      "section-body-part1": "Marafis is een gespecialiseerde technologieconsultancy, gebouwd op één overtuiging: uitzonderlijke software en doordachte architectuurbeslissingen vormen de meest waardevolle investering die een organisatie kan doen. Wij brengen meer dan twintig jaar praktijkervaring in engineering en technisch leiderschap naar iedere opdracht.",
-      "section-body-part2": "Van greenfield-platformen tot complexe moderniseringstrajecten binnen finance, verzekeringen, e-commerce en telecom – wij hebben leiding gegeven aan de projecten die er echt toe doen.",
-      "years-experience": "Jaar Ervaring",
-      "projects-delivered": "Geleverde Projecten",
-      "industry-sectors": "Sectoren",
-      "cloud-platforms": "Cloudplatformen",
-      "pillar-text1-strong": "Architectuur als vertrekpunt.",
-      "pillar-text1": "Wij ontwerpen voordat we bouwen, zodat iedere beslissing bewust wordt genomen, gedocumenteerd is en aansluit op uw bedrijfsdoelstellingen.",
-      "pillar-text2-strong": "Praktische uitvoering.",
-      "pillar-text2": "Wij leveren meer dan adviesrapporten. Onze consultants schrijven code, begeleiden teams en blijven betrokken tot het resultaat is gerealiseerd.",
-      "pillar-text3-strong": "Focus op resultaat.",
-      "pillar-text3": "Ons succes wordt gemeten aan uw succes: een snellere time-to-market, minder operationeel risico en platformen die duurzaam waarde leveren."
-    },
-    "cta": {
-      "title-part1": "Klaar om Iets",
-      "title-part2": "Uitzonderlijks te Bouwen?",
-      "section-body": "Of u nu een nieuw platform ontwerpt, een legacy-systeem moderniseert of een cloudmigratie versnelt – Marafis beschikt over de expertise om het goed aan te pakken.",
-      "details": "Neem contact op om uw uitdagingen te bespreken. Wij bieden vrijblijvend een eerste kennismakingsgesprek om uw situatie te begrijpen en te verkennen hoe wij kunnen bijdragen.",
-      "send": "Stuur een Bericht",
-      "services": "Bekijk Diensten"
-    },
-    "hero": {
-      "eyebrow": "Premium Technologieconsultancy",
-      "headline1": "Architectuur voor Systemen",
-      "headline2-part1": "Gebouwd om te",
-      "headline2-part2": "Blijven Bestaan",
-      "sub": "Wij helpen vooruitstrevende organisaties bij het ontwerpen, bouwen en doorontwikkelen van schaalbare technologieplatformen – van cloud-native architectuur tot AI-gedreven transformatie.",
-      "cta1": "Ontdek Onze Diensten",
-      "cta2": "Start een Gesprek",
-      "scroll": "Scroll"
-    },
-    "industries": {
-      "section-label": "Sectoren die Wij Bedienen",
-      "industry": "Sector",
-      "expertise": "Expertise",
-      "industries-right-industries-quote": "De beste systemen zijn systemen die begrijpelijk, aanpasbaar en betrouwbaar blijven – lang nadat de architecten zijn vertrokken.",
-      "industries-right-section-body": "Wij brengen diepgaande domeinkennis mee naar elke sector waarin wij actief zijn. Door inzicht te hebben in de regelgeving, compliance-eisen en operationele uitdagingen van uw branche ontwerpen wij systemen die niet alleen technisch sterk zijn, maar ook daadwerkelijk aansluiten op de praktijk."
+  "pageMeta": {
+    "home": {
+      "title": "Marafis | Praktische AI-engineering",
+      "description": "Uw AI-engineeringpartner, van idee tot productie. Door één persoon geleide AI-architectuur, applicatie-engineering, integratie, dataplatformen en modernisering."
     },
     "services": {
-      "section-label": "Onze Expertise",
-      "section-title1": "Wat Wij",
-      "section-title2": "Leveren",
-      "section-body": "Wij brengen tientallen jaren ervaring in engineering en architectuur naar iedere opdracht en ontwerpen systemen die robuust, veilig en klaar zijn voor duurzame groei.",
-      "service-item": {
-        "solution": {
-          "name": "Solution & Systeemarchitectuur",
-          "description": "End-to-end architectuurontwerp afgestemd op uw bedrijfscontext – schaalbare en veilige blauwdrukken die de basis vormen van uw digitale platform."
-        },
-        "cloud": {
-          "name": "Cloudtransformatie",
-          "description": "Strategische migratie en modernisering op AWS, GCP en Azure – multi-cloudarchitecturen ontworpen voor prestaties, kostenefficiëntie en veerkracht."
-        },
-        "microservices": {
-          "name": "Microservices & Event-Driven Ontwerp",
-          "description": "Transformeer monolithische systemen naar domeingedreven services en event-driven architecturen die onafhankelijk kunnen schalen en meegroeien met uw organisatie."
-        },
-        "digital": {
-          "name": "Digitale Modernisering",
-          "description": "Transformeer legacy-platformen naar moderne en onderhoudbare systemen, waarbij bestaande bedrijfswaarde behouden blijft en technische schuld wordt verminderd."
-        },
-        "dev-ops": {
-          "name": "DevOps & Platform Engineering",
-          "description": "CI/CD-pijplijnen, infrastructure-as-code, observability-platformen en developer tooling die ontwikkeling versnellen en operationele risico's verminderen."
-        },
-        "ai": {
-          "name": "AI-gedreven Oplossingen",
-          "description": "Integreer AI en machine learning in uw producten en processen – van strategisch advies tot de ontwikkeling van productieklare AI-oplossingen op schaal."
+      "title": "AI-engineeringdiensten | Marafis",
+      "description": "Zes disciplines die samen één end-to-end AI-engineeringketen vormen: applicaties, platformen, agents, modernisering, data-engineering en productie-operatie."
+    },
+    "howWeWork": {
+      "title": "Hoe wij werken | Marafis",
+      "description": "Forward-deployed engineering in de praktijk: zes fasen van verkenning tot overdracht, waarbij de engineer die de scope bepaalt ook zelf het werk doet."
+    },
+    "about": {
+      "title": "Over Marafis",
+      "description": "Marafis is een AI-engineeringconsultancy, geleid door één persoon: architectuur, oplevering en overdracht door de engineer die het werk zelf doet."
+    },
+    "contact": {
+      "title": "Contact met Marafis",
+      "description": "Bespreek een AI-use case, een vastgelopen pilot of een platform dat AI goed moet ondersteunen. Direct contact met de engineer, zonder tussenlagen."
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden | Marafis",
+      "description": "De opgevraagde pagina van Marafis is niet gevonden."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "Naar de hoofdinhoud"
+  },
+  "language": {
+    "groupLabel": "Kies een taal",
+    "english": "Schakel over naar Engels",
+    "dutch": "Schakel over naar Nederlands",
+    "german": "Schakel over naar Duits"
+  },
+  "insightsCategories": {
+    "solution-architecture": "Oplossingsarchitectuur",
+    "cloud-transformation": "Cloudtransformatie",
+    "microservices-design": "Microservices-ontwerp",
+    "ai-enabled-systems": "AI-ondersteunde systemen",
+    "ai-engineering": "AI & engineering",
+    "devops-observability": "DevOps & observability",
+    "platform-engineering": "Platform-engineering",
+    "digital-modernisation": "Digitale modernisering",
+    "event-driven-architecture": "Event-driven architectuur"
+  },
+  "services": {
+    "hub": {
+      "proposition": {
+        "label": "De praktijk",
+        "title1": "AI-engineering van begin tot eind,",
+        "title2": "geen dienstenmenu",
+        "body": "Marafis brengt een bedrijfsprobleem van beoordeling naar productie. De zes disciplines hieronder laten zien hoe dat werk is georganiseerd — u kunt er één inzetten, of het hele traject."
+      },
+      "router": {
+        "label": "Vind uw startpunt",
+        "title1": "Waar staat u",
+        "title2": "nu?",
+        "body": "Kies de zin die het dichtst bij uw situatie komt. Die wijst naar de discipline die meestal past — geen diagnose.",
+        "legend": "Welke van deze situaties herkent u?",
+        "resultLabel": "Voorgestelde volgende stap",
+        "entryOfferLink": "Begin met een AI-architectuur & Readiness-assessment",
+        "symptoms": {
+          "unsure": {
+            "label": "Wij willen AI inzetten, maar weten niet waar te beginnen.",
+            "answer": "Begin met een beoordeling: de eerste stap is bepalen welke use case echt de moeite van het bouwen waard is."
+          },
+          "prototype": {
+            "label": "Wij hebben een prototype dat productie niet overleeft.",
+            "answer": "Dat is applicatie-engineering: retrievalkwaliteit, evaluatie en bewust ontworpen faalgedrag."
+          },
+          "sprawl": {
+            "label": "Elk team bouwt zijn eigen AI-stack.",
+            "answer": "Dat is platformwerk: gedeelde retrieval, modeltoegang, governance en kostenbeheersing."
+          },
+          "workflows": {
+            "label": "Wij willen dat AI meerstaps bedrijfsprocessen uitvoert.",
+            "answer": "Dat is agentische automatisering: toolcontracten, machtigingen, menselijke escalatie en audit."
+          },
+          "platform": {
+            "label": "Ons legacyplatform kan niet bieden wat AI nodig heeft.",
+            "answer": "Dat is modernisering: stabiele API's, events en observeerbaarheid, stapsgewijs opgeleverd."
+          },
+          "data": {
+            "label": "Onze data is niet betrouwbaar genoeg voor AI.",
+            "answer": "Dat is data-engineering: validatie, lineage en retrieval-klare datasets."
+          },
+          "operations": {
+            "label": "Onze AI is live, maar kwaliteit en kosten blijven niet op peil.",
+            "answer": "Dat is productie-operatie: evaluatiepoorten, tracing en kostenbeheersing."
+          }
+        }
+      },
+      "list": {
+        "label": "De zes diensten",
+        "title1": "Kies op",
+        "title2": "discipline",
+        "body": "Elke pagina beschrijft het probleem, wat wij opleveren, hoe wij het bouwen en waar Google Cloud echt een rol speelt."
+      },
+      "integration": {
+        "label": "Overkoepelende capaciteit",
+        "title1": "Integratie",
+        "title2": "over de hele linie",
+        "body": "Integratie is hier geen aparte dienst. Het loopt door applicatie-engineering en data-engineering heen, omdat AI daar de systemen raakt die uw bedrijf al draaiende houden.",
+        "points": {
+          "systems": "Verbindt met bronsystemen via hun echte interfaces, niet via extracten.",
+          "contracts": "Behandelt API's, events en schema's als contracten die worden geversioneerd en getest.",
+          "permissions": "Dwingt identiteits- en toegangsregels af op het moment van retrieval en actie, niet in een prompt."
         }
       }
     },
-    "approach": {
-      "section-label": "Onze Werkwijze",
-      "approach1-title1": "Een Gedisciplineerd",
-      "approach1-title2": "Vakmanschap",
-      "section-body": "Elke opdracht volgt een bewezen aanpak: gestructureerd genoeg om consistente resultaten te leveren en flexibel genoeg om aan te sluiten op uw specifieke situatie.",
-      "processSteps": {
-        "discovery": {
-          "title": "Verkennen",
-          "description": "Een grondige analyse van uw technologielandschap, bedrijfscontext, beperkingen en doelstellingen om een gedeelde basis te creëren."
+    "detail": {
+      "ai-application-engineering": {
+        "name": "AI-applicatie-engineering",
+        "summary": "AI-functies, assistenten en copilots, gebouwd voor productie — inclusief retrieval, evaluatie en toegangsbeheer.",
+        "hero": {
+          "eyebrow": "AI-applicatie-engineering",
+          "title": "AI-functies die",
+          "titleEmphasis": "echte gebruikers overleven",
+          "sub": "Retrieval, evaluatie en machtigingen goed uitgewerkt — zodat de assistent antwoordt uit de juiste bronnen, deze citeert en voorspelbaar gedraagt wanneer dat niet kan."
         },
-        "design": {
-          "title": "Ontwerpen",
-          "description": "Uitwerken van solide architectuurblauwdrukken, beslisdocumentatie, trade-off-analyses en roadmaps met een heldere onderbouwing."
+        "problem": {
+          "heading": "Het prototype werkte. Productie is weerbarstiger.",
+          "body": "Een notebook-demo bewijst dat een model kan antwoorden. Een productieapplicatie moet antwoorden uit de juiste documenten, respecteren wie wat mag zien, onzekerheid toegeven en blijven werken wanneer een modelversie verandert.",
+          "points": [
+            "Antwoorden zijn plausibel maar niet verifieerbaar — geen grounding, geen citaten, geen evaluatieset.",
+            "Retrieval levert de verkeerde passages op en promptwijzigingen moeten dat compenseren.",
+            "Machtigingsregels zitten in de prompt in plaats van in de retrieval-laag, waardoor toegangsbeheer niet kan worden afgedwongen."
+          ]
         },
-        "delivery": {
-          "title": "Realiseren",
-          "description": "Praktische implementatie met ingebouwde kwaliteitscontroles, iteratieve evaluaties en focus op technische excellentie."
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "Eén productiecapaciteit per keer, met de meting om te bewijzen dat het werkt.",
+          "items": [
+            {
+              "title": "Applicatiearchitectuur",
+              "body": "Servicegrenzen, scheiding van model en provider, streaming en faalontwerp, vastgelegd als beslissingen."
+            },
+            {
+              "title": "Retrievalpijplijn",
+              "body": "Chunking, hybride zoeken, re-ranking en metadatafilters, afgestemd op een echte evaluatieset."
+            },
+            {
+              "title": "Evaluatieharness",
+              "body": "Een regressiesuite met basismetrieken, gedraaid vóór elke prompt- of modelwijziging."
+            },
+            {
+              "title": "Gegronde antwoorden met bronvermelding",
+              "body": "Antwoorden die naar hun bronnen verwijzen en dat expliciet aangeven wanneer die een antwoord niet ondersteunen."
+            }
+          ]
         },
-        "evolution": {
-          "title": "Doorontwikkelen",
-          "description": "Doorlopende advisering, observability-evaluaties en strategische begeleiding om ervoor te zorgen dat uw platform blijft aansluiten bij uw ambities."
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Evaluatie eerst, retrieval vóór generatie, en faalgedrag dat wordt ontworpen in plaats van ontdekt.",
+          "points": [
+            "Bepaal wat correct betekent en meet het voordat de interface wordt gebouwd.",
+            "Behandel het model als een vervangbare afhankelijkheid achter een smalle interface.",
+            "Ontwerp weigerings- en degradatiepaden bewust, niet als bijzaak."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "De applicatie sluit aan op uw systemen zoals ze zijn.",
+          "points": [
+            "Authenticeert via uw identity provider en geeft de context van de aanroeper door aan retrieval.",
+            "Roept uw bestaande API's aan via geversioneerde contracten, met time-outs en retries.",
+            "Implementeert in uw cloudproject en uw observability-stack."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "Gekozen omdat het ongedifferentieerd platformwerk wegneemt, niet omdat het de enige optie is."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Bouwt u een AI-applicatie?",
+          "body": "Neem de use case en de randvoorwaarden mee. Wij vertellen u wat productie werkelijk vereist.",
+          "label": "Bespreek uw AI-applicatie"
         }
+      },
+      "ai-data-platforms": {
+        "name": "AI- en dataplatformen",
+        "summary": "Gedeelde, beheerde AI-capaciteit waarop veel applicaties kunnen bouwen — in plaats van vijf losse stacks.",
+        "hero": {
+          "eyebrow": "AI- en dataplatformen",
+          "title": "Eén AI-platform,",
+          "titleEmphasis": "geen vijf prototypes",
+          "sub": "Gedeelde retrieval, modeltoegang, governance en kostenbeheersing — ontworpen zodat het volgende team sneller oplevert dan het eerste."
+        },
+        "problem": {
+          "heading": "Elk team bouwt zijn eigen AI-stack",
+          "body": "Wanneer AI team voor team binnenkomt, lost elk team retrieval, modeltoegang en evaluatie anders op. Kosten worden onzichtbaar, machtigingen lopen uiteen en niets is herbruikbaar.",
+          "points": [
+            "Meerdere retrievalimplementaties, geen ervan op dezelfde manier geëvalueerd.",
+            "Modeltoegang verspreid over ad-hoc sleutels zonder quota of kosteneigenaarschap.",
+            "Geen gedeeld machtigingsmodel, dus elke applicatie vindt toegangsbeheer opnieuw uit."
+          ]
+        },
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "Een platform met benoemde afnemers, geen framework dat niemand gebruikt.",
+          "items": [
+            {
+              "title": "Platformarchitectuur",
+              "body": "Benoemde afnemers, capaciteitsgrenzen en de beslissingen die latere teams beperken."
+            },
+            {
+              "title": "Retrieval- en kennislaag",
+              "body": "Een gedeelde index met levenscyclusbeheer, filters en grenzen per tenant."
+            },
+            {
+              "title": "Modeltoegangslaag",
+              "body": "Eén manier om modellen aan te roepen, met routing, quota en kostentoerekening."
+            },
+            {
+              "title": "Golden-path-sjablonen",
+              "body": "Sjablonen die het goedgekeurde pad makkelijker maken dan de omweg."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Ontworpen voor de tweede en derde afnemer, niet voor de eerste demo.",
+          "points": [
+            "Houd de modelprovider achter de platformgrens, zodat modellen kunnen wisselen.",
+            "Bied stabiele contracten aan in plaats van leveranciers-SDK's naar applicatieteams te laten lekken.",
+            "Meet kosten en quota vanaf de eerste week, niet na de eerste factuur."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "Het platform is het integratieoppervlak dat applicaties afnemen.",
+          "points": [
+            "Sluit aan op bestaande single sign-on, datacatalogi en change management.",
+            "Publiceert retrieval en modeltoegang als geversioneerde interne contracten.",
+            "Houdt tenant- en machtigingsgrenzen zichtbaar voor afnemers."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "BigQuery en Vertex AI leveren het beheerde fundament; het platform bepaalt hoe dat wordt afgenomen."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Zet u een AI-platform op?",
+          "body": "Begin met wie het gaat afnemen en wat zij niet opnieuw moeten bouwen.",
+          "label": "Bespreek uw AI-platform"
+        }
+      },
+      "ai-agents-automation": {
+        "name": "AI-agents en automatisering",
+        "summary": "Meerstaps workflows die veilig worden afgerond — met toolcontracten, machtigingen, menselijke escalatie en audit.",
+        "hero": {
+          "eyebrow": "AI-agents en automatisering",
+          "title": "Agents die het werk",
+          "titleEmphasis": "afmaken",
+          "sub": "Afgebakende workflows, expliciete toolcontracten en menselijke escalatie — ontworpen voor de dag dat er iets misgaat."
+        },
+        "problem": {
+          "heading": "Agents geven een goede demo, maar falen in de operatie",
+          "body": "Een agent levert een overtuigend transcript, tot hij productie raakt: een tool geeft een fout die niemand afvangt, de actie vereist een machtiging die de agent niet heeft, en niemand kan reconstrueren wat er is gebeurd.",
+          "points": [
+            "Toolfouten en retries zijn niet gedefinieerd, waardoor halve acties achterblijven.",
+            "De agent heeft meer machtigingen dan de beslissing die hij neemt rechtvaardigt.",
+            "Er is geen menselijk goedkeuringspunt op de plek waar de workflow er echt een nodig heeft."
+          ]
+        },
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "Eén afgebakende workflow, van begin tot eind uitgewerkt.",
+          "items": [
+            {
+              "title": "Workflowdecompositie",
+              "body": "Het proces in kaart gebracht met beslispunten, faalwijzen en goedkeuringspoorten."
+            },
+            {
+              "title": "Agentarchitectuur",
+              "body": "Waar het model beslist en waar deterministische code beslist — bewust gescheiden."
+            },
+            {
+              "title": "Toolcontractlaag",
+              "body": "Geversioneerde tools met expliciete foutsemantiek en idempotent gedrag."
+            },
+            {
+              "title": "Human-in-the-loop en audit",
+              "body": "Goedkeuringspaden, actielimieten en een herspeelbaar verslag van elke run."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Modelleer het bedrijfsproces vóór het model.",
+          "points": [
+            "Geef de voorkeur aan deterministische code; gebruik het model alleen waar echt beoordelingsvermogen nodig is.",
+            "Ontwerp het escalatiepad als een volwaardige flow, niet als een uitzonderingsafhandelaar.",
+            "Maak elke run herspeelbaar, zodat fouten kunnen worden verklaard in plaats van geraden."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "Agents handelen binnen uw systemen, volgens uw regels.",
+          "points": [
+            "Acties lopen via API's met machtigingen, nooit via impliciete superuser-credentials.",
+            "Leest en schrijft in CRM-, ERP-, ticketsystemen en documentsystemen.",
+            "Stuurt audit-events naar uw bestaande logging en casetooling."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "Vertex AI en Gemini voor redeneren; Cloud Run, Pub/Sub en Firestore voor tools, coördinatie en state."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Automatiseert u een workflow?",
+          "body": "Neem het proces en de uitzonderingen mee. Die bepalen of agents het juiste middel zijn.",
+          "label": "Bespreek een agentische workflow"
+        }
+      },
+      "platform-modernisation": {
+        "name": "Platformmodernisering",
+        "summary": "Stapsgewijze modernisering die de API's, events en observeerbaarheid creëert die AI nodig heeft — zonder herschrijving.",
+        "hero": {
+          "eyebrow": "Platformmodernisering",
+          "title": "Moderniseren naar",
+          "titleEmphasis": "iets beters",
+          "sub": "Stapsgewijze, omkeerbare migraties die AI de interfaces, observeerbaarheid en releasediscipline geven die het nodig heeft."
+        },
+        "problem": {
+          "heading": "AI legt platformschuld bloot",
+          "body": "AI heeft stabiele API's, eventstromen en observeerbaarheid nodig. Legacyplatformen zijn daar niet voor gebouwd, en een big-bang-herschrijving is zelden betaalbaar of politiek houdbaar.",
+          "points": [
+            "Kritieke logica zit achter interfaces die niemand met vertrouwen kan beschrijven.",
+            "Releases zijn handmatig, dus observeerbaarheid en rollback zijn giswerk.",
+            "Integratiepunten bestaan als eenmalige extracten in plaats van contracten."
+          ]
+        },
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "Een pad waarbij elke stap wordt opgeleverd en teruggedraaid kan worden.",
+          "items": [
+            {
+              "title": "Beoordeling van de huidige situatie",
+              "body": "Een afhankelijkheidskaart en een eerlijk beeld van wat dragend is."
+            },
+            {
+              "title": "Doelarchitectuur en fasering",
+              "body": "Het moderniseringspad, geordend naar bedrijfswaarde in plaats van technische netheid."
+            },
+            {
+              "title": "API- en eventontsluiting",
+              "body": "De naden die AI nodig heeft, ontsloten als geversioneerde contracten."
+            },
+            {
+              "title": "Opleverbasis",
+              "body": "Pipeline, omgevingen en observeerbaarheid als nieuwe standaard."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Snoer het legacypad stapsgewijs af; herschrijf het nooit in één keer.",
+          "points": [
+            "Houd het oude pad werkend tot het nieuwe in productie is bewezen.",
+            "Kies de eerste stap op bedrijfswaarde, niet op architectonische zuiverheid.",
+            "Meet voor en na, zodat de businesscase kritische toetsing doorstaat."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "Deze dienst is integratiewerk: hij creëert de contracten die andere diensten afnemen.",
+          "points": [
+            "Sluit aan op hybride landschappen zoals ze zijn, in plaats van één cloud af te dwingen.",
+            "Behoudt bronsystemen en plaatst er moderne interfaces voor.",
+            "Maakt machtigingen en identiteit expliciet bij elke nieuwe grens."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "Cloud Run, GKE en Cloud Build voor workloads en oplevering — naast wat het landschap al draait."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Loopt u vast op uw platform?",
+          "body": "Begin met de interfaces die AI nodig heeft, niet met de netste grens.",
+          "label": "Beoordeel uw moderniseringspad"
+        }
+      },
+      "data-engineering": {
+        "name": "Data-engineering",
+        "summary": "Gevalideerde pijplijnen met lineage die AI-antwoorden correct en verdedigbaar maken.",
+        "hero": {
+          "eyebrow": "Data-engineering",
+          "title": "Als de data niet klopt,",
+          "titleEmphasis": "klopt de AI niet",
+          "sub": "Pijplijnen met validatie, lineage en incrementele verversing — zodat retrieval teruggeeft wat waar is, niet wat toevallig geïndexeerd is."
+        },
+        "problem": {
+          "heading": "Het antwoord is fout omdat de bron fout is",
+          "body": "De meeste slechte AI-antwoorden zijn datadefecten: verouderde extracten, duplicaten, ongedocumenteerde transformaties en geen lineage. Prompt-tuning repareert geen kapotte bron.",
+          "points": [
+            "Extracten draaien volgens schema's waar niemand eigenaar van is, zonder zicht op hoe verouderd ze zijn.",
+            "Duplicaten en conflicterende records worden in elk team anders opgelost.",
+            "Geen lineage, dus een fout antwoord is niet naar de oorsprong te herleiden."
+          ]
+        },
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "Pijplijnen die worden vertrouwd omdat hun fouten zichtbaar zijn.",
+          "items": [
+            {
+              "title": "Broninventaris en contracten",
+              "body": "Wat er is, wie er eigenaar van is en welke garanties realistisch zijn."
+            },
+            {
+              "title": "Pijplijnen met kwaliteitspoorten",
+              "body": "Validatie bij ingest, met alarmering wanneer verwachtingen niet uitkomen."
+            },
+            {
+              "title": "Lineage en documentatie",
+              "body": "Elke afgeleide waarde herleidbaar tot bron en transformatie."
+            },
+            {
+              "title": "Retrieval-klare datasets",
+              "body": "Chunking, incrementele verversing en metadata waarop retrieval kan filteren."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Valideer bij ingest, niet in het rapport.",
+          "points": [
+            "Maak pijplijnen idempotent en herspeelbaar voordat u volume toevoegt.",
+            "Modelleer vanaf het begin voor retrieval en evaluatie.",
+            "Behandel datacontracten met broneigenaren als onderdeel van de oplevering."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "Waar enterprise-integratie datarealiteit wordt.",
+          "points": [
+            "Sluit aan op ERP-, CRM-, facturatie- en documentsystemen via afgesproken contracten.",
+            "Vervangt eenmalige extracten door interfaces met eigenaar en monitoring.",
+            "Publiceert signalen over actualiteit en kwaliteit die andere teams kunnen afnemen."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "BigQuery, Dataflow en Pub/Sub voor modellering en verplaatsing; Dataplex voor catalogus en lineage."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Vertrouwt u uw data niet?",
+          "body": "Begin met de dataset achter de haperende use case, niet met het hele landschap.",
+          "label": "Bespreek uw datafundament"
+        }
+      },
+      "production-ai-operations": {
+        "name": "Productie-AI-operatie",
+        "summary": "Evaluatiepoorten, tracing en kostenbeheersing — de discipline die een werkend AI-systeem werkend houdt.",
+        "hero": {
+          "eyebrow": "Productie-AI-operatie",
+          "title": "AI in productie is",
+          "titleEmphasis": "een operatieprobleem",
+          "sub": "Kwaliteit verschuift geruisloos, kosten komen met de factuur en modelwijzigingen veranderen gedrag. Wij maken alle drie meetbaar."
+        },
+        "problem": {
+          "heading": "Het is live. Niemand weet of het nog werkt.",
+          "body": "Na de lancering verandert het gedrag zonder waarschuwing: prompts, modellen, data en gebruik schuiven op. Zonder nulmeting horen teams van problemen via gebruikers in plaats van via signalen.",
+          "points": [
+            "Geen evaluatiebasis, dus een regressie blijft onzichtbaar tot er een klacht komt.",
+            "De kosten per beslissing zijn onbekend tot de maandfactuur binnenkomt.",
+            "Geen runbook, dus elk incident wordt vanaf nul gediagnosticeerd."
+          ]
+        },
+        "deliverables": {
+          "heading": "Wat wij opleveren",
+          "intro": "De operationele discipline die de meeste AI-projecten overslaan.",
+          "items": [
+            {
+              "title": "Evaluatiesuite en releasepoort",
+              "body": "Regressiedatasets, drempelwaarden en een poort die nee mag zeggen."
+            },
+            {
+              "title": "Monitoring en tracing",
+              "body": "Signalen over kwaliteit, latency en fouten, met traces waarmee een storing kan worden gereconstrueerd."
+            },
+            {
+              "title": "Kostenmodel",
+              "body": "Kosten per functie en per beslissing, toegewezen en bewaakt."
+            },
+            {
+              "title": "Runbook en governancepakket",
+              "body": "Incidentrespons, rollback en de documentatie die auditors vragen."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Hoe wij het bouwen",
+          "body": "Evaluatie is een releasepoort, geen rapport.",
+          "points": [
+            "Alarmeer op kwaliteit, niet alleen op beschikbaarheid.",
+            "Volg kosten zoals latency, per functie en per beslissing.",
+            "Documenteer voor de auditor én voor de engineer."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-integratie",
+          "body": "Operatie die het hele pad bewaakt, niet alleen het model.",
+          "points": [
+            "Bewaakt de API's en datastromen waarvan de AI afhankelijk is.",
+            "Sluit aan op bestaande incident- en changeprocessen.",
+            "Koppelt bevindingen terug naar data- en retrievalwerk."
+          ]
+        },
+        "gcp": {
+          "heading": "Waar Google Cloud past",
+          "body": "Vertex AI-evaluatie, Cloud Monitoring, Cloud Logging, Cloud Trace en BigQuery voor analyse."
+        },
+        "related": {
+          "heading": "Waar dit op aansluit"
+        },
+        "cta": {
+          "heading": "Al live?",
+          "body": "Neem het huidige beeld van kwaliteit en kosten mee. Wij vertellen u wat er ontbreekt.",
+          "label": "Beoordeel uw AI in productie"
+        }
+      }
+    }
+  },
+  "credibility": {
+    "preview": {
+      "label": "Technische geloofwaardigheid",
+      "title1": "Hoe wij onze",
+      "title2": "engineering tonen",
+      "body": "Wij publiceren geen verzonnen casestudy's. Wij publiceren referentiearchitecturen: hoe wij het zouden bouwen, wat wij zouden meten en waarom.",
+      "note": "Elke figuur is een referentiearchitectuur — illustratief engineeringwerk, geen klantwerk."
+    },
+    "artefacts": {
+      "rag": {
+        "title": "Referentiearchitectuur voor RAG",
+        "body": "Retrieval, grounding, citaten en een evaluatiepoort — met machtigingen die op het moment van retrieval worden afgedwongen."
+      },
+      "agents": {
+        "title": "Referentieworkflow voor agents",
+        "body": "Toolcontracten, state, menselijke escalatie en een auditspoor voor meerstaps automatisering."
+      },
+      "data-pipeline": {
+        "title": "Referentiedatapijplijn",
+        "body": "Validatie, lineage en incrementele indexverversing voordat iets een AI-systeem bereikt."
+      },
+      "operations": {
+        "title": "Referentieblauwdruk voor operatie",
+        "body": "Evaluatiepoort, telemetrie, kostentoerekening, rollback en een runbook."
+      }
+    }
+  },
+  "common": {
+    "referenceLabel": "Referentiearchitectuur — illustratief, geen klantwerk",
+    "referenceArchitecture": "Referentiearchitectuur",
+    "referenceHeading": "Hoe dit is gebouwd",
+    "theProblem": "Het probleem",
+    "whatWeDeliver": "Wat wij opleveren",
+    "howWeEngineer": "Hoe wij het bouwen",
+    "integration": "Enterprise-integratie",
+    "gcpLabel": "Google Cloud waar het past"
+  },
+  "howWeWork": {
+    "fde": {
+      "label": "Oplevermodel",
+      "title1": "Forward-deployed",
+      "title2": "engineering",
+      "body": "Forward-deployed engineering betekent dat wij in uw omgeving werken, op uw systemen, naast uw team — in plaats van een document te overhandigen en te vertrekken. Het is een aanpak, geen functietitel.",
+      "points": {
+        "embedded": {
+          "title": "Binnen uw omgeving",
+          "body": "Uw repositories, uw cloudproject, uw ticketqueue en uw reviewproces. Het werk gebeurt waar het systeem staat."
+        },
+        "direct": {
+          "title": "Directe toegang tot de engineer",
+          "body": "Wie de architectuurkeuzes maakt, is ook degene met wie u spreekt. Geen accountlaag, geen doorgeefluik."
+        },
+        "accountable": {
+          "title": "Verantwoordelijk tot in productie",
+          "body": "Het werk is erop ingericht om te eindigen met een systeem in productie en een team dat het kan beheren."
+        }
+      },
+      "note": "Wij beschrijven hoe wij werken, niet wat wij contractueel beloven. Scope, verantwoordelijkheden en exitcriteria worden per traject afgesproken."
+    }
+  },
+  "about": {
+    "practice": {
+      "label": "Hoe de praktijk is vormgegeven",
+      "title1": "Door één persoon geleid,",
+      "title2": "bewust",
+      "body": "Marafis is bewust klein. U werkt met de engineer die het werk doet; specialisten worden toegevoegd wanneer een traject ze echt nodig heeft.",
+      "points": {
+        "led": {
+          "title": "Geleid door de engineer die het werk doet",
+          "body": "Beoordeling, architectuur, code en overdracht komen van dezelfde persoon, zodat er niets verloren gaat in de vertaling."
+        },
+        "specialists": {
+          "title": "Specialisten wanneer nodig",
+          "body": "Voor bredere trajecten betrekt Marafis specialisten voor de capaciteit die het traject vraagt — altijd onder dezelfde verantwoordelijkheid."
+        },
+        "access": {
+          "title": "Directe samenwerking",
+          "body": "Geen tussenlaag. Beslissingen vallen in gesprekken met de mensen die ze uitvoeren."
+        }
+      }
+    }
+  },
+  "contact": {
+    "form": {
+      "label": "Start een gesprek",
+      "title1": "Vertel ons waar",
+      "title2": "u staat",
+      "name": "Naam",
+      "email": "E-mail",
+      "company": "Bedrijf (optioneel)",
+      "service": "Welke dienst past het beste?",
+      "serviceUnsure": "Nog niet zeker — help me kiezen",
+      "message": "Wat wilt u oplossen?",
+      "hint": "Een paar zinnen is genoeg: het probleem, de betrokken systemen en wat al is geprobeerd.",
+      "submit": "Verstuur aanvraag",
+      "emailFallback": "Of mail direct naar hello@marafis.com",
+      "statusSending": "Versturen…",
+      "statusSent": "Dank u — uw aanvraag is verzonden.",
+      "statusMailto": "Uw e-mailclient opent met de aanvraag. Gebeurt dat niet, mail dan naar hello@marafis.com.",
+      "statusError": "Er ging iets mis bij het versturen van het formulier. Mail in dat geval naar hello@marafis.com.",
+      "errors": {
+        "name": "Vul uw naam in.",
+        "email": "Vul een geldig e-mailadres in.",
+        "message": "Geef ons minstens een paar zinnen (20 tekens)."
+      }
+    }
+  },
+  "seo": {
+    "services": {
+      "ai-application-engineering": {
+        "title": "AI-applicatie-engineering | Marafis",
+        "description": "Productie-AI-applicaties: retrieval, evaluatie en toegangsbeheer die goed zijn uitgewerkt — gebouwd door de engineer die de scope bepaalt en de code schrijft."
+      },
+      "ai-data-platforms": {
+        "title": "AI- en dataplatformen | Marafis",
+        "description": "Een gedeeld, beheerd AI-platform voor meerdere applicatieteams: gedeelde retrieval, modeltoegang, machtigingen en kostenbeheersing in één governancelaag."
+      },
+      "ai-agents-automation": {
+        "title": "AI-agents en automatisering | Marafis",
+        "description": "Agentische workflows met toolcontracten, machtigingen, menselijke escalatie en audit — gebouwd om echte, meerstaps bedrijfsprocessen veilig af te ronden."
+      },
+      "platform-modernisation": {
+        "title": "Platformmodernisering | Marafis",
+        "description": "Stapsgewijze, omkeerbare modernisering die de API's, events en observeerbaarheid creëert die AI nodig heeft — zonder het systeem in één keer te herschrijven."
+      },
+      "data-engineering": {
+        "title": "Data-engineering | Marafis",
+        "description": "Gevalideerde pijplijnen met lineage en retrieval-klare datasets die AI-antwoorden correct en verdedigbaar maken, met kwaliteitspoorten bij elke ingest."
+      },
+      "production-ai-operations": {
+        "title": "Productie-AI-operatie | Marafis",
+        "description": "Evaluatiepoorten, tracing, kostenbeheersing en runbooks die een live AI-systeem betrouwbaar werkend houden — en aantonen dat de kwaliteit nog steeds klopt."
       }
     }
   }

@@ -1,0 +1,215 @@
+<figure class="diagram">
+  <figcaption class="diagram__caption">
+    <span class="diagram__label">{{ 'common.referenceLabel' | translate }}</span>
+    <h3 class="diagram__title">{{ titleKey | translate }}</h3>
+  </figcaption>
+
+  <div class="diagram__canvas" tabindex="0" role="group"
+       [attr.aria-label]="titleKey | translate">
+    @switch (artefact) {
+      @case ('rag') {
+        <svg viewBox="0 0 880 300" role="img" aria-hidden="true" class="diagram__svg">
+          <text x="0" y="16" class="d-label">Sources</text>
+          <rect x="0" y="30" width="150" height="46" class="d-box"/>
+          <text x="75" y="58" class="d-text" text-anchor="middle">Documents</text>
+          <rect x="0" y="86" width="150" height="46" class="d-box"/>
+          <text x="75" y="114" class="d-text" text-anchor="middle">Systems of record</text>
+
+          <line x1="150" y1="53" x2="210" y2="80" class="d-line" marker-end="url(#ragArrow)"/>
+          <line x1="150" y1="109" x2="210" y2="86" class="d-line" marker-end="url(#ragArrow)"/>
+
+          <text x="216" y="16" class="d-label">Ingestion</text>
+          <rect x="216" y="30" width="150" height="46" class="d-box"/>
+          <text x="291" y="58" class="d-text" text-anchor="middle">Chunk · enrich</text>
+          <rect x="216" y="86" width="150" height="46" class="d-box"/>
+          <text x="291" y="114" class="d-text" text-anchor="middle">Embed · index</text>
+
+          <line x1="366" y1="53" x2="426" y2="53" class="d-line" marker-end="url(#ragArrow)"/>
+          <line x1="366" y1="109" x2="426" y2="109" class="d-line" marker-end="url(#ragArrow)"/>
+
+          <text x="432" y="16" class="d-label">Index</text>
+          <rect x="432" y="30" width="130" height="102" class="d-box"/>
+          <text x="497" y="70" class="d-text" text-anchor="middle">Vector store</text>
+          <text x="497" y="92" class="d-text" text-anchor="middle">+ keyword search</text>
+          <text x="497" y="114" class="d-text" text-anchor="middle">+ metadata filters</text>
+
+          <line x1="562" y1="81" x2="622" y2="81" class="d-line" marker-end="url(#ragArrow)"/>
+
+          <text x="628" y="16" class="d-label">Runtime</text>
+          <rect x="628" y="30" width="120" height="46" class="d-box"/>
+          <text x="688" y="58" class="d-text" text-anchor="middle">Retrieve · rerank</text>
+          <rect x="628" y="86" width="120" height="46" class="d-box"/>
+          <text x="688" y="114" class="d-text" text-anchor="middle">Ground · cite</text>
+
+          <line x1="748" y1="81" x2="800" y2="81" class="d-line" marker-end="url(#ragArrow)"/>
+          <rect x="800" y="58" width="80" height="46" class="d-box"/>
+          <text x="840" y="86" class="d-text" text-anchor="middle">Answer</text>
+
+          <line x1="688" y1="132" x2="688" y2="168" class="d-line d-line--dashed"/>
+          <rect x="586" y="168" width="220" height="44" class="d-box d-box--accent"/>
+          <text x="696" y="195" class="d-text" text-anchor="middle">Evaluation set · regression gate</text>
+
+          <line x1="0" y1="240" x2="880" y2="240" class="d-rule"/>
+          <text x="0" y="262" class="d-note">Permissions are enforced at retrieval time, not after generation.</text>
+          <defs>
+            <marker id="ragArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6" class="d-arrow"/>
+            </marker>
+          </defs>
+        </svg>
+      }
+      @case ('agents') {
+        <svg viewBox="0 0 880 300" role="img" aria-hidden="true" class="diagram__svg">
+          <text x="0" y="16" class="d-label">Trigger</text>
+          <rect x="0" y="30" width="140" height="46" class="d-box"/>
+          <text x="70" y="58" class="d-text" text-anchor="middle">Event · request</text>
+
+          <line x1="140" y1="53" x2="196" y2="53" class="d-line" marker-end="url(#agArrow)"/>
+
+          <text x="202" y="16" class="d-label">Orchestration</text>
+          <rect x="202" y="30" width="160" height="46" class="d-box"/>
+          <text x="282" y="58" class="d-text" text-anchor="middle">Plan · select tool</text>
+          <rect x="202" y="86" width="160" height="46" class="d-box"/>
+          <text x="282" y="114" class="d-text" text-anchor="middle">State · retry</text>
+
+          <line x1="362" y1="53" x2="418" y2="53" class="d-line" marker-end="url(#agArrow)"/>
+
+          <text x="424" y="16" class="d-label">Tools (contracts)</text>
+          <rect x="424" y="30" width="150" height="30" class="d-box"/>
+          <text x="499" y="49" class="d-text" text-anchor="middle">CRM · ERP</text>
+          <rect x="424" y="66" width="150" height="30" class="d-box"/>
+          <text x="499" y="85" class="d-text" text-anchor="middle">Ticketing · docs</text>
+          <rect x="424" y="102" width="150" height="30" class="d-box"/>
+          <text x="499" y="121" class="d-text" text-anchor="middle">Internal APIs</text>
+
+          <line x1="574" y1="81" x2="630" y2="81" class="d-line" marker-end="url(#agArrow)"/>
+
+          <text x="636" y="16" class="d-label">Control</text>
+          <rect x="636" y="30" width="150" height="46" class="d-box"/>
+          <text x="711" y="58" class="d-text" text-anchor="middle">Policy · limits</text>
+          <rect x="636" y="86" width="150" height="46" class="d-box d-box--accent"/>
+          <text x="711" y="114" class="d-text" text-anchor="middle">Human approval</text>
+
+          <line x1="786" y1="81" x2="826" y2="81" class="d-line" marker-end="url(#agArrow)"/>
+          <rect x="826" y="58" width="54" height="46" class="d-box"/>
+          <text x="853" y="86" class="d-text" text-anchor="middle">Act</text>
+
+          <line x1="282" y1="132" x2="282" y2="168" class="d-line d-line--dashed"/>
+          <rect x="182" y="168" width="230" height="44" class="d-box"/>
+          <text x="297" y="195" class="d-text" text-anchor="middle">Audit trail · run replay</text>
+
+          <line x1="0" y1="240" x2="880" y2="240" class="d-rule"/>
+          <text x="0" y="262" class="d-note">Deterministic code wherever possible; the model only where judgement is needed.</text>
+          <defs>
+            <marker id="agArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6" class="d-arrow"/>
+            </marker>
+          </defs>
+        </svg>
+      }
+      @case ('data-pipeline') {
+        <svg viewBox="0 0 880 300" role="img" aria-hidden="true" class="diagram__svg">
+          <text x="0" y="16" class="d-label">Sources</text>
+          <rect x="0" y="30" width="140" height="30" class="d-box"/>
+          <text x="70" y="49" class="d-text" text-anchor="middle">Operational DBs</text>
+          <rect x="0" y="66" width="140" height="30" class="d-box"/>
+          <text x="70" y="85" class="d-text" text-anchor="middle">Documents</text>
+          <rect x="0" y="102" width="140" height="30" class="d-box"/>
+          <text x="70" y="121" class="d-text" text-anchor="middle">Events</text>
+
+          <line x1="140" y1="81" x2="196" y2="81" class="d-line" marker-end="url(#dpArrow)"/>
+
+          <text x="202" y="16" class="d-label">Ingestion</text>
+          <rect x="202" y="30" width="150" height="102" class="d-box"/>
+          <text x="277" y="70" class="d-text" text-anchor="middle">Validate</text>
+          <text x="277" y="92" class="d-text" text-anchor="middle">Deduplicate</text>
+          <text x="277" y="114" class="d-text" text-anchor="middle">Classify PII</text>
+
+          <line x1="352" y1="81" x2="408" y2="81" class="d-line" marker-end="url(#dpArrow)"/>
+
+          <text x="414" y="16" class="d-label">Modelling</text>
+          <rect x="414" y="30" width="150" height="46" class="d-box"/>
+          <text x="489" y="58" class="d-text" text-anchor="middle">Transform</text>
+          <rect x="414" y="86" width="150" height="46" class="d-box"/>
+          <text x="489" y="114" class="d-text" text-anchor="middle">Lineage · quality</text>
+
+          <line x1="564" y1="81" x2="620" y2="81" class="d-line" marker-end="url(#dpArrow)"/>
+
+          <text x="626" y="16" class="d-label">Serve</text>
+          <rect x="626" y="30" width="150" height="46" class="d-box"/>
+          <text x="701" y="58" class="d-text" text-anchor="middle">Warehouse tables</text>
+          <rect x="626" y="86" width="150" height="46" class="d-box d-box--accent"/>
+          <text x="701" y="114" class="d-text" text-anchor="middle">Retrieval index</text>
+
+          <line x1="776" y1="81" x2="826" y2="81" class="d-line" marker-end="url(#dpArrow)"/>
+          <rect x="826" y="58" width="54" height="46" class="d-box"/>
+          <text x="853" y="86" class="d-text" text-anchor="middle">AI</text>
+
+          <line x1="489" y1="132" x2="489" y2="168" class="d-line d-line--dashed"/>
+          <rect x="384" y="168" width="210" height="44" class="d-box"/>
+          <text x="489" y="195" class="d-text" text-anchor="middle">Freshness · SLAs · replay</text>
+
+          <line x1="0" y1="240" x2="880" y2="240" class="d-rule"/>
+          <text x="0" y="262" class="d-note">Quality gates run before data reaches the retrieval index.</text>
+          <defs>
+            <marker id="dpArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L6,3 L0,6" class="d-arrow"/>
+            </marker>
+          </defs>
+        </svg>
+      }
+      @case ('operations') {
+        <svg viewBox="0 0 880 300" role="img" aria-hidden="true" class="diagram__svg">
+          <text x="0" y="16" class="d-label">Change</text>
+          <rect x="0" y="30" width="150" height="46" class="d-box"/>
+          <text x="75" y="58" class="d-text" text-anchor="middle">Prompt · model · code</text>
+
+          <line x1="150" y1="53" x2="206" y2="53" class="d-line" marker-end="url(#opArrow)"/>
+
+          <text x="212" y="16" class="d-label">Gate</text>
+          <rect x="212" y="30" width="160" height="46" class="d-box d-box--accent"/>
+          <text x="292" y="58" class="d-text" text-anchor="middle">Evaluation suite</text>
+          <rect x="212" y="86" width="160" height="46" class="d-box"/>
+          <text x="292" y="114" class="d-text" text-anchor="middle">Release decision</text>
+
+          <line x1="372" y1="81" x2="428" y2="81" class="d-line" marker-end="url(#opArrow)"/>
+
+          <text x="434" y="16" class="d-label">Production</text>
+          <rect x="434" y="58" width="150" height="46" class="d-box"/>
+          <text x="509" y="86" class="d-text" text-anchor="middle">Serving system</text>
+
+          <line x1="584" y1="81" x2="640" y2="81" class="d-line" marker-end="url(#opArrow)"/>
+
+          <text x="646" y="16" class="d-label">Signals</text>
+          <rect x="646" y="30" width="150" height="30" class="d-box"/>
+          <text x="721" y="49" class="d-text" text-anchor="middle">Quality</text>
+          <rect x="646" y="66" width="150" height="30" class="d-box"/>
+          <text x="721" y="85" class="d-text" text-anchor="middle">Cost</text>
+          <rect x="646" y="102" width="150" height="30" class="d-box"/>
+          <text x="721" y="121" class="d-text" text-anchor="middle">Latency · errors</text>
+
+          <line x1="796" y1="81" x2="826" y2="81" class="d-line" marker-end="url(#opArrow)"/>
+          <rect x="826" y="58" width="54" height="46" class="d-box"/>
+          <text x="853" y="86" class="d-text" text-anchor="middle">Act</text>
+
+          <line x1="292" y1="132" x2="292" y2="168" class="d-line d-line--dashed"/>
+          <rect x="182" y="168" width="220" height="44" class="d-box"/>
+          <text x="292" y="195" class="d-text" text-anchor="middle">Rollback · runbook</text>
+
+          <line x1="646" y1="150" x2="396" y2="150" class="d-line d-line--dashed"/>
+          <line x1="396" y1="150" x2="396" y2="168" class="d-line d-line--dashed"/>
+
+          <line x1="0" y1="240" x2="880" y2="240" class="d-rule"/>
+          <text x="0" y="262" class="d-note">Quality is a release gate, not a dashboard.</text>
+          <defs>
+            <marker id="opArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <path d="M0,0 L3,3 L0,6" class="d-arrow"/>
+            </marker>
+          </defs>
+        </svg>
+      }
+    }
+  </div>
+
+  <p class="diagram__body">{{ bodyKey | translate }}</p>
+</figure>

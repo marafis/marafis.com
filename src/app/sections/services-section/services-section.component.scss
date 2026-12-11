@@ -3,6 +3,10 @@
 section {
   padding: $spacing-4xl 0;
   background: $black-2;
+
+  &.services--flush {
+    padding-top: clamp(3.5rem, 7vw, 5rem);
+  }
 }
 
 .services-header {
@@ -111,4 +115,31 @@ section {
   opacity: 0;
   transform: translateX(-8px);
   transition: opacity $transition-base, transform $transition-base;
+}
+
+// ── FOOTER LINK ──────────────────────────────────────────────────────
+.services-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 3.5rem;
+}
+
+.services-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.4rem;
+  color: $gold;
+  border-bottom: 0.5px solid $gold-line;
+  font-family: $font-sans;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: color $transition-base, border-color $transition-base;
+
+  &:hover {
+    color: $gold-light;
+    border-bottom-color: $gold;
+  }
 }

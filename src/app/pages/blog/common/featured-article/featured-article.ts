@@ -4,6 +4,7 @@ import {Article} from '@shared/models/Content.model';
 import {RouterLink} from '@angular/router';
 import {StrapiService} from '@core/services/strapi.service';
 import {TranslatePipe} from '@ngx-translate/core';
+import {ContentService} from '@core/services/content.service';
 
 
 @Component({
@@ -16,6 +17,7 @@ import {TranslatePipe} from '@ngx-translate/core';
 export class FeaturedArticle implements OnInit {
 
   private strapi = inject(StrapiService);
+  protected readonly content = inject(ContentService);
 
   @Input() featuredArticle: Article | null = null;
 

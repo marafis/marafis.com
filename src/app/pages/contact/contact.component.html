@@ -1,0 +1,59 @@
+<mrf-page-hero
+  eyebrow="pages.contact.eyebrow"
+  title="pages.contact.title1"
+  titleEmphasis="pages.contact.title-em"
+  subtitle="pages.contact.sub" />
+
+<section class="contact" aria-labelledby="contact-form-title">
+  <div class="container contact__layout">
+    <div class="contact__main" mrfReveal="left">
+      <div class="section-label">{{ 'contact.form.label' | translate }}</div>
+      <h2 id="contact-form-title" class="section-title">
+        {{ 'contact.form.title1' | translate }}
+        <em>{{ 'contact.form.title2' | translate }}</em>
+      </h2>
+      <mrf-contact-form />
+    </div>
+
+    <aside class="contact__aside" mrfReveal="right">
+      <div class="section-label">{{ 'sections.contact.channels-label' | translate }}</div>
+
+      <ul class="channel-list">
+        <li>
+          <a class="channel" href="mailto:hello@marafis.com">
+            <span class="channel__label">{{ 'sections.contact.email-label' | translate }}</span>
+            <span class="channel__value">hello&#64;marafis.com</span>
+            <span class="channel__note">{{ 'sections.contact.email-note' | translate }}</span>
+          </a>
+        </li>
+        <li>
+          <a class="channel" href="https://www.linkedin.com/company/marafis"
+             target="_blank" rel="noopener">
+            <span class="channel__label">{{ 'sections.contact.linkedin-label' | translate }}</span>
+            <span class="channel__value">linkedin.com/company/marafis</span>
+            <span class="channel__note">{{ 'sections.contact.linkedin-note' | translate }}</span>
+          </a>
+        </li>
+      </ul>
+
+      <h3 class="contact__next-title">{{ 'sections.contact.next-title' | translate }}</h3>
+      <ol class="next-list">
+        @for (step of [1, 2, 3]; track step) {
+          <li class="next-step">
+            <span class="next-step__num">0{{ step }}</span>
+            <div>
+              <h4 class="next-step__title">
+                {{ ('sections.contact.step-' + step + '-title') | translate }}
+              </h4>
+              <p class="next-step__body">
+                {{ ('sections.contact.step-' + step + '-body') | translate }}
+              </p>
+            </div>
+          </li>
+        }
+      </ol>
+
+      <p class="contact__note">{{ 'sections.contact.note' | translate }}</p>
+    </aside>
+  </div>
+</section>

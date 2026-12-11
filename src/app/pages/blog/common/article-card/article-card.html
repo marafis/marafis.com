@@ -1,7 +1,7 @@
 <!-- added [routerLink] so card links correctly to /insights/:category/:slug -->
 <article class="article-card"
          [routerLink]="['/insights', article?.category?.slug, article?.slug]">
-  <div class="card-tag">{{ article?.category?.name }}</div>
+  <div class="card-tag">{{ content.categoryLabel(article?.category?.name ?? '') }}</div>
   <h2 class="article-title">{{ article?.title }}</h2>
   <p class="article-excerpt">{{ article?.excerpt }}</p>
   <div class="article-footer">

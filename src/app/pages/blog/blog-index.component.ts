@@ -8,6 +8,8 @@ import {MostReadArticle} from '@pages/blog/common/most-read-article/most-read-ar
 import {ActivatedRoute, Router} from '@angular/router';
 import {ArticleTopics} from '@pages/blog/common/article-topics/article-topics';
 import {TranslatePipe} from '@ngx-translate/core';
+import {LocaleRoutingService} from '@core/services/locale-routing.service';
+import {ContentService} from '@core/services/content.service';
 
 @Component({
   selector: 'app-blog-index',
@@ -20,6 +22,8 @@ export class BlogIndexComponent implements OnInit{
   private strapiService = inject(StrapiService);
   private route = inject(ActivatedRoute);
   private router = inject(Router);
+  protected readonly localeRouting = inject(LocaleRoutingService);
+  protected readonly content = inject(ContentService);
 
   categories: string[] = ['All'];
   activeCategory: string | null = 'All';
@@ -67,13 +71,12 @@ export class BlogIndexComponent implements OnInit{
   }
 
   setCategory(category: string) {
-
-    if(category === 'All') {
-      this.router.navigate(['/insights']);
-      return;
-    }
-
-    this.router.navigate(['/insights', this.getCategorySlug(category)]);
+    const path = category === 'All'
+      ? '/insights'
+      : `/insights/${this.getCategorySlug(category)}`;
+    void this.router.navigateByUrl(
+      this.localeRouting.equivalentUrl(path, this.localeRouting.currentLocale()),
+    );
   }
 
   // helper used in template to compare display label against

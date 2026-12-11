@@ -1,0 +1,112 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.engagement {
+  padding: $spacing-4xl 0;
+  background: $black-2;
+}
+
+// ── HEADER ───────────────────────────────────────────────────────────
+.engagement__head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: end;
+  margin-bottom: 4rem;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+}
+
+// ── CARDS ────────────────────────────────────────────────────────────
+.engagement__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5px;
+  background: $gold-line;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.engagement__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem;
+  background: $black-2;
+  transition: background $transition-base;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 0.5px;
+    background: linear-gradient(90deg, transparent, $gold, transparent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform $transition-slow;
+  }
+
+  &:hover {
+    background: rgba(201, 168, 76, 0.04);
+
+    &::before {
+      transform: scaleX(1);
+    }
+  }
+}
+
+.engagement__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.engagement__index {
+  font-family: $font-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  color: $gold;
+}
+
+.engagement__duration {
+  font-family: $font-sans;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $white-dim;
+  border: 0.5px solid $gold-line;
+  padding: 0.35rem 0.7rem;
+  white-space: nowrap;
+}
+
+.engagement__name {
+  font-family: $font-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: $white;
+  margin: 0 0 0.9rem;
+}
+
+.engagement__desc {
+  font-family: $font-sans;
+  font-size: 0.82rem;
+  font-weight: 300;
+  line-height: 1.85;
+  color: $white-dim;
+  margin: 0;
+}

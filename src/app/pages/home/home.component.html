@@ -1,7 +1,81 @@
 <mrf-hero />
-<mrf-marquee />
-<mrf-services-section />
-<mrf-about />
+
+<!-- Positioning: what Marafis is, in one statement -->
+<section class="promise" aria-labelledby="promise-title">
+  <div class="container promise__inner">
+    <div class="section-label">{{ 'sections.promise.label' | translate }}</div>
+    <h2 id="promise-title" class="promise__statement">
+      {{ 'sections.promise.title' | translate }}
+    </h2>
+    <p class="promise__body">{{ 'sections.promise.body' | translate }}</p>
+  </div>
+</section>
+
+<!-- The six services as one delivery chain -->
+<mrf-delivery-chain />
+
+<!-- The three gaps that stall AI initiatives -->
+<section class="gaps" aria-labelledby="gaps-title">
+  <div class="container">
+    <div class="gaps__head" mrfReveal="up">
+      <div class="section-label">{{ 'sections.gaps.label' | translate }}</div>
+      <h2 id="gaps-title" class="section-title">
+        {{ 'sections.gaps.title1' | translate }}
+        <em>{{ 'sections.gaps.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'sections.gaps.body' | translate }}</p>
+    </div>
+
+    <div class="gaps__grid">
+      @for (gap of gaps; track gap; let i = $index) {
+        <article class="gap" mrfReveal="up" [revealDelay]="i * 0.08">
+          <h3 class="gap__title">
+            {{ ('sections.gaps.items.' + gap + '.title') | translate }}
+          </h3>
+          <p class="gap__body">
+            {{ ('sections.gaps.items.' + gap + '.body') | translate }}
+          </p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- The delivery model -->
 <mrf-process />
-<mrf-industries />
+
+<!-- Advisory entry offer -->
+<mrf-entry-offer />
+
+<!-- Technical credibility preview -->
+<section class="credibility" aria-labelledby="credibility-title">
+  <div class="container">
+    <div class="credibility__head" mrfReveal="up">
+      <div class="section-label">{{ 'credibility.preview.label' | translate }}</div>
+      <h2 id="credibility-title" class="section-title">
+        {{ 'credibility.preview.title1' | translate }}
+        <em>{{ 'credibility.preview.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'credibility.preview.body' | translate }}</p>
+    </div>
+
+    <div class="credibility__grid">
+      @for (artefact of artefacts; track artefact.id; let i = $index) {
+        <a class="credibility__card" [routerLink]="link('/services/' + artefact.serviceSlug)"
+           mrfReveal="up" [revealDelay]="i * 0.06">
+          <span class="credibility__label">{{ 'common.referenceLabel' | translate }}</span>
+          <span class="credibility__name">
+            {{ ('credibility.artefacts.' + artefact.id + '.title') | translate }}
+          </span>
+          <span class="credibility__body">
+            {{ ('credibility.artefacts.' + artefact.id + '.body') | translate }}
+          </span>
+        </a>
+      }
+    </div>
+
+    <p class="credibility__note">{{ 'credibility.preview.note' | translate }}</p>
+  </div>
+</section>
+
 <mrf-cta />

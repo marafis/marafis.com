@@ -1,0 +1,87 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.principles {
+  padding: $spacing-4xl 0;
+  background: $black;
+}
+
+.principles__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 6rem;
+  align-items: start;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+// ── INTRO ────────────────────────────────────────────────────────────
+.principles__intro {
+  position: sticky;
+  top: 8rem;
+
+  @include responsive($bp-laptop) {
+    position: static;
+  }
+}
+
+// ── LIST ─────────────────────────────────────────────────────────────
+.principles__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 0.5px solid $gold-line;
+}
+
+.principles__item {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: 1.5rem;
+  padding: 2rem 0;
+  border-bottom: 0.5px solid $gold-line;
+  transition: background $transition-base;
+
+  &:hover {
+    background: rgba(201, 168, 76, 0.025);
+
+    .principles__num {
+      color: $gold-light;
+    }
+  }
+
+  @include responsive($bp-mobile) {
+    grid-template-columns: 2.25rem 1fr;
+    gap: 1rem;
+  }
+}
+
+.principles__num {
+  font-family: $font-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  color: $gold;
+  padding-top: 0.4rem;
+  transition: color $transition-base;
+}
+
+.principles__title {
+  font-family: $font-serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: $white;
+  margin: 0 0 0.6rem;
+}
+
+.principles__text {
+  @include body-text;
+  margin: 0;
+  font-size: 0.85rem;
+  max-width: 46ch;
+}

@@ -1,42 +1,336 @@
 {
   "nav": {
-    "home": "Startseite",
+    "primary": "Hauptnavigation",
+    "home": "Start",
     "services": "Leistungen",
     "about": "Über uns",
-    "approach": "Vorgehensweise",
+    "approach": "Vorgehen",
     "industries": "Branchen",
-    "insights": "Einblicke",
-    "engage": "Kontakt aufnehmen",
-    "technology-consultancy": "Technologieberatung"
-  },
-  "services": {
-    "label": "Unsere Expertise",
-    "title": "Was wir liefern",
-    "body": "Wir bringen jahrzehntelange praktische Erfahrung in Softwareentwicklung und Architektur in jede Zusammenarbeit ein."
-  },
-
-  "cta": {
-    "title": "Bereit, etwas Außergewöhnliches zu schaffen?",
-    "email": "Nachricht senden",
-    "services": "Leistungen ansehen",
+    "how-we-work": "So arbeiten wir",
     "contact": "Kontakt",
-    "linkedin": "Auf LinkedIn verbinden",
+    "engage": "Anfragen",
+    "open-menu": "Menü öffnen",
+    "close-menu": "Menü schließen",
+    "brand-tagline": "Praktische KI-Entwicklung"
+  },
+  "sections": {
+    "hero": {
+      "eyebrow": "KI-Engineering-Beratung",
+      "headline1": "Ihr KI-Engineering-Partner",
+      "headline2-part1": "Von der Idee bis zur ",
+      "headline2-part2": "Produktion",
+      "sub": "Marafis ist eine inhabergeführte KI-Engineering-Beratung. Wir helfen Ihnen, die richtige KI-Chance zu finden, die Architektur zu entwerfen, sie zu bauen, in Ihre Systeme zu integrieren und in Produktion zu bringen — und übergeben dann die Verantwortung.",
+      "cta1": "Leistungen ansehen",
+      "cta2": "Gespräch beginnen",
+      "scroll": "Scrollen"
+    },
+    "services": {
+      "section-label": "Unsere Expertise",
+      "section-title1": "Was wir",
+      "section-title2": "liefern",
+      "section-body": "Sechs Disziplinen, ein Ergebnis: KI-Systeme, die zuverlässig in Ihrer Umgebung laufen, unter Ihrer Governance und auf Ihren Daten.",
+      "explore": "Entdecken",
+      "view-all": "Alle Leistungen ansehen",
+      "service-item": {
+        "solution": {
+          "name": "KI-Architektur & Readiness",
+          "description": "Use-Case-Triage, Zielarchitektur und eine Build-or-Buy-Position, die Sie vertreten können — inklusive Guardrails, Datengrenzen und Kostenmodell, bevor auch nur eine Zeile Code entsteht."
+        },
+        "cloud": {
+          "name": "KI-Anwendungsentwicklung",
+          "description": "Retrieval-Assistenten, Agenten und Copiloten, für den Produktivbetrieb entwickelt: Retrieval-Qualität, Evaluation-Harnesses, Human-in-the-Loop und messbare Genauigkeit."
+        },
+        "microservices": {
+          "name": "Enterprise-Integration",
+          "description": "Modelle mit den Systemen verbinden, die Ihr Geschäft am Laufen halten — Events, APIs und Tool-Schichten, die bestehende Verträge, Legacy-Vorgaben und Sicherheitsgrenzen respektieren."
+        },
+        "digital": {
+          "name": "KI & Datenplattformen",
+          "description": "Retrieval-Pipelines, Vektor- und relationale Speicher, Lineage und Qualitätskontrollen — das Datenfundament, das Antworten belegt und prüfbar hält."
+        },
+        "dev-ops": {
+          "name": "Cloud & Plattformmodernisierung",
+          "description": "Landing Zones, Kontrolle der Inferenzkosten und Delivery-Pipelines für Modelle und Services, damit KI-Workloads skalieren, ohne Budgets oder Betrieb zu sprengen."
+        },
+        "ai": {
+          "name": "KI-Betrieb in der Produktion",
+          "description": "Evaluations-Suites, Observability, Guardrails und Incident-Bereitschaft — die Disziplin, die Qualität, Latenz und Ausgaben nach dem Launch unter Kontrolle hält."
+        }
+      }
+    },
+    "about": {
+      "who-we-are": "Wer wir sind",
+      "title-part1": "Eine ingenieurgeführte",
+      "title-part2": "Praxis",
+      "title-part3": ", keine Liefermaschine",
+      "section-body-part1": "Marafis ist eine inhabergeführte KI-Engineering-Beratung. Wer den Umfang festlegt, setzt das Projekt auch um — Architektur, Code, Evaluation und das Gespräch mit Ihrem Team.",
+      "section-body-part2": "Wenn ein Projekt mehr Hände braucht als ein Ingenieur, holt Marafis für die Teile, die es brauchen, Spezialisten dazu — unter derselben Verantwortung. Zwischen Ihnen und der Arbeit liegt keine weitere Ebene.",
+      "years-experience": "Jahre Enterprise-Engineering",
+      "projects-delivered": "Umgesetzte Plattformen",
+      "industry-sectors": "Betreute Branchen",
+      "cloud-platforms": "Cloud-Plattformen",
+      "pillar-text1-strong": "Architektur zuerst.",
+      "pillar-text1": "Modelle ändern sich jedes Quartal; Grenzen, Verträge und Datenmodell nicht. Wir entwerfen die Nahtstellen vor den Prompts.",
+      "pillar-text2-strong": "Umsetzung aus erster Hand.",
+      "pillar-text2": "Der Ingenieur, der den Umfang abstimmt, schreibt den Code und führt die Evaluationen durch — keine Übergabe an ein Team, das Sie nie getroffen haben.",
+      "pillar-text3-strong": "Ehrlich bei den Grenzen.",
+      "pillar-text3": "Wenn KI die falsche Antwort ist, sagen wir das. Dieses Gespräch ist vor der Umsetzung deutlich günstiger als danach."
+    },
+    "approach": {
+      "section-label": "Unser Vorgehen",
+      "approach1-title1": "Sechs Phasen,",
+      "approach1-title2": "ein Bogen",
+      "section-body": "Jede Zusammenarbeit folgt demselben Rhythmus — kurz genug, um den Schwung zu halten, gründlich genug, dass die Produktion nie zur Überraschung wird.",
+      "processSteps": {
+        "discovery": {
+          "title": "Rahmen",
+          "description": "Wir hinterfragen den Use Case, die Daten, die Randbedingungen und die Wirtschaftlichkeit — und entscheiden gemeinsam, was wirklich gebaut werden sollte."
+        },
+        "design": {
+          "title": "Prototyp",
+          "description": "Ein schmaler vertikaler Durchstich auf Ihren echten Daten und Systemen, in Wochen umgesetzt, sodass Machbarkeit und Nutzen belegt statt angenommen sind."
+        },
+        "delivery": {
+          "title": "Produktivierung",
+          "description": "Härtung: Evaluation, Guardrails, Observability, Kosten und Latenz. Der Punkt, an dem aus einer Demonstration ein System wird."
+        },
+        "evolution": {
+          "title": "Verankerung",
+          "description": "Dokumentation, Befähigung und Übergabe — oder eine fortgesetzte Partnerschaft als eingebettete Engineering-Kapazität."
+        },
+        "discover": {
+          "title": "Entdecken",
+          "description": "Das Geschäftsproblem verstehen, die beteiligten Systeme, die Randbedingungen und wer für das Ergebnis verantwortlich ist."
+        },
+        "frame": {
+          "title": "Rahmen",
+          "description": "Einigen, was Erfolg bedeutet, was außerhalb des Umfangs liegt und welche Architekturentscheidungen zuerst fallen müssen."
+        },
+        "prototype": {
+          "title": "Prototyp",
+          "description": "Einen schmalen vertikalen Schnitt gegen echte Daten und echte Systeme bauen, damit Machbarkeit gezeigt und nicht angenommen wird."
+        },
+        "productionise": {
+          "title": "Härten",
+          "description": "Härten: Evaluation, Guardrails, Observability, Kosten und Fehlerverhalten. Hier wird aus einer Demo ein System."
+        },
+        "embed": {
+          "title": "Verankern",
+          "description": "Im Team und mit Ihren Werkzeugen arbeiten — Pairing, Review und Entscheidungen dort dokumentiert, wo Ihre Entwickler sie finden."
+        },
+        "transfer": {
+          "title": "Übergeben",
+          "description": "Dokumentation, Befähigung und eine bewusste Übergabe, damit die Verantwortung bei Ihnen liegt und nicht bei uns."
+        }
+      }
+    },
+    "industries": {
+      "section-label": "Branchen, die wir bedienen",
+      "industry": "Branche",
+      "expertise": "Expertise",
+      "industries-right-industries-quote": "Die wertvollsten KI-Systeme sind die unspektakulärsten: gegründet auf sauberen Daten, begrenzt durch klare Regeln und getragen von den Menschen, die sie nutzen.",
+      "industries-right-section-body": "Regulierung, gewachsene Systemlandschaften und Datenempfindlichkeit unterscheiden sich in jeder Branche. Wir bringen die Domänenkenntnis mit, um KI zu entwerfen, die Prüfende ebenso überzeugt, wie sie Nutzenden dient."
+    },
+    "cta": {
+      "title-part1": "Bereit, von",
+      "title-part2": "der Idee zur Produktion zu gehen?",
+      "section-body": "Ob Sie Ihren ersten Use Case auswählen, einen Piloten härten oder die Plattform darunter modernisieren — beginnen Sie mit einem Gespräch darüber, wo Sie tatsächlich stehen.",
+      "details": "Nennen Sie uns das Problem, die Randbedingungen und was bereits versucht wurde. Wir sagen Ihnen ehrlich, ob wir helfen können und welcher erste Schritt sinnvoll ist.",
+      "send": "Nachricht senden",
+      "services": "Leistungen ansehen"
+    },
+    "tech": {
+      "label": "Technologie-Stack",
+      "title": "Bewährte Stacks, auf KI angewendet",
+      "body": "Wir sind pragmatisch beim Tooling: die Plattformen, die Sie bereits betreiben, erweitert nur dort, wo KI wirklich etwas Neues verlangt."
+    },
+    "engagement": {
+      "section-label": "Formen der Zusammenarbeit",
+      "section-title1": "Drei Wege zur",
+      "section-title2": "Zusammenarbeit",
+      "section-body": "Der Umfang folgt dem Problem, nicht umgekehrt — vom fokussierten Beratungs-Sprint bis zum Ingenieur, der in Ihrem Team mitarbeitet.",
+      "models": {
+        "advisory": {
+          "name": "Architektur-Sprint",
+          "duration": "2–4 Wochen",
+          "description": "Ein Projekt mit festem Umfang: Use-Case-Triage, Zielarchitektur, Delivery-Roadmap und eine ehrliche Build-or-Buy-Empfehlung."
+        },
+        "build": {
+          "name": "Build-Sprint",
+          "duration": "6–12 Wochen",
+          "description": "Eine produktionsreife Fähigkeit, durchgängig umgesetzt — Retrieval, Integration, Evaluation und die operativen Schutzmechanismen darum herum."
+        },
+        "embedded": {
+          "name": "Eingebettetes Engineering",
+          "duration": "Laufend",
+          "description": "Ein Senior-Entwickler in Ihrem Team: Architektur, Code, Reviews und Befähigung, im Rhythmus eines Kollegen, nicht eines Dienstleisters."
+        }
+      }
+    },
+    "principles": {
+      "section-label": "Arbeitsprinzipien",
+      "section-title1": "Wie wir",
+      "section-title2": "arbeiten",
+      "section-body": "Bewusst klein. Die Art, wie wir arbeiten, ist das Produkt.",
+      "items": {
+        "evidence": {
+          "title": "Belege statt Begeisterung.",
+          "description": "Was sich nicht evaluieren lässt, ist nicht bereit. Erfolgskriterien werden festgelegt, bevor gebaut wird."
+        },
+        "scope": {
+          "title": "Kleine Systeme, klein gehalten.",
+          "description": "Enger Umfang, klare Datengrenzen und Komponenten, die sich austauschen lassen, wenn sich die Modelllandschaft verschiebt."
+        },
+        "transfer": {
+          "title": "Ihr Team, nicht unseres.",
+          "description": "Wissensweitergabe gehört zur Umsetzung. Wir hinterlassen Dokumentation, Tests und Menschen, die das System betreiben können."
+        },
+        "honesty": {
+          "title": "Ehrlich bei den Grenzen.",
+          "description": "Wenn KI die falsche Antwort ist, sagen wir das. Dieses Gespräch ist vor der Umsetzung deutlich günstiger als danach."
+        }
+      }
+    },
+    "contact": {
+      "channels-label": "Direkt",
+      "email-label": "E-Mail",
+      "email-note": "Der schnellste Weg — persönlich gelesen und beantwortet.",
+      "linkedin-label": "LinkedIn",
+      "linkedin-note": "Hintergrund, Texte und aktuelle Arbeit.",
+      "web-label": "Website",
+      "web-note": "Leistungen, Vorgehen und Einblicke im Detail.",
+      "next-title": "Wie es weitergeht",
+      "step-1-title": "Ihre Nachricht",
+      "step-1-body": "Eine kurze Beschreibung der Herausforderung und wo Sie im Prozess stehen.",
+      "step-2-title": "Ein Gespräch",
+      "step-2-body": "Dreißig Minuten, um die Passung zu prüfen und Ihre Randbedingungen zu verstehen.",
+      "step-3-title": "Ein schriftlicher Weg",
+      "step-3-body": "Optionen, Abfolge und ein realistischer Weg in den Produktivbetrieb — unverbindlich.",
+      "note": "Jede Anfrage wird persönlich gelesen und beantwortet."
+    },
+    "promise": {
+      "label": "Was Marafis ist",
+      "title": "Ein Engineering-Partner über den gesamten Weg — kein Anbieter, der nur ein Ende davon abdeckt.",
+      "body": "Die meisten KI-Initiativen scheitern zwischen dem Pilotprojekt und den Systemen, die das Geschäft tragen. Marafis arbeitet genau in dieser Lücke: die Chance bewerten, die Lösung entwickeln, sie integrieren und Verantwortung übernehmen, bis sie in Produktion läuft."
+    },
+    "chain": {
+      "label": "Die Leistungskette",
+      "title1": "Sechs Leistungen,",
+      "title2": "eine Kette",
+      "body": "Die Leistungen sind kein Menü. Sie greifen ineinander: Grundlagen, eine KI-Schicht, Umsetzung und der Betrieb, der alles am Laufen hält. Buchen Sie eine Disziplin oder den gesamten Weg.",
+      "groups": {
+        "foundation": {
+          "title": "Grundlagen",
+          "body": "Plattformen und Daten, auf die sich KI tatsächlich verlassen kann."
+        },
+        "ai-layer": {
+          "title": "KI-Schicht",
+          "body": "Gemeinsam genutzte, governierte Fähigkeiten, die viele Anwendungen nutzen können."
+        },
+        "build": {
+          "title": "Umsetzung",
+          "body": "Die Anwendungen und Agenten, die die Arbeit erledigen."
+        },
+        "sustain": {
+          "title": "Betrieb",
+          "body": "Evaluation, Observability und Kostenkontrolle in der Produktion."
+        }
+      }
+    },
+    "gaps": {
+      "label": "Wo KI stecken bleibt",
+      "title1": "Drei Lücken zwischen Pilot",
+      "title2": "und Produktion",
+      "body": "Fast jede ins Stocken geratene KI-Initiative scheitert an einer von drei Stellen. Es sind Engineering-Probleme, keine Modellprobleme.",
+      "items": {
+        "production": {
+          "title": "Produktionsdisziplin",
+          "body": "Retrieval-Qualität, Evaluation, Guardrails und Fehlerverhalten — entschieden vor dem Start, nicht nach dem ersten Vorfall."
+        },
+        "integration": {
+          "title": "Integrationskompetenz",
+          "body": "Modelle zählen erst, wenn sie die führenden Systeme erreichen: APIs, Events, Berechtigungen und Altlasten."
+        },
+        "operation": {
+          "title": "Messbarer Betrieb",
+          "body": "Qualität, Latenz und Kosten pro Entscheidung kontinuierlich beobachtet — damit dem System auch ein Jahr nach der Übergabe noch zu trauen ist."
+        }
+      }
+    },
+    "entry": {
+      "label": "Wo Sie starten",
+      "title1": "KI-Architektur &",
+      "title2": "Reifegrad",
+      "body": "Wenn Sie nicht sicher sind, was sich zu bauen lohnt, starten Sie hier. Eine Beratungsleistung, die aus einem Vorhaben eine klar abgegrenzte, belastbare Entscheidung macht — bevor Sie sich auf eine Umsetzung festlegen.",
+      "includes": "Was die Bewertung umfasst",
+      "points": {
+        "scope": "Eine priorisierte Liste möglicher Use Cases, bewertet nach Nutzen und Machbarkeit.",
+        "architecture": "Eine Skizze der Zielarchitektur und die wesentlichen Architekturentscheidungen, mit ausgewiesenen Abwägungen.",
+        "data": "Eine Einschätzung der Reife von Daten, Integrationspunkten, Berechtigungen und Governance-Vorgaben.",
+        "roadmap": "Eine sequenzierte Roadmap, eine ehrliche Haltung zu Build versus Buy und ein empfohlener nächster Schritt."
+      },
+      "note": "Der Umfang wird vor Arbeitsbeginn mit Ihnen abgestimmt. Für Arbeit, die wir nicht abgegrenzt haben, nennen wir keinen Festpreis und keinen Zeitplan.",
+      "cta": "Bewertung anfragen"
+    }
+  },
+  "pages": {
+    "services": {
+      "eyebrow": "Leistungen",
+      "title1": "KI-Engineering,",
+      "title-em": "von Anfang bis Ende",
+      "sub": "Sechs Disziplinen, die sich zu einer Leistungskette fügen — buchen Sie den Teil, den Sie brauchen, oder den gesamten Weg von der Bewertung bis in die Produktion."
+    },
+    "howWeWork": {
+      "eyebrow": "Wie wir arbeiten",
+      "title1": "Gründlichkeit ohne",
+      "title-em": "Theater",
+      "sub": "Ein individuell geführtes Betriebsmodell für kurze Rückkopplungsschleifen, explizite Entscheidungen und produktionsreife Übergabe."
+    },
+    "about": {
+      "eyebrow": "Über Marafis",
+      "title1": "Eine ingenieurgeführte",
+      "title-em": "Praxis",
+      "sub": "Angewandt auf den folgenreichsten Technologieschub des Jahrzehnts — mit der Person im Raum, die die Arbeit macht."
+    },
+    "contact": {
+      "eyebrow": "Kontakt",
+      "title1": "Beginnen Sie ein",
+      "title-em": "Gespräch",
+      "sub": "Sagen Sie uns, wo Sie stehen: ein erster Use Case, ein stockender Pilot oder eine Plattform, die KI endlich richtig tragen soll."
+    },
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Seite nicht gefunden",
+      "body": "Die angeforderte Seite wurde nicht gefunden. Sie wurde möglicherweise verschoben, oder die Adresse ist unvollständig.",
+      "cta": "Zur Startseite"
+    }
+  },
+  "cta": {
+    "linkedin": "Auf LinkedIn vernetzen",
     "facebook": "Auf Facebook folgen"
   },
-
   "footer": {
-    "footer-brand": "Hochwertige Technologielösungen für Unternehmen mit höchsten Qualitätsansprüchen. Architektur, Cloud und digitale Transformation – mit Präzision und Sorgfalt umgesetzt.",
-    "tagline": "Mit Präzision entwickelt. Mit Integrität geliefert.",
-    "copy": "Marafis Technology Consultancy. Alle Rechte vorbehalten.",
+    "footer-brand": "Praktische KI-Entwicklung für Unternehmen, die darauf angewiesen sind, dass sie funktioniert. Architektur, Integration und Umsetzung — geführt von der Person, die die Arbeit macht.",
+    "tagline": "Mit Gründlichkeit entwickelt. Mit Integrität umgesetzt.",
+    "copy": "Marafis. Alle Rechte vorbehalten.",
     "company": "Unternehmen",
     "services": "Leistungen",
     "about": "Über uns",
-    "our-approach": "Unsere Vorgehensweise",
+    "our-approach": "Unser Vorgehen",
     "industries": "Branchen",
-    "contact-us": "Kontakt"
+    "contact-us": "Kontakt",
+    "serviceItems": {
+      "aiArchitecture": "KI-Architektur & Readiness",
+      "aiApplication": "KI-Anwendungsentwicklung",
+      "enterpriseIntegration": "Enterprise-Integration",
+      "aiDataPlatforms": "KI & Datenplattformen",
+      "platformModernisation": "Plattformmodernisierung",
+      "aiOperations": "KI-Betrieb in der Produktion"
+    }
   },
-
   "blog": {
+    "allCategories": "Alle",
+    "englishStatus": "Die Beiträge der Rubrik Einblicke erscheinen derzeit auf Englisch.",
     "readMore": "Artikel lesen",
     "relatedTitle": "Verwandte Einblicke",
     "relatedLabel": "Weiterlesen",
@@ -44,169 +338,718 @@
     "backToAll": "Alle Einblicke",
     "share": "Teilen",
     "related": "Verwandt",
-    "insights": "Einblicke",
     "reading": "Lesezeit",
-    "back-to-insights": "Zurück zu Einblicken",
+    "back-to-insights": "Zurück zu den Einblicken",
     "topics": "Themen",
-    "most-read": "Meist gelesen",
-    "recent-articles": "Neueste Artikel",
-    "featured-article": "Hervorgehobener Artikel",
+    "most-read": "Meistgelesen",
+    "recent-articles": "Neuere Artikel",
+    "featured-article": "Empfohlener Artikel",
     "principal-architect": "Principal Architect",
     "read": "Lesen",
-
     "cta": {
-      "heading": "Bauen Sie etwas, das",
-      "heading-sub": "Bestand hat?",
-      "body": "Marafis bringt über 20 Jahre Erfahrung in Architektur und Engineering für Unternehmen ein, die nachhaltige und skalierbare Systeme benötigen.",
+      "heading": "Sie bauen etwas, das",
+      "heading-sub": "Bestand haben soll?",
+      "body": "Marafis bringt praktische Architektur- und Engineering-Erfahrung in Unternehmen, die Systeme für die lange Frist brauchen.",
       "contact": "Kontakt aufnehmen",
       "services": "Leistungen ansehen"
     },
-
     "hero": {
-      "eyebrow": "Einblicke & Perspektiven",
+      "eyebrow": "Einblicke &amp; Perspektiven",
       "title1": "Denken in",
       "title2": "Systemen",
-      "sub": "Architekturentscheidungen, Cloud-Strategie und Engineering-Leadership – von Marafis."
+      "sub": "Architekturentscheidungen, KI-Umsetzung und Engineering-Führung — aus der Beratung Marafis."
     }
   },
-
   "industries": {
     "financial": "Finanzdienstleistungen",
     "insurance": "Versicherungen & InsurTech",
     "e-commerce": "E-Commerce & Handel",
     "telecommunications": "Telekommunikation",
-    "cloud": "Cloud- & SaaS-Plattformen",
-    "enterprise": "Unternehmen & B2B"
+    "cloud": "Cloud & SaaS-Plattformen",
+    "enterprise": "Enterprise & B2B"
   },
-
   "marqueeItems": {
+    "ai-architecture": "KI-Architektur",
+    "retrieval-rag": "Retrieval & RAG",
+    "agentic-workflows": "Agentische Workflows",
+    "enterprise-integration": "Enterprise-Integration",
+    "ai-data-platforms": "KI & Datenplattformen",
+    "model-evaluation": "Modell-Evaluation",
+    "mlops-observability": "LLMOps & Observability",
+    "production-readiness": "Produktionsbereitschaft"
+  },
+  "pageMeta": {
+    "home": {
+      "title": "Marafis | Praktisches KI-Engineering",
+      "description": "KI-Engineering für Sie, von der Idee bis zur Produktion. Inhabergeführte KI-Architektur, Anwendungsentwicklung, Integration, Datenplattformen, Modernisierung."
+    },
+    "services": {
+      "title": "KI-Engineering-Leistungen | Marafis",
+      "description": "Sechs Disziplinen, die sich zu durchgängigem KI-Engineering fügen: Anwendungen, Plattformen, Agenten, Modernisierung, Daten und KI-Betrieb in der Produktion."
+    },
+    "howWeWork": {
+      "title": "Wie wir arbeiten | Marafis",
+      "description": "Vor Ort eingesetztes Engineering in der Praxis: sechs Phasen von der Analyse bis zur Übergabe, umgesetzt von dem Ingenieur, der den Umfang festlegt und liefert."
+    },
+    "about": {
+      "title": "Über Marafis",
+      "description": "Marafis ist eine inhabergeführte KI-Engineering-Beratung: Architektur, Umsetzung und Übergabe durch den Ingenieur, der die Arbeit macht, ohne Zwischenebene."
+    },
+    "contact": {
+      "title": "Kontakt Marafis",
+      "description": "Sprechen Sie über einen KI-Use-Case, einen stockenden Piloten oder eine Plattform, die KI endlich richtig tragen soll. Direkter Kontakt zum Ingenieur."
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden | Marafis",
+      "description": "Die angeforderte Seite von Marafis wurde nicht gefunden."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "Zum Hauptinhalt springen"
+  },
+  "language": {
+    "groupLabel": "Sprache wählen",
+    "english": "Auf Englisch wechseln",
+    "dutch": "Auf Niederländisch wechseln",
+    "german": "Auf Deutsch wechseln"
+  },
+  "insightsCategories": {
     "solution-architecture": "Lösungsarchitektur",
     "cloud-transformation": "Cloud-Transformation",
     "microservices-design": "Microservices-Design",
     "ai-enabled-systems": "KI-gestützte Systeme",
+    "ai-engineering": "KI & Engineering",
     "devops-observability": "DevOps & Observability",
-    "platform-engineering": "Plattform-Engineering",
+    "platform-engineering": "Platform Engineering",
     "digital-modernisation": "Digitale Modernisierung",
-    "event-driven-architecture": "Event-Driven Architektur"
+    "event-driven-architecture": "Event-getriebene Architektur"
   },
-
-  "sections": {
-    "about": {
-      "who-we-are": "Wer wir sind",
-      "title-part1": "Wo",
-      "title-part2": "technische Tiefe",
-      "title-part3": "auf strategische Vision trifft",
-
-      "section-body-part1": "Marafis ist eine spezialisierte Technologieberatung, gegründet auf einer klaren Überzeugung: Herausragende Software- und Architekturentscheidungen sind die wertvollste Investition eines Unternehmens. Wir bringen über 20 Jahre praktische Erfahrung in Engineering und technischer Führung in jedes Projekt ein.",
-
-      "section-body-part2": "Von Greenfield-Plattformen bis hin zu komplexen Legacy-Modernisierungen – in den Bereichen Finance, Versicherungen, E-Commerce und Telekommunikation haben wir die wichtigsten Initiativen erfolgreich begleitet.",
-
-      "years-experience": "Jahre Erfahrung",
-      "projects-delivered": "Abgeschlossene Projekte",
-      "industry-sectors": "Branchen",
-      "cloud-platforms": "Cloud-Plattformen",
-
-      "pillar-text1-strong": "Architektur als Grundlage.",
-      "pillar-text1": "Wir entwerfen, bevor wir entwickeln – jede Entscheidung ist bewusst, dokumentiert und auf Ihre Geschäftsziele ausgerichtet.",
-
-      "pillar-text2-strong": "Praktische Umsetzung.",
-      "pillar-text2": "Wir liefern keine reinen Konzeptpapiere. Unsere Berater schreiben Code, führen Teams und übernehmen Verantwortung bis zur Umsetzung.",
-
-      "pillar-text3-strong": "Ergebnisorientierte Partnerschaft.",
-      "pillar-text3": "Unser Erfolg misst sich an Ihrem Erfolg – kürzere Time-to-Market, geringeres Risiko und nachhaltige Plattformen."
-    },
-
-    "cta": {
-      "title-part1": "Bereit, etwas",
-      "title-part2": "Außergewöhnliches zu schaffen?",
-
-      "section-body": "Ob neue Plattformarchitektur, Modernisierung eines Legacy-Systems oder Beschleunigung Ihrer Cloud-Migration – Marafis bringt die notwendige Expertise mit.",
-
-      "details": "Kontaktieren Sie uns für ein unverbindliches Erstgespräch, um Ihre Herausforderungen zu verstehen und mögliche Lösungen zu besprechen.",
-
-      "send": "Nachricht senden",
-      "services": "Leistungen ansehen"
-    },
-
-    "hero": {
-      "eyebrow": "Premium-Technologieberatung",
-      "headline1": "Architektur für Systeme",
-      "headline2-part1": "Gebaut, um",
-      "headline2-part2": "zu bestehen",
-
-      "sub": "Wir arbeiten mit zukunftsorientierten Unternehmen zusammen, um skalierbare Technologieplattformen zu entwerfen, zu entwickeln und weiterzuentwickeln – von Cloud-nativer Architektur bis KI-gestützter Transformation.",
-
-      "cta1": "Leistungen entdecken",
-      "cta2": "Gespräch starten",
-      "scroll": "Scrollen"
-    },
-
-    "industries": {
-      "section-label": "Branchen, die wir bedienen",
-      "industry": "Branche",
-      "expertise": "Expertise",
-      "industries-right-industries-quote": "Die besten Systeme sind jene, die verständlich, anpassbar und zuverlässig bleiben – lange nachdem die Architekten das Projekt verlassen haben.",
-      "industries-right-section-body": "Wir bringen tiefes Branchenverständnis in jede Zusammenarbeit ein. Das Verständnis regulatorischer, operativer und geschäftlicher Anforderungen ermöglicht es uns, Systeme zu entwerfen, die nicht nur technisch korrekt, sondern auch praxisgerecht sind."
-    },
-
-    "services": {
-      "section-label": "Unsere Expertise",
-      "section-title1": "Was wir",
-      "section-title2": "liefern",
-      "section-body": "Wir bringen jahrzehntelange Erfahrung in Engineering und Architektur in jedes Projekt ein und entwickeln Systeme, die robust, sicher und langfristig skalierbar sind.",
-
-      "service-item": {
-        "solution": {
-          "name": "Lösungs- & Systemarchitektur",
-          "description": "End-to-End-Architekturdesign, abgestimmt auf Ihren Geschäftskontext – skalierbare und sichere Blaupausen für Ihre digitale Plattform."
-        },
-        "cloud": {
-          "name": "Cloud-Transformation",
-          "description": "Strategische Migration und Modernisierung auf AWS, GCP und Azure – Multi-Cloud-Architekturen für Leistung, Effizienz und Resilienz."
-        },
-        "microservices": {
-          "name": "Microservices & Event-Driven Design",
-          "description": "Zerlegung von Monolithen, Domain-Driven Design und eventgetriebene Architekturen, die unabhängig skalieren und sich weiterentwickeln."
-        },
-        "digital": {
-          "name": "Digitale Modernisierung",
-          "description": "Modernisierung bestehender Systeme unter Beibehaltung geschäftlicher Werte und Reduktion technischer Schulden."
-        },
-        "dev-ops": {
-          "name": "DevOps & Plattform-Engineering",
-          "description": "CI/CD-Pipelines, Infrastructure-as-Code, Observability-Plattformen und Developer-Tools zur Beschleunigung der Entwicklung."
-        },
-        "ai": {
-          "name": "KI-gestützte Lösungen",
-          "description": "Integration von KI und Machine Learning in Produkte und Prozesse – von Architekturberatung bis zu produktiven KI-Systemen."
+  "services": {
+    "hub": {
+      "proposition": {
+        "label": "Die Praxis",
+        "title1": "KI-Engineering von Anfang bis Ende,",
+        "title2": "kein Leistungsmenü",
+        "body": "Marafis begleitet ein Geschäftsproblem von der Bewertung bis in die Produktion. Die sechs Disziplinen unten zeigen, wie diese Arbeit organisiert ist — buchen Sie eine oder den gesamten Weg."
+      },
+      "router": {
+        "label": "Finden Sie Ihren Einstieg",
+        "title1": "Wo stehen",
+        "title2": "Sie heute?",
+        "body": "Wählen Sie den Satz, der am nächsten kommt. Er verweist auf die Disziplin, die meist passt — keine Diagnose.",
+        "legend": "Welcher Satz trifft auf Sie zu?",
+        "resultLabel": "Empfohlener nächster Schritt",
+        "entryOfferLink": "Starten Sie mit einer Bewertung von KI-Architektur und Reifegrad",
+        "symptoms": {
+          "unsure": {
+            "label": "Wir wollen KI nutzen, wissen aber nicht, wo wir anfangen sollen.",
+            "answer": "Beginnen Sie mit einer Bewertung: Zuerst gilt es herauszufinden, welcher Use Case wirklich zu bauen lohnt."
+          },
+          "prototype": {
+            "label": "Wir haben einen Prototyp, der die Produktion nicht übersteht.",
+            "answer": "Das ist Anwendungsentwicklung: Retrieval-Qualität, Evaluation und bewusst gestaltetes Fehlerverhalten."
+          },
+          "sprawl": {
+            "label": "Jedes Team baut seinen eigenen KI-Stack.",
+            "answer": "Das ist Plattformarbeit: gemeinsames Retrieval, Modellzugriff, Governance und Kostenkontrolle."
+          },
+          "workflows": {
+            "label": "Wir wollen, dass KI mehrstufige Geschäftsprozesse ausführt.",
+            "answer": "Das ist agentische Automatisierung: Tool-Verträge, Berechtigungen, menschliche Eskalation und Audit."
+          },
+          "platform": {
+            "label": "Unsere Altsystem-Plattform kann nicht bereitstellen, was KI braucht.",
+            "answer": "Das ist Modernisierung: stabile APIs, Events und Observability, in Schritten geliefert."
+          },
+          "data": {
+            "label": "Unsere Daten sind für KI nicht verlässlich genug.",
+            "answer": "Das ist Data Engineering: Validierung, Lineage und retrieval-fähige Datensätze."
+          },
+          "operations": {
+            "label": "Unsere KI ist live, aber Qualität und Kosten driften.",
+            "answer": "Das ist Produktionsbetrieb: Evaluations-Gates, Tracing und Kostenkontrolle."
+          }
+        }
+      },
+      "list": {
+        "label": "Die sechs Leistungen",
+        "title1": "Auswahl nach",
+        "title2": "Disziplin",
+        "body": "Jede Seite erklärt das Problem, was wir liefern, wie wir es umsetzen und wo Google Cloud wirklich passt."
+      },
+      "integration": {
+        "label": "Querschnittsfähigkeit",
+        "title1": "Enterprise-",
+        "title2": "Integration",
+        "body": "Integration ist hier keine eigene Leistung. Sie läuft durch Anwendungsentwicklung und Data Engineering, weil dort KI auf die Systeme trifft, die Ihr Geschäft bereits tragen.",
+        "points": {
+          "systems": "Verbindet sich über die echten Schnittstellen mit den führenden Systemen, nicht über Extrakte.",
+          "contracts": "Behandelt APIs, Events und Schemas als Verträge, die versioniert und getestet werden.",
+          "permissions": "Setzt Identitäts- und Zugriffsregeln zum Zeitpunkt von Retrieval und Aktion durch, nicht in einem Prompt."
         }
       }
     },
-
-    "approach": {
-      "section-label": "Unsere Vorgehensweise",
-      "approach1-title1": "Eine disziplinierte",
-      "approach1-title2": "Handwerkskunst",
-
-      "section-body": "Jedes Projekt folgt einer bewährten Methodik – strukturiert genug für konsistente Ergebnisse und flexibel genug für individuelle Anforderungen.",
-
-      "processSteps": {
-        "discovery": {
-          "title": "Analyse",
-          "description": "Tiefgehende Analyse Ihrer Systemlandschaft, Geschäftsanforderungen und Ziele als gemeinsame Grundlage."
+    "detail": {
+      "ai-application-engineering": {
+        "name": "KI-Anwendungsentwicklung",
+        "summary": "KI-Funktionen, Assistenten und Copiloten für den Produktivbetrieb entwickelt — inklusive Retrieval, Evaluation und Zugriffskontrolle.",
+        "hero": {
+          "eyebrow": "KI-Anwendungsentwicklung",
+          "title": "KI-Funktionen, die",
+          "titleEmphasis": "echte Nutzer überstehen",
+          "sub": "Retrieval, Evaluation und Berechtigungen sauber umgesetzt — damit der Assistent aus den richtigen Quellen antwortet, sie belegt und sich vorhersehbar verhält, wenn er es nicht kann."
         },
-        "design": {
-          "title": "Architektur",
-          "description": "Erstellung fundierter Architekturkonzepte, Entscheidungsdokumente und Roadmaps mit klarer Begründung."
+        "problem": {
+          "heading": "Der Prototyp lief. Die Produktion ist härter.",
+          "body": "Eine Notebook-Demo beweist, dass ein Modell antworten kann. Eine Produktionsanwendung muss aus den richtigen Dokumenten antworten, respektieren, wer was sehen darf, Unsicherheit zugeben und weiterlaufen, wenn sich eine Modellversion ändert.",
+          "points": [
+            "Antworten sind plausibel, aber nicht überprüfbar — keine Verankerung in Quellen, keine Belege, kein Evaluationsdatensatz.",
+            "Das Retrieval liefert falsche Passagen, und Prompt-Änderungen sollen das ausgleichen.",
+            "Berechtigungsregeln stecken im Prompt statt in der Retrieval-Schicht, deshalb lässt sich Zugriffskontrolle nicht durchsetzen."
+          ]
         },
-        "delivery": {
-          "title": "Umsetzung",
-          "description": "Praktische Implementierung mit Qualitätskontrollen, iterativen Reviews und technischem Fokus."
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Eine produktionsreife Fähigkeit nach der anderen, mit der Messung, die ihre Funktion belegt.",
+          "items": [
+            {
+              "title": "Anwendungsarchitektur",
+              "body": "Service-Grenzen, Trennung von Modell und Anbieter, Streaming und Fehlerdesign, dokumentiert als Entscheidungen."
+            },
+            {
+              "title": "Retrieval-Pipeline",
+              "body": "Chunking, hybride Suche, Re-Ranking und Metadatenfilter, abgestimmt auf einen echten Evaluationsdatensatz."
+            },
+            {
+              "title": "Evaluations-Harness",
+              "body": "Eine Regressionssuite mit Basismetriken, die vor jeder Prompt- oder Modelländerung läuft."
+            },
+            {
+              "title": "Belegte Antworten mit Quellenangaben",
+              "body": "Antworten, die ihre Quellen benennen und es sagen, wenn die Quellen eine Antwort nicht tragen."
+            }
+          ]
         },
-        "evolution": {
-          "title": "Weiterentwicklung",
-          "description": "Laufende Beratung, Observability-Analysen und strategische Weiterentwicklung Ihrer Plattform."
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Evaluation zuerst, Retrieval vor der Generierung und Fehlerverhalten, das entworfen und nicht entdeckt wird.",
+          "points": [
+            "Erst definieren, was richtig heißt, und es messen, bevor die Oberfläche gebaut wird.",
+            "Das Modell als austauschbare Abhängigkeit hinter einer schmalen Schnittstelle behandeln.",
+            "Ablehnung und eingeschränkte Pfade bewusst entwerfen, nicht nachträglich."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Die Anwendung trifft Ihre Systeme dort, wo sie stehen.",
+          "points": [
+            "Authentifiziert über Ihren Identity Provider und gibt den Kontext des Aufrufers an das Retrieval weiter.",
+            "Ruft Ihre bestehenden APIs über versionierte Verträge auf, mit Timeouts und Wiederholungen.",
+            "Wird in Ihr Cloud-Projekt und Ihren Observability-Stack ausgerollt."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "Gewählt, weil es undifferenzierte Plattformarbeit abnimmt, nicht weil es die einzige Option wäre."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Sie bauen eine KI-Anwendung?",
+          "body": "Bringen Sie den Use Case und die Randbedingungen mit. Wir sagen Ihnen, was die Produktion wirklich verlangt.",
+          "label": "Ihre KI-Anwendung besprechen"
         }
+      },
+      "ai-data-platforms": {
+        "name": "KI- & Datenplattformen",
+        "summary": "Gemeinsam genutzte, governierte KI-Fähigkeiten, auf denen viele Anwendungen aufbauen — statt fünf getrennter Stacks.",
+        "hero": {
+          "eyebrow": "KI- & Datenplattformen",
+          "title": "Eine KI-Plattform,",
+          "titleEmphasis": "nicht fünf Prototypen",
+          "sub": "Gemeinsames Retrieval, Modellzugriff, Governance und Kostenkontrolle — so entworfen, dass das nächste Team schneller liefert als das erste."
+        },
+        "problem": {
+          "heading": "Jedes Team baut seinen eigenen KI-Stack",
+          "body": "Wenn KI Team für Team eintrifft, löst jedes Team Retrieval, Modellzugriff und Evaluation anders. Kosten werden unsichtbar, Berechtigungen laufen auseinander, und nichts ist wiederverwendbar.",
+          "points": [
+            "Mehrere Retrieval-Implementierungen, keine davon gleich bewertet.",
+            "Modellzugriff verteilt über Ad-hoc-Schlüssel, ohne Quoten oder Kostenverantwortung.",
+            "Kein gemeinsames Berechtigungsmodell, also erfindet jede Anwendung die Zugriffskontrolle neu."
+          ]
+        },
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Eine Plattform mit benannten Nutzern, kein Framework, das niemand annimmt.",
+          "items": [
+            {
+              "title": "Plattformarchitektur",
+              "body": "Benannte Nutzer, Fähigkeitsgrenzen und die Entscheidungen, die spätere Teams binden."
+            },
+            {
+              "title": "Retrieval- und Wissensschicht",
+              "body": "Ein gemeinsamer Index mit Lebenszyklusverwaltung, Filtern und mandantenspezifischen Grenzen."
+            },
+            {
+              "title": "Modellzugriffsschicht",
+              "body": "Ein einheitlicher Weg, Modelle aufzurufen, mit Routing, Quoten und Kostenverteilung."
+            },
+            {
+              "title": "Golden-Path-Vorlagen",
+              "body": "Vorlagen, die den freigegebenen Weg einfacher machen als den Workaround."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Entworfen für den zweiten und dritten Nutzer, nicht für die erste Demo.",
+          "points": [
+            "Den Modellanbieter hinter der Plattformgrenze halten, damit Modelle wechseln können.",
+            "Stabile Verträge bereitstellen, statt Anbieter-SDKs an Anwendungsteams durchsickern zu lassen.",
+            "Kosten und Quoten ab der ersten Woche messbar machen, nicht erst nach der ersten Rechnung."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Die Plattform ist die Integrationsfläche, die Anwendungen nutzen.",
+          "points": [
+            "Verbindet sich mit bestehendem Single Sign-on, Datenkatalogen und Change Management.",
+            "Veröffentlicht Retrieval und Modellzugriff als versionierte interne Verträge.",
+            "Hält Mandanten- und Berechtigungsgrenzen für die Nutzer sichtbar."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "BigQuery und Vertex AI liefern das governierte Fundament; die Plattform entscheidet, wie es genutzt wird."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Sie bauen eine KI-Plattform auf?",
+          "body": "Beginnen Sie damit, wer sie nutzt und was diese Nutzer nicht neu implementieren müssen.",
+          "label": "Ihre KI-Plattform besprechen"
+        }
+      },
+      "ai-agents-automation": {
+        "name": "KI-Agenten & Automatisierung",
+        "summary": "Mehrstufige Workflows, die sicher abgeschlossen werden — mit Tool-Verträgen, Berechtigungen, menschlicher Eskalation und Audit.",
+        "hero": {
+          "eyebrow": "KI-Agenten & Automatisierung",
+          "title": "Agenten, die",
+          "titleEmphasis": "die Arbeit beenden",
+          "sub": "Begrenzte Workflows, explizite Tool-Verträge und menschliche Eskalation — entworfen für den Tag, an dem etwas schiefgeht."
+        },
+        "problem": {
+          "heading": "Agenten überzeugen in der Demo und scheitern im Betrieb",
+          "body": "Ein Agent erzeugt ein überzeugendes Protokoll und trifft dann auf die Produktion: Ein Tool liefert einen Fehler, den niemand behandelt, die Aktion braucht eine Berechtigung, die der Agent nicht hat, und niemand kann rekonstruieren, was passiert ist.",
+          "points": [
+            "Tool-Fehler und Wiederholungen sind undefiniert, sodass halb ausgeführte Aktionen zurückbleiben.",
+            "Der Agent hat mehr Berechtigungen, als die Entscheidung rechtfertigt, die er trifft.",
+            "Es gibt keinen menschlichen Freigabepunkt, wo der Workflow ihn tatsächlich braucht."
+          ]
+        },
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Ein begrenzter Workflow, von Anfang bis Ende umgesetzt.",
+          "items": [
+            {
+              "title": "Workflow-Zerlegung",
+              "body": "Der Prozess abgebildet mit Entscheidungspunkten, Fehlermodi und Freigabe-Gates."
+            },
+            {
+              "title": "Agentenarchitektur",
+              "body": "Wo das Modell entscheidet und wo deterministischer Code entscheidet — bewusst getrennt."
+            },
+            {
+              "title": "Tool-Vertragsschicht",
+              "body": "Versionierte Tools mit expliziter Fehlersemantik und idempotentem Verhalten."
+            },
+            {
+              "title": "Human in the Loop und Audit",
+              "body": "Freigabewege, Aktionsgrenzen und ein wiederholbarer Nachweis jedes Laufs."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Erst den Geschäftsprozess modellieren, dann das Modell.",
+          "points": [
+            "Deterministischen Code bevorzugen; das Modell nur dort einsetzen, wo Urteilsvermögen wirklich nötig ist.",
+            "Den Eskalationsweg als eigenen Ablauf entwerfen, nicht als Ausnahmebehandlung.",
+            "Jeden Lauf wiederholbar machen, damit Fehler erklärt und nicht geraten werden."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Agenten handeln in Ihren Systemen, nach Ihren Regeln.",
+          "points": [
+            "Aktionen laufen über berechtigte APIs, nie über omnipotente Superuser-Zugänge.",
+            "Liest und schreibt in CRM-, ERP-, Ticket- und Dokumentensysteme.",
+            "Sendet Audit-Events in Ihr bestehendes Logging und Ihre Fallbearbeitung."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "Vertex AI und Gemini für das Reasoning; Cloud Run, Pub/Sub und Firestore für Tools, Koordination und Zustand."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Sie automatisieren einen Workflow?",
+          "body": "Bringen Sie den Prozess und seine Ausnahmen mit. Sie entscheiden, ob Agenten das richtige Mittel sind.",
+          "label": "Einen agentischen Workflow besprechen"
+        }
+      },
+      "platform-modernisation": {
+        "name": "Plattformmodernisierung",
+        "summary": "Schrittweise Modernisierung, die die APIs, Events und Observability schafft, die KI braucht — ohne Neuentwicklung.",
+        "hero": {
+          "eyebrow": "Plattformmodernisierung",
+          "title": "Modernisieren hin zu",
+          "titleEmphasis": "etwas Konkretem",
+          "sub": "Schrittweise, umkehrbare Migrationen, die der KI die Schnittstellen, Observability und Release-Disziplin geben, die sie braucht."
+        },
+        "problem": {
+          "heading": "KI legt Plattformschulden offen",
+          "body": "KI braucht stabile APIs, Event-Ströme und Observability. Altsysteme wurden dafür nicht gebaut, und eine Komplettneuentwicklung ist selten bezahlbar oder politisch durchsetzbar.",
+          "points": [
+            "Kritische Logik steckt hinter Schnittstellen, die niemand sicher beschreiben kann.",
+            "Releases laufen manuell, deshalb sind Observability und Rollback Vermutungssache.",
+            "Integrationspunkte bestehen als einmalige Extrakte statt als Verträge."
+          ]
+        },
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Ein Weg, auf dem jeder Schritt ausgeliefert und rückgängig gemacht werden kann.",
+          "items": [
+            {
+              "title": "Bestandsaufnahme",
+              "body": "Eine Abhängigkeitskarte und eine ehrliche Einschätzung, was tragend ist."
+            },
+            {
+              "title": "Zielarchitektur und Reihenfolge",
+              "body": "Der Modernisierungspfad, geordnet nach Geschäftswert statt nach technischer Ordnungsliebe."
+            },
+            {
+              "title": "API- und Event-Bereitstellung",
+              "body": "Die Nahtstellen, die KI braucht, als versionierte Verträge bereitgestellt."
+            },
+            {
+              "title": "Ausgangsbasis für die Umsetzung",
+              "body": "Pipeline, Umgebungen und Observability als neuer Standard etabliert."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Den Altpfad schrittweise ablösen; niemals in einem Schritt neu schreiben.",
+          "points": [
+            "Den alten Pfad weiterbetreiben, bis der neue in Produktion bewiesen ist.",
+            "Den ersten Schritt nach Geschäftswert wählen, nicht nach architektonischer Reinheit.",
+            "Vorher und nachher messen, damit die Begründung einer Prüfung standhält."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Diese Leistung ist Integrationsarbeit: Sie schafft die Verträge, die andere Leistungen nutzen.",
+          "points": [
+            "Trifft hybride Landschaften dort, wo sie stehen, statt eine einzige Cloud zu erzwingen.",
+            "Erhält die führenden Systeme und stellt moderne Schnittstellen davor.",
+            "Macht Berechtigungen und Identität an jeder neuen Grenze explizit."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "Cloud Run, GKE und Cloud Build für Workloads und Auslieferung — neben dem, was die Landschaft bereits betreibt."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Ihre Plattform blockiert Sie?",
+          "body": "Beginnen Sie mit den Schnittstellen, die KI braucht, nicht mit der ordentlichsten Grenze.",
+          "label": "Ihren Modernisierungspfad bewerten"
+        }
+      },
+      "data-engineering": {
+        "name": "Data Engineering",
+        "summary": "Validierte Pipelines mit Lineage, die KI-Antworten korrekt und belastbar machen.",
+        "hero": {
+          "eyebrow": "Data Engineering",
+          "title": "Wenn die Daten falsch sind,",
+          "titleEmphasis": "ist die KI falsch",
+          "sub": "Pipelines mit Validierung, Lineage und inkrementeller Aktualisierung — damit das Retrieval zurückgibt, was wahr ist, und nicht, was zufällig indexiert wurde."
+        },
+        "problem": {
+          "heading": "Die Antwort ist falsch, weil die Quelle falsch ist",
+          "body": "Die meisten schlechten KI-Antworten sind Datenfehler: veraltete Extrakte, Duplikate, undokumentierte Transformationen und fehlende Lineage. Prompt-Tuning repariert keine defekte Quelle.",
+          "points": [
+            "Extrakte laufen nach Zeitplänen, für die niemand zuständig ist, ohne Wissen darüber, wie veraltet sie sind.",
+            "Duplikate und widersprüchliche Datensätze werden in jedem Team anders aufgelöst.",
+            "Keine Lineage, deshalb lässt sich eine falsche Antwort nicht bis zu ihrem Ursprung zurückverfolgen."
+          ]
+        },
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Pipelines, denen man traut, weil ihre Fehler sichtbar sind.",
+          "items": [
+            {
+              "title": "Quelleninventar und Verträge",
+              "body": "Was existiert, wer es verantwortet und welche Garantien realistisch sind."
+            },
+            {
+              "title": "Pipelines mit Qualitäts-Gates",
+              "body": "Validierung bei der Übernahme, mit Alarmierung, wenn Erwartungen verletzt werden."
+            },
+            {
+              "title": "Lineage und Dokumentation",
+              "body": "Jeder abgeleitete Wert bis zu Quelle und Transformation zurückverfolgbar."
+            },
+            {
+              "title": "Retrieval-fähige Datensätze",
+              "body": "Chunking, inkrementelle Aktualisierung und Metadaten, nach denen das Retrieval filtern kann."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Bei der Übernahme validieren, nicht im Report.",
+          "points": [
+            "Pipelines idempotent und wiederholbar machen, bevor das Volumen steigt.",
+            "Von Anfang an für Retrieval und Evaluation modellieren.",
+            "Datenverträge mit den Quellverantwortlichen als Ergebnis behandeln."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Wo Enterprise-Integration zur Datenrealität wird.",
+          "points": [
+            "Verbindet sich über vereinbarte Verträge mit ERP-, CRM-, Abrechnungs- und Dokumentensystemen.",
+            "Ersetzt einmalige Extrakte durch verantwortete, überwachte Schnittstellen.",
+            "Veröffentlicht Aktualitäts- und Qualitätssignale, die andere Teams nutzen können."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "BigQuery, Dataflow und Pub/Sub für Modellierung und Bewegung; Dataplex für Katalog und Lineage."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Sie misstrauen Ihren Daten?",
+          "body": "Beginnen Sie mit dem Datensatz hinter dem scheiternden Use Case, nicht mit der gesamten Landschaft.",
+          "label": "Ihr Datenfundament besprechen"
+        }
+      },
+      "production-ai-operations": {
+        "name": "KI-Betrieb in der Produktion",
+        "summary": "Evaluations-Gates, Tracing und Kostenkontrolle — die Disziplin, die ein laufendes KI-System am Laufen hält.",
+        "hero": {
+          "eyebrow": "KI-Betrieb in der Produktion",
+          "title": "KI in der Produktion ist",
+          "titleEmphasis": "ein Betriebsproblem",
+          "sub": "Qualität driftet still, Kosten kommen mit der Rechnung, und Modellwechsel verändern das Verhalten. Wir machen alle drei messbar."
+        },
+        "problem": {
+          "heading": "Es ist live. Niemand weiß, ob es noch funktioniert.",
+          "body": "Nach dem Start ändert sich das Verhalten ohne Vorwarnung: Prompts, Modelle, Daten und Nutzung driften. Ohne Ausgangsbasis erfahren Teams von Problemen durch Nutzer statt durch Signale.",
+          "points": [
+            "Keine Evaluationsbasis, deshalb bleibt eine Regression unsichtbar, bis sie zur Beschwerde wird.",
+            "Die Kosten pro Entscheidung sind unbekannt, bis die Monatsrechnung kommt.",
+            "Kein Runbook, deshalb wird jeder Vorfall von vorn diagnostiziert."
+          ]
+        },
+        "deliverables": {
+          "heading": "Was wir liefern",
+          "intro": "Die Betriebsdisziplin, die die meisten KI-Projekte überspringen.",
+          "items": [
+            {
+              "title": "Evaluations-Suite und Release-Gate",
+              "body": "Regressionsdatensätze, Schwellenwerte und ein Gate, das Nein sagen darf."
+            },
+            {
+              "title": "Monitoring und Tracing",
+              "body": "Qualitäts-, Latenz- und Fehlersignale, mit Traces, die einen Fehler rekonstruierbar machen."
+            },
+            {
+              "title": "Kostenmodell",
+              "body": "Kosten pro Funktion und pro Entscheidung, zugeordnet und beobachtet."
+            },
+            {
+              "title": "Runbook und Governance-Paket",
+              "body": "Vorfallreaktion, Rollback und die Dokumentation, die Prüfer verlangen."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "Wie wir es umsetzen",
+          "body": "Evaluation ist ein Release-Gate, kein Report.",
+          "points": [
+            "Bei Qualität alarmieren, nicht nur bei Verfügbarkeit.",
+            "Kosten wie Latenz verfolgen, pro Funktion und pro Entscheidung.",
+            "Für Prüfer und Entwickler gleichermaßen dokumentieren."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise-Integration",
+          "body": "Ein Betrieb, der den gesamten Weg beobachtet, nicht nur das Modell.",
+          "points": [
+            "Überwacht die APIs und Datenströme, von denen die KI abhängt.",
+            "Hängt sich in bestehende Incident- und Change-Prozesse ein.",
+            "Gibt Erkenntnisse zurück in Daten- und Retrieval-Arbeit."
+          ]
+        },
+        "gcp": {
+          "heading": "Wo Google Cloud passt",
+          "body": "Vertex AI Evaluation, Cloud Monitoring, Cloud Logging, Cloud Trace und BigQuery für die Analyse."
+        },
+        "related": {
+          "heading": "Wo das anknüpft"
+        },
+        "cta": {
+          "heading": "Schon live?",
+          "body": "Bringen Sie das aktuelle Bild zu Qualität und Kosten mit. Wir sagen Ihnen, was fehlt.",
+          "label": "Ihren KI-Produktionsbetrieb prüfen"
+        }
+      }
+    }
+  },
+  "credibility": {
+    "preview": {
+      "label": "Technische Glaubwürdigkeit",
+      "title1": "Wie wir unsere",
+      "title2": "Engineering-Arbeit zeigen",
+      "body": "Wir veröffentlichen keine erfundenen Fallstudien. Wir veröffentlichen Referenzarchitekturen: wie wir es bauen würden, was wir messen würden und warum.",
+      "note": "Jede Darstellung ist eine Referenzarchitektur — illustratives Engineering, keine Kundenarbeit."
+    },
+    "artefacts": {
+      "rag": {
+        "title": "Referenzarchitektur RAG",
+        "body": "Retrieval, Verankerung, Quellenangaben und ein Evaluations-Gate — mit Durchsetzung der Berechtigungen zum Zeitpunkt des Retrievals."
+      },
+      "agents": {
+        "title": "Referenz-Agenten-Workflow",
+        "body": "Tool-Verträge, Zustand, menschliche Eskalation und ein Audit-Trail für mehrstufige Automatisierung."
+      },
+      "data-pipeline": {
+        "title": "Referenz-Datenpipeline",
+        "body": "Validierung, Lineage und inkrementelle Index-Aktualisierung, bevor etwas ein KI-System erreicht."
+      },
+      "operations": {
+        "title": "Referenz-Betriebsblueprint",
+        "body": "Evaluations-Gate, Telemetrie, Kostenverteilung, Rollback und ein Runbook."
+      }
+    }
+  },
+  "common": {
+    "referenceLabel": "Referenzarchitektur — illustrativ, keine Kundenarbeit",
+    "referenceArchitecture": "Referenzarchitektur",
+    "referenceHeading": "Wie das umgesetzt ist",
+    "theProblem": "Das Problem",
+    "whatWeDeliver": "Was wir liefern",
+    "howWeEngineer": "Wie wir es umsetzen",
+    "integration": "Enterprise-Integration",
+    "gcpLabel": "Google Cloud, wo es passt"
+  },
+  "howWeWork": {
+    "fde": {
+      "label": "Umsetzungsmodell",
+      "title1": "Vor Ort eingesetztes",
+      "title2": "Engineering",
+      "body": "Vor Ort eingesetztes Engineering heißt: Wir arbeiten in Ihrer Umgebung, an Ihren Systemen, Seite an Seite mit Ihrem Team — statt ein Dokument zu übergeben und zu gehen. Es ist ein Ansatz, keine Stellenbezeichnung.",
+      "points": {
+        "embedded": {
+          "title": "In Ihrer Umgebung",
+          "body": "Ihre Repositories, Ihr Cloud-Projekt, Ihre Ticket-Warteschlange und Ihr Review-Prozess. Die Arbeit findet dort statt, wo das System lebt."
+        },
+        "direct": {
+          "title": "Direkter Zugang zum Ingenieur",
+          "body": "Wer die Architekturentscheidungen trifft, ist die Person, mit der Sie sprechen. Keine Account-Ebene, keine Zwischenstation."
+        },
+        "accountable": {
+          "title": "Verantwortung bis in die Produktion",
+          "body": "Die Arbeit ist darauf ausgerichtet, mit einem System in Produktion und einem Team, das es betreiben kann, zu enden."
+        }
+      },
+      "note": "Wir beschreiben, wie wir arbeiten, nicht was wir vertraglich zusagen. Umfang, Verantwortlichkeiten und Abbruchkriterien werden für jede Zusammenarbeit vereinbart."
+    }
+  },
+  "about": {
+    "practice": {
+      "label": "Wie die Praxis aufgestellt ist",
+      "title1": "Individuell geführt,",
+      "title2": "bewusst",
+      "body": "Marafis ist bewusst klein. Sie arbeiten mit dem Ingenieur, der die Arbeit macht; Spezialisten kommen dazu, wenn ein Projekt sie wirklich braucht.",
+      "points": {
+        "led": {
+          "title": "Geführt von dem Ingenieur, der die Arbeit macht",
+          "body": "Bewertung, Architektur, Code und Übergabe kommen von derselben Person, damit nichts verloren geht."
+        },
+        "specialists": {
+          "title": "Spezialisten, wenn nötig",
+          "body": "Für umfangreichere Projekte holt Marafis Spezialisten für die benötigte Kapazität dazu — stets unter derselben Verantwortung."
+        },
+        "access": {
+          "title": "Direkte Zusammenarbeit",
+          "body": "Keine Zwischenebene. Entscheidungen entstehen im Gespräch mit den Menschen, die sie umsetzen."
+        }
+      }
+    }
+  },
+  "contact": {
+    "form": {
+      "label": "Gespräch beginnen",
+      "title1": "Sagen Sie uns, wo",
+      "title2": "Sie stehen",
+      "name": "Name",
+      "email": "E-Mail",
+      "company": "Unternehmen (optional)",
+      "service": "Welche Leistung passt am ehesten?",
+      "serviceUnsure": "Noch nicht sicher — bitte beraten Sie mich",
+      "message": "Was möchten Sie lösen?",
+      "hint": "Ein paar Sätze genügen: das Problem, die beteiligten Systeme und was bereits versucht wurde.",
+      "submit": "Anfrage senden",
+      "emailFallback": "Oder direkt an hello@marafis.com schreiben",
+      "statusSending": "Wird gesendet…",
+      "statusSent": "Vielen Dank — Ihre Anfrage wurde gesendet.",
+      "statusMailto": "Ihr E-Mail-Programm sollte sich mit der Anfrage öffnen. Falls nicht, schreiben Sie an hello@marafis.com.",
+      "statusError": "Beim Senden des Formulars ist etwas schiefgegangen. Bitte schreiben Sie stattdessen an hello@marafis.com.",
+      "errors": {
+        "name": "Bitte geben Sie Ihren Namen an.",
+        "email": "Bitte geben Sie eine gültige E-Mail-Adresse an.",
+        "message": "Bitte schreiben Sie mindestens ein paar Sätze (20 Zeichen)."
+      }
+    }
+  },
+  "seo": {
+    "services": {
+      "ai-application-engineering": {
+        "title": "KI-Anwendungsentwicklung | Marafis",
+        "description": "Produktionsreife KI-Anwendungen: Retrieval, Evaluation und Zugriffskontrolle sauber umgesetzt — entwickelt von dem Ingenieur, der den Umfang festlegt."
+      },
+      "ai-data-platforms": {
+        "title": "KI- & Datenplattformen | Marafis",
+        "description": "Eine gemeinsame, governierte KI-Plattform für mehrere Anwendungsteams: Retrieval, Modellzugriff, Berechtigungen und Kostenkontrolle zentral bereitgestellt."
+      },
+      "ai-agents-automation": {
+        "title": "KI-Agenten & Automatisierung | Marafis",
+        "description": "Agentische Workflows mit Tool-Verträgen, Berechtigungen, menschlicher Eskalation und Audit — umgesetzt, um echte Geschäftsprozesse verlässlich abzuschließen."
+      },
+      "platform-modernisation": {
+        "title": "Plattformmodernisierung | Marafis",
+        "description": "Schrittweise, umkehrbare Modernisierung, die die APIs, Events und Observability für KI schafft — ohne Komplettneuentwicklung und ohne Big-Bang-Migration."
+      },
+      "data-engineering": {
+        "title": "Data Engineering | Marafis",
+        "description": "Validierte Pipelines mit Lineage und retrieval-fähige Datensätze, die KI-Antworten korrekt und belastbar machen und sich bis zur Quelle zurückverfolgen lassen."
+      },
+      "production-ai-operations": {
+        "title": "KI-Betrieb in der Produktion | Marafis",
+        "description": "Evaluations-Gates, Tracing, Kostenkontrolle und Runbooks, die ein laufendes KI-System zuverlässig am Laufen halten — und jederzeit belegen, dass es noch tut."
       }
     }
   }

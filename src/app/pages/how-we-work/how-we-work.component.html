@@ -1,0 +1,45 @@
+<mrf-page-hero
+  eyebrow="pages.howWeWork.eyebrow"
+  title="pages.howWeWork.title1"
+  titleEmphasis="pages.howWeWork.title-em"
+  subtitle="pages.howWeWork.sub" />
+
+<!-- Forward-deployed engineering, in plain language -->
+<section class="fde" aria-labelledby="fde-title">
+  <div class="container">
+    <div class="fde__head" mrfReveal="up">
+      <div class="section-label">{{ 'howWeWork.fde.label' | translate }}</div>
+      <h2 id="fde-title" class="section-title">
+        {{ 'howWeWork.fde.title1' | translate }}
+        <em>{{ 'howWeWork.fde.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'howWeWork.fde.body' | translate }}</p>
+    </div>
+
+    <div class="fde__grid">
+      @for (point of fdePoints; track point; let i = $index) {
+        <article class="fde__item" mrfReveal="up" [revealDelay]="i * 0.08">
+          <h3 class="fde__title">
+            {{ ('howWeWork.fde.points.' + point + '.title') | translate }}
+          </h3>
+          <p class="fde__body">
+            {{ ('howWeWork.fde.points.' + point + '.body') | translate }}
+          </p>
+        </article>
+      }
+    </div>
+
+    <p class="fde__note">{{ 'howWeWork.fde.note' | translate }}</p>
+  </div>
+</section>
+
+<!-- Six-stage delivery model -->
+<mrf-process />
+
+<!-- Practice principles -->
+<mrf-principles />
+
+<!-- Advisory entry offer -->
+<mrf-entry-offer />
+
+<mrf-cta />

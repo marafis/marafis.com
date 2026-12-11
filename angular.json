@@ -91,12 +91,6 @@
             }
           },
           "defaultConfiguration": "development"
-        },
-        "prerender": {
-          "builder": "@angular-devkit/build-angular:prerender",
-          "options": {
-            "routes": ["/", "/about", "/services"]
-          }
         }
       }
     }

@@ -12,15 +12,19 @@
   </div>
 </div>
 
+@if (localeRouting.currentLocale() !== 'en') {
+  <p class="language-notice" role="note">{{ 'blog.englishStatus' | translate }}</p>
+}
+
 <!-- CATEGORY FILTER BAR -->
-<div class="filter-bar marquee-section" aria-hidden="true">
+<div class="filter-bar marquee-section">
   <div class="filter-inner marquee-item">
     @for (cat of categories; track cat) {
       <button
         class="filter-btn marquee-item"
         [class.active]="getCategorySlug(cat) === activeCategory"
         (click)="setCategory(cat)">
-        {{ cat }}
+        {{ content.categoryLabel(cat) }}
       </button>
     }
   </div>
@@ -28,7 +32,7 @@
 
 <!-- MAIN LAYOUT STRUCT -->
 <div class="blog-main">
-  <main>
+  <div class="blog-primary-content">
 
     <mrf-featured-article [featuredArticle]="featuredArticle"></mrf-featured-article>
     <mrf-recent-article [recentArticles]="recentArticles"></mrf-recent-article>
@@ -38,7 +42,7 @@
 <!--    <div class="load-more-row">
       <button class="btn-outline">Load More Insights</button>
     </div>-->
-  </main>
+  </div>
 
   <!-- ASIDE SIDEBAR -->
   <aside class="sidebar">

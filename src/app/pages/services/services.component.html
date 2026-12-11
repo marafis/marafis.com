@@ -1,0 +1,118 @@
+<mrf-page-hero
+  eyebrow="pages.services.eyebrow"
+  title="pages.services.title1"
+  titleEmphasis="pages.services.title-em"
+  subtitle="pages.services.sub" />
+
+<!-- Proposition: what the six add up to -->
+<section class="proposition" aria-labelledby="proposition-title">
+  <div class="container proposition__inner">
+    <div class="section-label">{{ 'services.hub.proposition.label' | translate }}</div>
+    <h2 id="proposition-title" class="section-title">
+      {{ 'services.hub.proposition.title1' | translate }}
+      <em>{{ 'services.hub.proposition.title2' | translate }}</em>
+    </h2>
+    <p class="section-body">{{ 'services.hub.proposition.body' | translate }}</p>
+  </div>
+</section>
+
+<mrf-delivery-chain />
+
+<!-- Symptom-based routing -->
+<section class="router" aria-labelledby="router-title">
+  <div class="container">
+    <div class="router__head" mrfReveal="up">
+      <div class="section-label">{{ 'services.hub.router.label' | translate }}</div>
+      <h2 id="router-title" class="section-title">
+        {{ 'services.hub.router.title1' | translate }}
+        <em>{{ 'services.hub.router.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'services.hub.router.body' | translate }}</p>
+    </div>
+
+    <div class="router__layout">
+      <fieldset class="router__fieldset">
+        <legend class="router__legend">{{ 'services.hub.router.legend' | translate }}</legend>
+        @for (symptom of symptoms; track symptom.id) {
+          <div class="router__option">
+            <input
+              type="radio"
+              name="symptom"
+              [id]="'symptom-' + symptom.id"
+              [value]="symptom.id"
+              [checked]="selected() === symptom.id"
+              (change)="select(symptom.id)" />
+            <label [for]="'symptom-' + symptom.id">
+              {{ ('services.hub.router.symptoms.' + symptom.id + '.label') | translate }}
+            </label>
+          </div>
+        }
+      </fieldset>
+
+      <div class="router__result" role="status" aria-live="polite">
+        <span class="router__result-label">{{ 'services.hub.router.resultLabel' | translate }}</span>
+        <p class="router__result-title">
+          {{ ('services.hub.router.symptoms.' + recommendation().id + '.answer') | translate }}
+        </p>
+        <a class="router__result-link" [routerLink]="recommendationLink">
+          {{ (recommendation().service
+              ? 'services.detail.' + recommendation().service + '.name'
+              : 'services.hub.router.entryOfferLink') | translate }}
+          <span aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The six services -->
+<section class="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="services__head" mrfReveal="up">
+      <div class="section-label">{{ 'services.hub.list.label' | translate }}</div>
+      <h2 id="services-title" class="section-title">
+        {{ 'services.hub.list.title1' | translate }}
+        <em>{{ 'services.hub.list.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'services.hub.list.body' | translate }}</p>
+    </div>
+
+    <div class="services__grid">
+      @for (service of content.services; track service.slug; let i = $index) {
+        <a class="service-card" [routerLink]="link('/services/' + service.slug)"
+           mrfReveal="up" [revealDelay]="(i % 3) * 0.08">
+          <span class="service-card__num">{{ service.number }}</span>
+          <h3 class="service-card__name">{{ service.nameKey | translate }}</h3>
+          <p class="service-card__body">{{ service.summaryKey | translate }}</p>
+          <span class="service-card__arrow" aria-hidden="true">&#8594;</span>
+        </a>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Enterprise Integration as a cross-cutting capability -->
+<section class="integration" aria-labelledby="integration-title">
+  <div class="container integration__layout">
+    <div mrfReveal="left">
+      <div class="section-label">{{ 'services.hub.integration.label' | translate }}</div>
+      <h2 id="integration-title" class="section-title">
+        {{ 'services.hub.integration.title1' | translate }}
+        <em>{{ 'services.hub.integration.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'services.hub.integration.body' | translate }}</p>
+    </div>
+    <ul class="integration__points" mrfReveal="right">
+      @for (point of ['systems', 'contracts', 'permissions']; track point) {
+        <li>
+          <span class="integration__dot" aria-hidden="true"></span>
+          <span>{{ ('services.hub.integration.points.' + point) | translate }}</span>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<mrf-entry-offer />
+
+<mrf-cta />

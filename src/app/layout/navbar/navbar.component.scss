@@ -2,125 +2,309 @@
 
 nav {
   position: fixed;
-  top: 0; left: 0; right: 0;
+  inset: 0 0 auto;
   z-index: 100;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  padding: 1.5rem 4rem;
-  background: linear-gradient(to bottom, rgba(5,5,5,0.98) 0%, rgba(5,5,5,0) 100%);
-  transition: background 0.4s ease, padding 0.4s ease, border-color 0.4s ease;
-  border-bottom: 0.5px solid transparent;
-
-  @include responsive($bp-tablet) {
-    padding: 1.5rem 2rem;
-  }
+  gap: 1.5rem;
+  width: 100%;
+  padding: var(--shell-spacing-block) var(--shell-gutter);
+  background: linear-gradient(to bottom, rgba(5, 5, 5, 0.98) 0%, rgba(5, 5, 5, 0) 100%);
+  border-bottom: 1px solid transparent;
+  transition: background $transition-base, padding $transition-base, border-color $transition-base;
 
   &.scrolled {
+    padding-block: 0.9rem;
     background: rgba(5, 5, 5, 0.97);
-    padding: 1rem 4rem;
     border-bottom-color: $gold-line;
+  }
 
-    @include responsive($bp-tablet) {
-      padding: 1rem 2rem;
-    }
+  &.menu-open {
+    background: var(--color-surface);
+    border-bottom-color: var(--color-border);
   }
 }
 
-// ── LOGO ────────────────────────────────────────────────────────────
 .nav-logo {
   display: flex;
+  grid-column: 1;
+  grid-row: 1;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0;
+  min-width: 0;
   text-decoration: none;
 }
 
 .logo-mark {
+  color: $gold-mid;
   font-family: $font-serif-sc;
   font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: 0.25em;
-  color: $gold-mid;
   line-height: 1;
 }
 
 .logo-sub {
+  margin-top: 2px;
+  color: $white-dim;
   font-family: $font-sans;
   font-size: 0.58rem;
   font-weight: 500;
   letter-spacing: 0.45em;
-  color: $white-dim;
   text-transform: uppercase;
-  margin-top: 2px;
 }
 
-// ── LINKS ────────────────────────────────────────────────────────────
 .nav-links {
   display: flex;
+  grid-column: 2;
+  grid-row: 1;
   align-items: center;
-  gap: 2.5rem;
+  justify-content: flex-end;
+  gap: clamp(1rem, 2.2vw, 2rem);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
   list-style: none;
 
-  @include responsive($bp-laptop) {
-    display: none;
+  > li {
+    display: flex;
+    align-items: center;
   }
 
-  a {
+  a:not(.nav-cta) {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-text-secondary);
     font-family: $font-sans;
     font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    line-height: 1.35;
     text-decoration: none;
-    color: $white-dim;
+    text-transform: uppercase;
     transition: color $transition-base;
-    position: relative;
+    white-space: nowrap;
 
     &::after {
-      content: '';
       position: absolute;
-      bottom: -4px; left: 0;
-      width: 0;
-      height: 0.5px;
+      right: 0;
+      bottom: 4px;
+      left: 0;
+      height: 1px;
       background: $gold;
-      transition: width 0.35s ease;
+      content: '';
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform $transition-base;
     }
 
-    &:hover {
+    &:hover,
+    &.active {
       color: $gold-light;
-      &::after { width: 100%; }
+
+      &::after {
+        transform: scaleX(1);
+      }
     }
   }
 }
 
-// ── CTA BUTTON ───────────────────────────────────────────────────────
+.nav-contact-item {
+  margin-left: 0.25rem;
+}
+
 .nav-cta {
-  font-family: $font-sans;
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1.2rem;
   color: $black;
   background: $gold;
-  padding: 0.65rem 1.6rem;
-  transition: background $transition-base, transform $transition-fast;
+  font-family: $font-sans;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background $transition-base, color $transition-base;
 
-  &:hover {
+  &:hover,
+  &.active {
+    color: $black;
     background: $gold-light;
-    transform: translateY(-1px);
   }
 }
 
 .lang-switcher {
-  display: flex; align-items: center; gap: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
 }
+
 .lang-btn {
-  font-family: $font-sans; font-size: 0.65rem; font-weight: 600;
-  letter-spacing: 0.15em; color: $white-dim; background: none;
-  border: none; cursor: pointer; padding: 0.2rem;
-  transition: color 0.3s;
-  &.active, &:hover { color: $gold; }
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.35rem;
+  color: $white-dim;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-family: $font-sans;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: color $transition-base, background $transition-base;
+
+  &:hover,
+  &.active {
+    color: $gold-light;
+  }
+
+  &.active {
+    background: rgba(201, 168, 76, 0.1);
+  }
 }
-.lang-sep { color: $gold-line; font-size: 0.75rem; }
+
+.lang-sep {
+  color: $gold-line;
+  font-size: 0.75rem;
+}
+
+.menu-toggle {
+  display: none;
+  grid-column: 2;
+  grid-row: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 0.65rem;
+  color: $white;
+  background: transparent;
+  border: 1px solid $gold-line;
+  cursor: pointer;
+  font-family: $font-sans;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-width: 1.7;
+  }
+}
+
+@media (max-width: 1200px) {
+  nav {
+    gap: 0.75rem;
+    padding: 1rem clamp(1.25rem, 4vw, 2rem);
+
+    &.scrolled {
+      padding-block: 0.75rem;
+    }
+  }
+
+  nav.menu-open {
+    background: var(--color-surface);
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    width: 100%;
+    margin-top: 0.75rem;
+    padding: 0.5rem 0 0.25rem;
+    border-top: 1px solid $gold-line;
+
+    &.is-open {
+      display: flex;
+      flex-direction: column;
+    }
+
+    > li {
+      display: block;
+      width: 100%;
+      border-bottom: 1px solid rgba(250, 248, 243, 0.08);
+    }
+
+    > li:last-child {
+      border-bottom: 0;
+    }
+
+    a:not(.nav-cta) {
+      width: 100%;
+      min-height: 48px;
+      white-space: normal;
+
+      &::after {
+        right: auto;
+        bottom: 6px;
+        width: min(100%, 15rem);
+      }
+    }
+  }
+
+  .nav-contact-item {
+    margin: 0;
+    padding: 0.75rem 0;
+  }
+
+  .nav-cta {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .lang-switcher {
+    justify-content: flex-start;
+    padding: 0.4rem 0;
+  }
+
+  .lang-btn {
+    min-width: 48px;
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding-inline: 1.1rem;
+  }
+
+  nav.scrolled {
+    padding-inline: 1.1rem;
+  }
+
+  .logo-mark {
+    font-size: 1.35rem;
+  }
+
+  .logo-sub {
+    font-size: 0.52rem;
+    letter-spacing: 0.35em;
+  }
+
+  .menu-toggle {
+    gap: 0.35rem;
+    padding-inline: 0.5rem;
+  }
+}

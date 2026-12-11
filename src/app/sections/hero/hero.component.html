@@ -41,8 +41,8 @@
     <p class="hero-sub">{{ 'sections.hero.sub' | translate }}</p>
 
     <div class="hero-actions">
-      <a [routerLink]="['/']" fragment="services" class="btn-primary">{{ 'sections.hero.cta1' | translate }}</a>
-      <a [routerLink]="['/']" fragment="cta"      class="btn-secondary">{{ 'sections.hero.cta2' | translate }}</a>
+      <a [routerLink]="localeRouting.equivalentUrl('/services', localeRouting.currentLocale())" class="btn-primary">{{ 'sections.hero.cta1' | translate }}</a>
+      <a [routerLink]="localeRouting.equivalentUrl('/contact', localeRouting.currentLocale())" class="btn-secondary">{{ 'sections.hero.cta2' | translate }}</a>
     </div>
   </div>
 

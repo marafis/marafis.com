@@ -104,6 +104,8 @@ export class ArticleDetails implements OnInit, OnDestroy {
     this.meta.updateTag({ name: 'description',        content: post.excerpt });
     this.meta.updateTag({ property: 'og:title',       content: post.title  });
     this.meta.updateTag({ property: 'og:description', content: post.excerpt });
+    this.meta.updateTag({ name: 'twitter:title',       content: post.title  });
+    this.meta.updateTag({ name: 'twitter:description', content: post.excerpt });
   }
 
   private attachScrollListener(): void {

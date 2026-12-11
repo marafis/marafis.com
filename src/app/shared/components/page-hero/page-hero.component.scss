@@ -1,0 +1,110 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(8.5rem, 15vh, 11rem) 0 clamp(3.5rem, 7vh, 5.5rem);
+  background: $black;
+  border-bottom: 0.5px solid $gold-line;
+}
+
+// ── BACKGROUND ───────────────────────────────────────────────────────
+.page-hero__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 65% 60% at 18% 8%, rgba(201, 168, 76, 0.09) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 50% at 92% 100%, rgba(201, 168, 76, 0.05) 0%, transparent 60%);
+}
+
+.page-hero__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201, 168, 76, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 168, 76, 0.045) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 85%);
+}
+
+.page-hero__corner {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  opacity: 0.22;
+
+  &--tl {
+    top: 6.5rem;
+    right: clamp(1.25rem, 4vw, 4rem);
+    transform: scaleX(-1);
+  }
+
+  &--br {
+    bottom: 2rem;
+    left: clamp(1.25rem, 4vw, 4rem);
+    transform: scaleX(-1);
+  }
+
+  @include responsive($bp-tablet) {
+    display: none;
+  }
+}
+
+// ── CONTENT ──────────────────────────────────────────────────────────
+.page-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 940px;
+}
+
+.page-hero__eyebrow {
+  margin-bottom: $spacing-md;
+}
+
+.page-hero__title {
+  font-family: $font-serif;
+  font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+  font-weight: 300;
+  line-height: 1.06;
+  color: $white;
+  margin: 0;
+  text-wrap: balance;
+
+  em {
+    font-style: italic;
+    color: $gold-light;
+  }
+}
+
+.page-hero__rule {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 320px;
+  margin: 2rem 0 1.75rem;
+}
+
+.page-hero__rule-line {
+  flex: 1;
+  height: 0.5px;
+  background: linear-gradient(90deg, transparent, $gold, transparent);
+}
+
+.page-hero__rule-diamond {
+  width: 6px;
+  height: 6px;
+  background: $gold;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.page-hero__sub {
+  @include body-text;
+  max-width: 620px;
+  font-size: 1rem;
+  margin: 0;
+}
