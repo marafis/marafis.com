@@ -35,6 +35,17 @@ $gold-glow:    rgba(201, 168, 76, 0.08);
   --white-faint: #{$white-faint};
   --gold-line:   #{$gold-line};
   --gold-glow:   #{$gold-glow};
+  --color-canvas: #{$black};
+  --color-surface: #{$black-2};
+  --color-surface-raised: #{$black-4};
+  --color-text-primary: #{$white};
+  --color-text-secondary: #{$white-dim};
+  --color-border: rgba(250, 248, 243, 0.14);
+  --color-border-accent: #{$gold-line};
+  --color-focus: #8EC5FF;
+  --content-max-width: 80rem;
+  --shell-gutter: clamp(1.25rem, 4vw, 4rem);
+  --shell-spacing-block: 1.35rem;
 }
 
 // ── TYPOGRAPHY ──────────────────────────────────────────────────────
@@ -82,7 +93,7 @@ $transition-reveal: 0.8s ease;
 }
 
 @mixin container {
-  max-width: 1280px;
+  max-width: var(--content-max-width);
   margin: 0 auto;
   padding: 0 $spacing-2xl;
 

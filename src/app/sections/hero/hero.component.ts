@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import {TranslatePipe} from '@ngx-translate/core';
+import {LocaleRoutingService} from '@core/services/locale-routing.service';
 
 @Component({
   selector: 'mrf-hero',
@@ -9,4 +10,6 @@ import {TranslatePipe} from '@ngx-translate/core';
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.scss'],
 })
-export class HeroComponent {}
+export class HeroComponent {
+  protected readonly localeRouting = inject(LocaleRoutingService);
+}

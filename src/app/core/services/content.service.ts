@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import {
   ContactItem,
   Industry,
@@ -7,9 +7,28 @@ import {
   Stat,
 } from '@shared/models/Content.model';
 import {ServiceItem} from '@shared/models/Service.model';
+import {TranslateService} from '@ngx-translate/core';
 
 @Injectable({ providedIn: 'root' })
 export class ContentService {
+  private readonly translate = inject(TranslateService);
+
+  categoryLabel(categoryName: string): string {
+    if (categoryName === 'All') {
+      return this.translate.instant('blog.allCategories') as string;
+    }
+
+    const slug = categoryName
+      .toLowerCase()
+      .replace(/&/g, '')
+      .replace(/\s+/g, '-')
+      .replace(/-{2,}/g, '-')
+      .replace(/^-|-$/g, '');
+    const translationKey = `insightsCategories.${slug}`;
+    const translatedLabel = this.translate.instant(translationKey) as string;
+
+    return translatedLabel === translationKey ? categoryName : translatedLabel;
+  }
 
   // ── NAVIGATION ────────────────────────────────────────────────────
 /*  readonly navLinks: NavLink[] = [
@@ -23,12 +42,12 @@ export class ContentService {
   ];*/
 
   readonly navLinks: NavLink[] = [
-    { label: 'nav.home',       fragment: '', route: '/' },
-    { label: 'nav.services',   fragment: 'services'     },
-    { label: 'nav.about',      fragment: 'about'        },
-    { label: 'nav.approach',   fragment: 'process'      },
-    { label: 'nav.industries', fragment: 'industries'   },
-    { label: 'nav.insights',   route: '/insights'       },
+    { label: 'nav.home',       route: '/' },
+    { label: 'nav.services',   route: '/services' },
+    { label: 'nav.how-we-work', route: '/how-we-work' },
+    { label: 'nav.about',      route: '/about' },
+    { label: 'nav.insights',   route: '/insights' },
+    { label: 'nav.contact',    route: '/contact' },
   ];
 
   // ── MARQUEE ───────────────────────────────────────────────────────
@@ -184,19 +203,19 @@ export class ContentService {
   ];
 
   // ── FOOTER LINKS ──────────────────────────────────────────────────
-  readonly footerServices: { label: string; fragment: string }[] = [
-    { label: 'Solution Architecture',   fragment: 'services' },
-    { label: 'Cloud Transformation',    fragment: 'services' },
-    { label: 'Microservices Design',    fragment: 'services' },
-    { label: 'Digital Modernisation',   fragment: 'services' },
-    { label: 'DevOps Engineering',      fragment: 'services' },
-    { label: 'AI Integration',          fragment: 'services' },
+  readonly footerServices: { label: string; route: string }[] = [
+    { label: 'footer.serviceItems.solutionArchitecture', route: '/services' },
+    { label: 'footer.serviceItems.cloudTransformation', route: '/services' },
+    { label: 'footer.serviceItems.microservicesDesign', route: '/services' },
+    { label: 'footer.serviceItems.digitalModernisation', route: '/services' },
+    { label: 'footer.serviceItems.devOpsEngineering', route: '/services' },
+    { label: 'footer.serviceItems.aiIntegration', route: '/services' },
   ];
 
-  readonly footerCompany: { label: string; fragment: string }[] = [
-    { label: 'footer.about', fragment: 'about'      },
-    { label: 'footer.our-approach',  fragment: 'process'    },
-    { label: 'footer.industries',    fragment: 'industries' },
-    { label: 'footer.contact-us',    fragment: 'cta'        },
+  readonly footerCompany: { label: string; route: string }[] = [
+    { label: 'footer.about', route: '/about' },
+    { label: 'footer.our-approach', route: '/how-we-work' },
+    { label: 'footer.industries', route: '/#industries' },
+    { label: 'footer.contact-us', route: '/contact' },
   ];
 }

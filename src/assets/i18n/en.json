@@ -1,12 +1,17 @@
 {
   "nav": {
+    "primary": "Primary navigation",
     "home":   "Home",
     "services":   "Services",
     "about":      "About",
     "approach":   "Approach",
     "industries": "Industries",
     "insights":   "Insights",
+    "how-we-work": "How We Work",
+    "contact": "Contact",
     "engage":     "Engage Us",
+    "open-menu": "Open menu",
+    "close-menu": "Close menu",
     "technology-consultancy": "Technology Consultancy"
   },
   "services": {
@@ -32,9 +37,19 @@
     "about":    "About",
     "our-approach": "Our Approach",
     "industries": "Industries",
-    "contact-us": "Contact us"
+    "contact-us": "Contact us",
+    "serviceItems": {
+      "solutionArchitecture": "Solution Architecture",
+      "cloudTransformation": "Cloud Transformation",
+      "microservicesDesign": "Microservices Design",
+      "digitalModernisation": "Digital Modernisation",
+      "devOpsEngineering": "DevOps Engineering",
+      "aiIntegration": "AI Integration"
+    }
   },
   "blog": {
+    "allCategories": "All",
+    "englishStatus": "Insights articles are currently published in English.",
     "readMore":     "Read article",
     "relatedTitle": "Related Insights",
     "relatedLabel": "Continue Reading",
@@ -183,5 +198,42 @@
         }
       }
     }
+  },
+  "pageMeta": {
+    "home": { "title": "Marafis | Practical AI Engineering", "description": "Practical AI engineering grounded in enterprise architecture. Founder-led support for AI architecture, applications, integration, data platforms and modernisation." },
+    "services": { "title": "AI Engineering Services | Marafis", "description": "Explore Marafis services across AI architecture, AI application engineering, enterprise integration, AI and data platforms, and cloud and backend modernisation." },
+    "howWeWork": { "title": "How We Work | Marafis", "description": "Learn about Marafis’s collaborative, founder-led and FDE-inspired approach to practical AI engineering." },
+    "about": { "title": "About Marafis", "description": "Meet Marafis, a founder-led consultancy focused on practical AI engineering grounded in enterprise architecture." },
+    "insights": { "title": "AI Engineering Insights | Marafis", "description": "Read Marafis insights on AI engineering, enterprise architecture, integration, data platforms and cloud modernisation." },
+    "contact": { "title": "Contact Marafis", "description": "Contact Marafis to discuss a practical AI engineering or enterprise architecture challenge." },
+    "notFound": { "title": "Page Not Found | Marafis", "description": "The requested Marafis page could not be found." }
+  },
+  "pageContent": {
+    "interimLabel": "Page foundation in progress",
+    "services": { "title": "AI Engineering Services", "description": "Detailed service content will be added in a later approved milestone." },
+    "howWeWork": { "title": "How We Work", "description": "A collaborative, founder-led and FDE-inspired approach to practical AI engineering. Detailed content will follow in a later approved milestone." },
+    "about": { "title": "About Marafis", "description": "Verifiable founder experience and qualifications will be presented here in a later approved milestone." },
+    "contact": { "title": "Contact Marafis", "description": "For enquiries, email hello@marafis.com.", "emailCta": "Email Marafis" },
+    "notFound": { "title": "Page Not Found", "description": "The page you requested could not be found." }
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content"
+  },
+  "language": {
+    "groupLabel": "Choose language",
+    "english": "Switch to English",
+    "dutch": "Switch to Dutch",
+    "german": "Switch to German"
+  },
+  "insightsCategories": {
+    "solution-architecture": "Solution Architecture",
+    "cloud-transformation": "Cloud Transformation",
+    "microservices-design": "Microservices Design",
+    "ai-enabled-systems": "AI-Enabled Systems",
+    "ai-engineering": "AI & Engineering",
+    "devops-observability": "DevOps & Observability",
+    "platform-engineering": "Platform Engineering",
+    "digital-modernisation": "Digital Modernisation",
+    "event-driven-architecture": "Event-Driven Architecture"
   }
 }

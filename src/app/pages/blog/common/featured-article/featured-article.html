@@ -14,7 +14,7 @@
       </svg>
     </div>
     <!-- use category.name not category (was object) -->
-    <span class="featured-image-tag">{{ featuredArticle?.category?.name }}</span>
+    <span class="featured-image-tag">{{ content.categoryLabel(featuredArticle?.category?.name ?? '') }}</span>
   </div>
   <div class="featured-body">
     <div>

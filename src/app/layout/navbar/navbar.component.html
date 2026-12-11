@@ -1,36 +1,90 @@
-<nav [class.scrolled]="scroll.scrolled$ | async">
-  <a routerLink="/" class="nav-logo">
+<nav
+  [attr.aria-label]="'nav.primary' | translate"
+  [class.scrolled]="scroll.scrolled$ | async"
+  [class.menu-open]="menuOpen()">
+  <a
+    [routerLink]="localeRouting.equivalentUrl('/', currentLanguage())"
+    class="nav-logo"
+    [attr.aria-label]="'nav.home' | translate"
+    (click)="closeMenu()">
     <span class="logo-mark">MARAFIS</span>
-    <span class="logo-sub">{{ 'nav.technology-consultancy' | translate}}</span>
+    <span class="logo-sub">{{ 'nav.technology-consultancy' | translate }}</span>
   </a>
 
-  <ul class="nav-links">
+  <button
+    #menuToggle
+    class="menu-toggle"
+    type="button"
+    aria-controls="primary-navigation"
+    [attr.aria-expanded]="menuOpen()"
+    [attr.aria-label]="(menuOpen() ? 'nav.close-menu' : 'nav.open-menu') | translate"
+    (click)="toggleMenu()">
+    <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+      @if (menuOpen()) {
+        <path d="M5 5l14 14M19 5L5 19" />
+      } @else {
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      }
+    </svg>
+    <span>{{ (menuOpen() ? 'nav.close-menu' : 'nav.open-menu') | translate }}</span>
+  </button>
+
+  <ul id="primary-navigation" class="nav-links" [class.is-open]="menuOpen()">
     @for (link of content.navLinks; track link.label) {
-      <li>
-        @if (link.route) {
-          <a [routerLink]="link.route">
+      @if (link.route && link.route !== '/' && link.route !== '/contact') {
+        <li>
+          <a
+            [routerLink]="localeRouting.equivalentUrl(link.route, currentLanguage())"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: link.route !== '/insights' }"
+            [ariaCurrentWhenActive]="'page'"
+            (click)="closeMenu()">
             {{ link.label | translate }}
           </a>
-        } @else {
-          <a [routerLink]="['/']" [fragment]="link.fragment">
+        </li>
+      } @else if (!link.route && link.fragment) {
+        <li>
+          <a [routerLink]="['/']" [fragment]="link.fragment" (click)="closeMenu()">
             {{ link.label | translate }}
           </a>
-        }
-      </li>
+        </li>
+      }
     }
+
+    <li class="nav-contact-item">
+      <a
+        [routerLink]="localeRouting.equivalentUrl('/contact', currentLanguage())"
+        class="nav-cta"
+        routerLinkActive="active"
+        [ariaCurrentWhenActive]="'page'"
+        (click)="closeMenu()">
+        {{ 'nav.engage' | translate }}
+      </a>
+    </li>
+
+    <li>
+      <div class="lang-switcher" role="group" [attr.aria-label]="'language.groupLabel' | translate">
+        <button
+          class="lang-btn"
+          [class.active]="currentLanguage() === 'en'"
+          [attr.aria-pressed]="currentLanguage() === 'en'"
+          [attr.aria-label]="'language.english' | translate"
+          (click)="switchLanguage('en')">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button
+          class="lang-btn"
+          [class.active]="currentLanguage() === 'nl'"
+          [attr.aria-pressed]="currentLanguage() === 'nl'"
+          [attr.aria-label]="'language.dutch' | translate"
+          (click)="switchLanguage('nl')">NL</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button
+          class="lang-btn"
+          [class.active]="currentLanguage() === 'de'"
+          [attr.aria-pressed]="currentLanguage() === 'de'"
+          [attr.aria-label]="'language.german' | translate"
+          (click)="switchLanguage('de')">DE</button>
+      </div>
+    </li>
   </ul>
-
-  <a [routerLink]="['/']" fragment="cta" class="nav-cta">
-    {{ 'nav.engage' | translate }}
-  </a>
-
-  <!-- In navbar.component.html -->
-  <div class="lang-switcher">
-    <button class="lang-btn" [class.active]="currentLanguage() === 'en'" (click)="switchLanguage('en')">EN</button>
-    <span class="lang-sep">|</span>
-    <button class="lang-btn" [class.active]="currentLanguage() === 'nl'" (click)="switchLanguage('nl')">NL</button>
-    <span class="lang-sep">|</span>
-    <button class="lang-btn" [class.active]="currentLanguage() === 'de'" (click)="switchLanguage('de')">DE</button>
-  </div>
-
 </nav>

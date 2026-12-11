@@ -1,12 +1,17 @@
 {
   "nav": {
+    "primary": "Hauptnavigation",
     "home": "Startseite",
     "services": "Leistungen",
     "about": "Über uns",
     "approach": "Vorgehensweise",
     "industries": "Branchen",
     "insights": "Einblicke",
+    "how-we-work": "So arbeiten wir",
+    "contact": "Kontakt",
     "engage": "Kontakt aufnehmen",
+    "open-menu": "Menü öffnen",
+    "close-menu": "Menü schließen",
     "technology-consultancy": "Technologieberatung"
   },
   "services": {
@@ -33,10 +38,20 @@
     "about": "Über uns",
     "our-approach": "Unsere Vorgehensweise",
     "industries": "Branchen",
-    "contact-us": "Kontakt"
+    "contact-us": "Kontakt",
+    "serviceItems": {
+      "solutionArchitecture": "Lösungsarchitektur",
+      "cloudTransformation": "Cloud-Transformation",
+      "microservicesDesign": "Microservices-Design",
+      "digitalModernisation": "Digitale Modernisierung",
+      "devOpsEngineering": "DevOps-Engineering",
+      "aiIntegration": "KI-Integration"
+    }
   },
 
   "blog": {
+    "allCategories": "Alle Kategorien",
+    "englishStatus": "Die Insights-Artikel werden derzeit auf Englisch veröffentlicht.",
     "readMore": "Artikel lesen",
     "relatedTitle": "Verwandte Einblicke",
     "relatedLabel": "Weiterlesen",
@@ -209,5 +224,42 @@
         }
       }
     }
+  },
+  "pageMeta": {
+    "home": { "title": "Marafis | Praktische KI-Entwicklung", "description": "Praktische KI-Entwicklung auf Grundlage von Enterprise-Architektur. Gründergeführte Unterstützung für KI-Architektur, Anwendungen, Integration, Datenplattformen und Modernisierung." },
+    "services": { "title": "Leistungen für KI-Engineering | Marafis", "description": "Entdecken Sie die Leistungen von Marafis in den Bereichen KI-Architektur, Entwicklung von KI-Anwendungen, Enterprise-Integration, KI- und Datenplattformen sowie Cloud- und Backend-Modernisierung." },
+    "howWeWork": { "title": "So arbeiten wir | Marafis", "description": "Erfahren Sie mehr über den kooperativen, gründergeführten und FDE-inspirierten Ansatz von Marafis für praktische KI-Entwicklung." },
+    "about": { "title": "Über Marafis", "description": "Lernen Sie Marafis kennen: eine gründergeführte Beratung mit Fokus auf praktische KI-Entwicklung auf Grundlage von Enterprise-Architektur." },
+    "insights": { "title": "Einblicke in KI-Engineering | Marafis", "description": "Lesen Sie Beiträge von Marafis zu KI-Engineering, Enterprise-Architektur, Integration, Datenplattformen und Cloud-Modernisierung." },
+    "contact": { "title": "Kontakt | Marafis", "description": "Kontaktieren Sie Marafis zu einer konkreten Herausforderung in den Bereichen KI-Engineering oder Enterprise-Architektur." },
+    "notFound": { "title": "Seite nicht gefunden | Marafis", "description": "Die angeforderte Marafis-Seite wurde nicht gefunden." }
+  },
+  "pageContent": {
+    "interimLabel": "Seitenfundament in Arbeit",
+    "services": { "title": "Leistungen für KI-Engineering", "description": "Ausführliche Inhalte zu den Leistungen folgen in einer späteren genehmigten Phase." },
+    "howWeWork": { "title": "So arbeiten wir", "description": "Ein kooperativer, gründergeführter und FDE-inspirierter Ansatz für praktische KI-Entwicklung. Ausführliche Inhalte folgen in einer späteren genehmigten Phase." },
+    "about": { "title": "Über Marafis", "description": "Nachprüfbare Erfahrungen und Qualifikationen des Gründers werden in einer späteren genehmigten Phase vorgestellt." },
+    "contact": { "title": "Kontakt zu Marafis", "description": "Anfragen richten Sie bitte per E-Mail an hello@marafis.com.", "emailCta": "E-Mail an Marafis" },
+    "notFound": { "title": "Seite nicht gefunden", "description": "Die angeforderte Seite wurde nicht gefunden." }
+  },
+  "accessibility": {
+    "skipToContent": "Zum Hauptinhalt springen"
+  },
+  "language": {
+    "groupLabel": "Sprache auswählen",
+    "english": "Zu Englisch wechseln",
+    "dutch": "Zu Niederländisch wechseln",
+    "german": "Zu Deutsch wechseln"
+  },
+  "insightsCategories": {
+    "solution-architecture": "Lösungsarchitektur",
+    "cloud-transformation": "Cloud-Transformation",
+    "microservices-design": "Microservices-Design",
+    "ai-enabled-systems": "KI-gestützte Systeme",
+    "ai-engineering": "KI-Engineering",
+    "devops-observability": "DevOps & Observability",
+    "platform-engineering": "Plattform-Engineering",
+    "digital-modernisation": "Digitale Modernisierung",
+    "event-driven-architecture": "Ereignisgesteuerte Architektur"
   }
 }

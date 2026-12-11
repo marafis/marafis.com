@@ -1,0 +1,46 @@
+.route-placeholder {
+  min-height: 60vh;
+  display: grid;
+  align-items: center;
+  padding: clamp(7rem, 14vw, 11rem) clamp(1.25rem, 7vw, 6rem) 5rem;
+}
+
+.route-placeholder__content {
+  width: min(100%, 56rem);
+  margin: 0 auto;
+}
+
+.route-placeholder__eyebrow {
+  margin-bottom: 1rem;
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.route-placeholder h1 {
+  margin-bottom: 1.25rem;
+  color: var(--white);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.route-placeholder__description {
+  max-width: 42rem;
+  color: var(--white-dim);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.route-placeholder__contact {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 1.5rem;
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}

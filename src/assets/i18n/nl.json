@@ -1,12 +1,17 @@
 {
   "nav": {
+    "primary": "Primaire navigatie",
     "home": "Home",
     "services": "Diensten",
     "about": "Over Ons",
     "approach": "Werkwijze",
     "industries": "Sectoren",
     "insights": "Inzichten",
+    "how-we-work": "Hoe we werken",
+    "contact": "Contact",
     "engage": "Neem Contact Op",
+    "open-menu": "Menu openen",
+    "close-menu": "Menu sluiten",
     "technology-consultancy": "Technologieconsultancy"
   },
   "services": {
@@ -31,9 +36,19 @@
     "about": "Over Ons",
     "our-approach": "Onze Werkwijze",
     "industries": "Sectoren",
-    "contact-us": "Contact"
+    "contact-us": "Contact",
+    "serviceItems": {
+      "solutionArchitecture": "Oplossingsarchitectuur",
+      "cloudTransformation": "Cloudtransformatie",
+      "microservicesDesign": "Microservicesontwerp",
+      "digitalModernisation": "Digitale modernisering",
+      "devOpsEngineering": "DevOps-engineering",
+      "aiIntegration": "AI-integratie"
+    }
   },
   "blog": {
+    "allCategories": "Alle categorieën",
+    "englishStatus": "De artikelen in Insights zijn momenteel in het Engels gepubliceerd.",
     "readMore": "Lees artikel",
     "relatedTitle": "Gerelateerde Inzichten",
     "relatedLabel": "Verder Lezen",
@@ -182,5 +197,42 @@
         }
       }
     }
+  },
+  "pageMeta": {
+    "home": { "title": "Marafis | Praktische AI-engineering", "description": "Praktische AI-engineering, geworteld in enterprise-architectuur. Oprichtergeleide ondersteuning voor AI-architectuur, applicaties, integratie, dataplatforms en modernisering." },
+    "services": { "title": "AI-engineeringdiensten | Marafis", "description": "Ontdek de diensten van Marafis op het gebied van AI-architectuur, AI-applicatieontwikkeling, enterprise-integratie, AI- en dataplatforms en cloud- en backendmodernisering." },
+    "howWeWork": { "title": "Hoe we werken | Marafis", "description": "Lees meer over de samenwerkingsgerichte, oprichtergeleide en FDE-geïnspireerde aanpak van Marafis voor praktische AI-engineering." },
+    "about": { "title": "Over Marafis", "description": "Maak kennis met Marafis, een oprichtergeleide consultancy gericht op praktische AI-engineering, geworteld in enterprise-architectuur." },
+    "insights": { "title": "Inzichten in AI-engineering | Marafis", "description": "Lees inzichten van Marafis over AI-engineering, enterprise-architectuur, integratie, dataplatforms en cloudmodernisering." },
+    "contact": { "title": "Contact | Marafis", "description": "Neem contact op met Marafis over een praktische uitdaging op het gebied van AI-engineering of enterprise-architectuur." },
+    "notFound": { "title": "Pagina niet gevonden | Marafis", "description": "De opgevraagde Marafis-pagina kon niet worden gevonden." }
+  },
+  "pageContent": {
+    "interimLabel": "Paginafundament in ontwikkeling",
+    "services": { "title": "AI-engineeringdiensten", "description": "De uitgebreide inhoud over onze diensten wordt in een later goedgekeurde fase toegevoegd." },
+    "howWeWork": { "title": "Hoe we werken", "description": "Een samenwerkingsgerichte, oprichtergeleide en FDE-geïnspireerde aanpak voor praktische AI-engineering. De uitgebreide inhoud volgt in een later goedgekeurde fase." },
+    "about": { "title": "Over Marafis", "description": "Aantoonbare ervaring en kwalificaties van de oprichter worden in een later goedgekeurde fase beschreven." },
+    "contact": { "title": "Contact met Marafis", "description": "Voor vragen kunt u mailen naar hello@marafis.com.", "emailCta": "E-mail Marafis" },
+    "notFound": { "title": "Pagina niet gevonden", "description": "De opgevraagde pagina kon niet worden gevonden." }
+  },
+  "accessibility": {
+    "skipToContent": "Ga naar de hoofdinhoud"
+  },
+  "language": {
+    "groupLabel": "Taal kiezen",
+    "english": "Overschakelen naar Engels",
+    "dutch": "Overschakelen naar Nederlands",
+    "german": "Overschakelen naar Duits"
+  },
+  "insightsCategories": {
+    "solution-architecture": "Oplossingsarchitectuur",
+    "cloud-transformation": "Cloudtransformatie",
+    "microservices-design": "Microservicesontwerp",
+    "ai-enabled-systems": "AI-ondersteunde systemen",
+    "ai-engineering": "AI-engineering",
+    "devops-observability": "DevOps & Observability",
+    "platform-engineering": "Platform Engineering",
+    "digital-modernisation": "Digitale modernisering",
+    "event-driven-architecture": "Event-driven architectuur"
   }
 }
