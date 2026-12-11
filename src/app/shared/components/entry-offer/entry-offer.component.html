@@ -1,0 +1,28 @@
+<section class="entry" aria-labelledby="entry-title">
+  <div class="container entry__layout">
+    <div class="entry__intro" mrfReveal="left">
+      <div class="section-label">{{ 'sections.entry.label' | translate }}</div>
+      <h2 id="entry-title" class="section-title">
+        {{ 'sections.entry.title1' | translate }}
+        <em>{{ 'sections.entry.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'sections.entry.body' | translate }}</p>
+      <a class="btn-secondary entry__cta" [routerLink]="contactLink">
+        {{ 'sections.entry.cta' | translate }}
+      </a>
+    </div>
+
+    <div class="entry__panel" mrfReveal="right">
+      <h3 class="entry__heading">{{ 'sections.entry.includes' | translate }}</h3>
+      <ul class="entry__list">
+        @for (point of points; track point) {
+          <li>
+            <span class="entry__dot" aria-hidden="true"></span>
+            <span>{{ ('sections.entry.points.' + point) | translate }}</span>
+          </li>
+        }
+      </ul>
+      <p class="entry__note">{{ 'sections.entry.note' | translate }}</p>
+    </div>
+  </div>
+</section>

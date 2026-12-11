@@ -1,0 +1,145 @@
+<mrf-page-hero
+  [eyebrow]="heroKeys.eyebrow"
+  [title]="heroKeys.title"
+  [titleEmphasis]="heroKeys.emphasis"
+  [subtitle]="heroKeys.sub" />
+
+@if (copy(); as c) {
+  <!-- 1. The business problem -->
+  <section class="detail detail--problem" aria-labelledby="problem-title">
+    <div class="container detail__split">
+      <div mrfReveal="up">
+        <div class="section-label">{{ 'common.theProblem' | translate }}</div>
+        <h2 id="problem-title" class="section-title">{{ c.problem.heading }}</h2>
+        <p class="section-body">{{ c.problem.body }}</p>
+      </div>
+      <ul class="detail__points" mrfReveal="right">
+        @for (point of c.problem.points; track point) {
+          <li>
+            <span class="detail__dot" aria-hidden="true"></span>
+            <span>{{ point }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. What Marafis delivers -->
+  <section class="detail detail--deliverables" aria-labelledby="deliverables-title">
+    <div class="container">
+      <header class="detail__header" mrfReveal="up">
+        <div class="section-label">{{ 'common.whatWeDeliver' | translate }}</div>
+        <h2 id="deliverables-title" class="section-title">{{ c.deliverables.heading }}</h2>
+        <p class="section-body">{{ c.deliverables.intro }}</p>
+      </header>
+
+      <div class="deliverables">
+        @for (item of c.deliverables.items; track item.title; let i = $index) {
+          <article class="deliverable" mrfReveal="up" [revealDelay]="(i % 3) * 0.08">
+            <span class="deliverable__num">{{ (i + 1) < 10 ? '0' + (i + 1) : (i + 1) }}</span>
+            <h3 class="deliverable__title">{{ item.title }}</h3>
+            <p class="deliverable__body">{{ item.body }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Engineering approach -->
+  <section class="detail detail--approach" aria-labelledby="approach-title">
+    <div class="container detail__split detail__split--reverse">
+      <div mrfReveal="left">
+        <div class="section-label">{{ 'common.howWeEngineer' | translate }}</div>
+        <h2 id="approach-title" class="section-title">{{ c.approach.heading }}</h2>
+        <p class="section-body">{{ c.approach.body }}</p>
+      </div>
+      <ol class="detail__steps" mrfReveal="right">
+        @for (point of c.approach.points; track point; let i = $index) {
+          <li>
+            <span class="detail__step-num">{{ i + 1 }}</span>
+            <span>{{ point }}</span>
+          </li>
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. Reference architecture, where one genuinely fits -->
+  @if (definition.artefact) {
+    <section class="detail detail--artefact" aria-labelledby="artefact-title">
+      <div class="container">
+        <div class="detail__header" mrfReveal="up">
+          <div class="section-label">{{ 'common.referenceArchitecture' | translate }}</div>
+          <h2 id="artefact-title" class="section-title">{{ 'common.referenceHeading' | translate }}</h2>
+        </div>
+        <mrf-diagram [artefact]="definition.artefact" />
+      </div>
+    </section>
+  }
+
+  <!-- 5. Enterprise integration -->
+  <section class="detail detail--integration" aria-labelledby="integration-title">
+    <div class="container detail__split">
+      <div mrfReveal="up">
+        <div class="section-label">{{ 'common.integration' | translate }}</div>
+        <h2 id="integration-title" class="section-title">{{ c.integration.heading }}</h2>
+        <p class="section-body">{{ c.integration.body }}</p>
+      </div>
+      <ul class="detail__points" mrfReveal="right">
+        @for (point of c.integration.points; track point) {
+          <li>
+            <span class="detail__dot" aria-hidden="true"></span>
+            <span>{{ point }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Where Google Cloud fits (only where it genuinely does) -->
+  @if (gcp.length) {
+    <section class="detail detail--gcp" aria-labelledby="gcp-title">
+      <div class="container detail__split">
+        <div mrfReveal="up">
+          <div class="section-label">{{ 'common.gcpLabel' | translate }}</div>
+          <h2 id="gcp-title" class="section-title">{{ c.gcp.heading }}</h2>
+          <p class="section-body">{{ c.gcp.body }}</p>
+        </div>
+        <ul class="chips" mrfReveal="right" [attr.aria-label]="'common.gcpLabel' | translate">
+          @for (product of gcp; track product) {
+            <li class="chip">{{ product }}</li>
+          }
+        </ul>
+      </div>
+    </section>
+  }
+
+  <!-- 7. Related services -->
+  <section class="detail detail--related" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section-label" id="related-title">{{ c.related.heading }}</div>
+      <div class="related">
+        @for (item of related; track item.slug) {
+          <a class="related__card" [routerLink]="link(item.slug)">
+            <span class="related__name">{{ item.nameKey | translate }}</span>
+            <span class="related__body">{{ item.summaryKey | translate }}</span>
+            <span class="related__arrow" aria-hidden="true">&#8594;</span>
+          </a>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Contextual call to action -->
+  <section class="detail detail--cta" aria-labelledby="service-cta-title">
+    <div class="container detail__cta-inner">
+      <div mrfReveal="up">
+        <h2 id="service-cta-title" class="section-title">{{ c.cta.heading }}</h2>
+        <p class="section-body">{{ c.cta.body }}</p>
+      </div>
+      <div class="detail__cta-actions">
+        <a class="btn-primary" [routerLink]="contactLink">{{ c.cta.label }}</a>
+      </div>
+    </div>
+  </section>
+}

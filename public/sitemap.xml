@@ -1,9 +1,301 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://marafis.com/</loc>
-    <lastmod>2026-05-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/ai-application-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-application-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/ai-application-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-application-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/ai-application-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-application-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-application-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/ai-data-platforms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-data-platforms"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/ai-data-platforms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-data-platforms"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/ai-data-platforms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-data-platforms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-data-platforms"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/ai-agents-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-agents-automation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/ai-agents-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-agents-automation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/ai-agents-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/ai-agents-automation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/ai-agents-automation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/platform-modernisation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/platform-modernisation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/platform-modernisation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/platform-modernisation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/platform-modernisation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/platform-modernisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/platform-modernisation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/data-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/data-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/data-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/data-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/data-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/data-engineering"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/data-engineering"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/services/production-ai-operations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/production-ai-operations"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/services/production-ai-operations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/production-ai-operations"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/services/production-ai-operations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/services/production-ai-operations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/services/production-ai-operations"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/how-we-work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/how-we-work"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/how-we-work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/how-we-work"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/how-we-work</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/how-we-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/how-we-work"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/about"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/about"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/about"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/nl/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marafis.com/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marafis.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marafis.com/nl/contact"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://marafis.com/de/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marafis.com/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>

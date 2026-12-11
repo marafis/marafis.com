@@ -1,0 +1,19 @@
+<section class="proof" aria-labelledby="proof-label">
+  <div class="container">
+    <div class="proof__head">
+      <span class="section-label" id="proof-label">{{ 'sections.proof.label' | translate }}</span>
+      <p class="proof__note">{{ 'sections.proof.note' | translate }}</p>
+    </div>
+
+    <dl class="proof__grid">
+      @for (stat of content.stats; track stat.label) {
+        <div class="proof__item">
+          <dt class="proof__label">{{ stat.label | translate }}</dt>
+          <dd class="proof__value">
+            {{ stat.value }}<span class="proof__suffix">{{ stat.suffix }}</span>
+          </dd>
+        </div>
+      }
+    </dl>
+  </div>
+</section>

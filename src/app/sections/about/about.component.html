@@ -2,23 +2,27 @@
   <div class="container">
     <div class="about-grid">
 
-      <!-- Visual / Stats panel -->
+      <!-- Visual panel: practice commitments (statistics retired in Stage 0) -->
       <div class="about-visual" mrfReveal="left">
         <div class="about-frame">
           <div class="about-frame-inner">
-            <div class="about-stat-grid">
-              @for (stat of content.stats; track stat.label) {
-                <div class="about-stat">
-                  <span class="stat-num">
-                    {{ stat.value }}<span class="stat-suffix">{{ stat.suffix }}</span>
-                  </span>
-                  <span class="stat-label">{{ stat.label | translate }}</span>
-                </div>
-              }
+            <div class="about-pillars about-pillars--framed">
+              <div class="pillar">
+                <div class="pillar-dot"></div>
+                <p class="pillar-text"><strong>{{'sections.about.pillar-text1-strong' | translate}}</strong> {{'sections.about.pillar-text1' | translate}}</p>
+              </div>
+              <div class="pillar">
+                <div class="pillar-dot"></div>
+                <p class="pillar-text"><strong>{{'sections.about.pillar-text2-strong' | translate}}</strong> {{'sections.about.pillar-text2' | translate}}</p>
+              </div>
+              <div class="pillar">
+                <div class="pillar-dot"></div>
+                <p class="pillar-text"><strong>{{'sections.about.pillar-text3-strong' | translate}}</strong> {{'sections.about.pillar-text3' | translate}}</p>
+              </div>
             </div>
 
             <!-- Decorative background circle -->
-            <svg class="frame-deco" viewBox="0 0 160 160" fill="none">
+            <svg class="frame-deco" viewBox="0 0 160 160" fill="none" aria-hidden="true">
               <circle cx="80" cy="80" r="60" stroke="#C9A84C" stroke-width="0.5"/>
               <circle cx="80" cy="80" r="40" stroke="#C9A84C" stroke-width="0.5"/>
               <circle cx="80" cy="80" r="20" stroke="#C9A84C" stroke-width="0.5"/>
@@ -39,21 +43,6 @@
 
         <p class="section-body">{{'sections.about.section-body-part1' | translate}}</p>
         <p class="section-body" style="margin-top: 1rem;">{{'sections.about.section-body-part2' | translate}}</p>
-
-        <div class="about-pillars">
-          <div class="pillar">
-            <div class="pillar-dot"></div>
-            <p class="pillar-text"><strong>{{'sections.about.pillar-text1-strong' | translate}}</strong> {{'sections.about.pillar-text1' | translate}}</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-dot"></div>
-            <p class="pillar-text"><strong>{{'sections.about.pillar-text2-strong' | translate}}</strong> {{'sections.about.pillar-text2' | translate}}</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-dot"></div>
-            <p class="pillar-text"><strong>{{'sections.about.pillar-text3-strong' | translate}}</strong> {{'sections.about.pillar-text3' | translate}}</p>
-          </div>
-        </div>
       </div>
 
     </div>

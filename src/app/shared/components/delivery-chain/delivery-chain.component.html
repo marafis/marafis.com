@@ -1,0 +1,39 @@
+<section class="chain" aria-labelledby="chain-title">
+  <div class="container">
+    <div class="chain__head">
+      <div mrfReveal="up">
+        <div class="section-label">{{ 'sections.chain.label' | translate }}</div>
+        <h2 id="chain-title" class="section-title">
+          {{ 'sections.chain.title1' | translate }}
+          <em>{{ 'sections.chain.title2' | translate }}</em>
+        </h2>
+      </div>
+      <p class="section-body" mrfReveal="up" [revealDelay]="0.12">
+        {{ 'sections.chain.body' | translate }}
+      </p>
+    </div>
+
+    <ol class="chain__grid">
+      @for (group of groups; track group.id; let i = $index) {
+        <li class="chain__group" mrfReveal="up" [revealDelay]="i * 0.08">
+          <span class="chain__index">0{{ i + 1 }}</span>
+          <h3 class="chain__title">
+            {{ ('sections.chain.groups.' + group.id + '.title') | translate }}
+          </h3>
+          <p class="chain__text">
+            {{ ('sections.chain.groups.' + group.id + '.body') | translate }}
+          </p>
+          <ul class="chain__services">
+            @for (service of group.services; track service.slug) {
+              <li>
+                <a [routerLink]="link(service.slug)">
+                  {{ ('services.detail.' + service.slug + '.name') | translate }}
+                </a>
+              </li>
+            }
+          </ul>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

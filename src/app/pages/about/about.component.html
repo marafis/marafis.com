@@ -1,0 +1,38 @@
+<mrf-page-hero
+  eyebrow="pages.about.eyebrow"
+  title="pages.about.title1"
+  titleEmphasis="pages.about.title-em"
+  subtitle="pages.about.sub" />
+
+<mrf-about />
+
+<!-- How the practice is shaped: individual-led, specialists when needed -->
+<section class="practice" aria-labelledby="practice-title">
+  <div class="container">
+    <div class="practice__head" mrfReveal="up">
+      <div class="section-label">{{ 'about.practice.label' | translate }}</div>
+      <h2 id="practice-title" class="section-title">
+        {{ 'about.practice.title1' | translate }}
+        <em>{{ 'about.practice.title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'about.practice.body' | translate }}</p>
+    </div>
+
+    <div class="practice__grid">
+      @for (point of practicePoints; track point; let i = $index) {
+        <article class="practice__item" mrfReveal="up" [revealDelay]="i * 0.08">
+          <h3 class="practice__title">
+            {{ ('about.practice.points.' + point + '.title') | translate }}
+          </h3>
+          <p class="practice__body">
+            {{ ('about.practice.points.' + point + '.body') | translate }}
+          </p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<mrf-principles />
+
+<mrf-cta />

@@ -13,6 +13,34 @@ const app = express();
 const angularApp = new AngularNodeAppEngine();
 
 /**
+ * Retired Insights URLs → the Services hub of the same locale.
+ *
+ * Note: the deployed container serves the prerendered browser bundle through
+ * nginx (see config/nginx/nginx.conf), which carries the equivalent redirects.
+ * These rules keep SSR runs (`npm run serve:ssr:*`, `ng serve`) consistent with
+ * production.
+ */
+const RETIRED_INSIGHTS_PREFIXES: ReadonlyArray<{ prefix: string; target: string }> = [
+  { prefix: '/nl/insights', target: '/nl/services' },
+  { prefix: '/de/insights', target: '/de/services' },
+  { prefix: '/insights', target: '/services' },
+];
+
+app.use((req, res, next) => {
+  const pathname = req.path.replace(/\/+$/, '') || '/';
+  const retired = RETIRED_INSIGHTS_PREFIXES.find(
+    ({ prefix }) => pathname === prefix || pathname.startsWith(`${prefix}/`),
+  );
+
+  if (!retired) {
+    next();
+    return;
+  }
+
+  res.redirect(301, retired.target);
+});
+
+/**
  * Example Express Rest API endpoints can be defined here.
  * Uncomment and define endpoints as necessary.
  *

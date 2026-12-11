@@ -1,0 +1,31 @@
+<header class="page-hero">
+  <div class="page-hero__veil" aria-hidden="true"></div>
+  <div class="page-hero__grid" aria-hidden="true"></div>
+
+  <svg class="page-hero__corner page-hero__corner--tl" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <path d="M0 60 V0 H60" stroke="#C9A84C" stroke-width="0.5"/>
+    <path d="M0 40 V20 H20" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+    <rect x="0" y="0" width="4" height="4" fill="#C9A84C"/>
+  </svg>
+  <svg class="page-hero__corner page-hero__corner--br" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <path d="M60 0 V60 H0" stroke="#C9A84C" stroke-width="0.5"/>
+    <path d="M60 20 V40 H40" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+    <rect x="56" y="56" width="4" height="4" fill="#C9A84C"/>
+  </svg>
+
+  <div class="container page-hero__inner">
+    <p class="section-label page-hero__eyebrow">{{ eyebrow | translate }}</p>
+
+    <h1 class="page-hero__title">
+      {{ title | translate }} <em>{{ titleEmphasis | translate }}</em>
+    </h1>
+
+    <div class="page-hero__rule" aria-hidden="true">
+      <span class="page-hero__rule-line"></span>
+      <span class="page-hero__rule-diamond"></span>
+      <span class="page-hero__rule-line"></span>
+    </div>
+
+    <p class="page-hero__sub">{{ subtitle | translate }}</p>
+  </div>
+</header>

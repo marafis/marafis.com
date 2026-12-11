@@ -1,0 +1,119 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.diagram {
+  margin: 0;
+  padding: 2rem;
+  border: 0.5px solid $gold-line;
+  background: $black-3;
+
+  @include responsive($bp-mobile) {
+    padding: 1.25rem;
+  }
+}
+
+.diagram__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.diagram__label {
+  font-family: $font-sans;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $gold;
+}
+
+.diagram__title {
+  font-family: $font-serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: $white;
+  margin: 0;
+}
+
+.diagram__canvas {
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+
+  &:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 4px;
+  }
+}
+
+.diagram__svg {
+  display: block;
+  min-width: 640px;
+  width: 100%;
+  height: auto;
+}
+
+.diagram__body {
+  @include body-text;
+  font-size: 0.82rem;
+  margin: 1.25rem 0 0;
+}
+
+// ── SVG vocabulary ───────────────────────────────────────────────────
+:host ::ng-deep {
+  .d-box {
+    fill: rgba(201, 168, 76, 0.03);
+    stroke: rgba(201, 168, 76, 0.45);
+    stroke-width: 0.75;
+  }
+
+  .d-box--accent {
+    fill: rgba(201, 168, 76, 0.09);
+    stroke: rgba(201, 168, 76, 0.8);
+  }
+
+  .d-line {
+    stroke: rgba(201, 168, 76, 0.5);
+    stroke-width: 0.75;
+  }
+
+  .d-line--dashed {
+    stroke-dasharray: 3 3;
+    stroke: rgba(201, 168, 76, 0.35);
+  }
+
+  .d-arrow {
+    fill: rgba(201, 168, 76, 0.7);
+  }
+
+  .d-rule {
+    stroke: rgba(201, 168, 76, 0.25);
+    stroke-width: 0.5;
+  }
+
+  .d-label {
+    fill: $gold;
+    font-family: $font-sans;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+  }
+
+  .d-text {
+    fill: rgba(250, 248, 243, 0.86);
+    font-family: $font-sans;
+    font-size: 11px;
+    font-weight: 400;
+  }
+
+  .d-note {
+    fill: rgba(250, 248, 243, 0.55);
+    font-family: $font-sans;
+    font-size: 10.5px;
+    font-style: italic;
+  }
+}

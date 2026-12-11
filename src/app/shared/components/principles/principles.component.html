@@ -1,0 +1,28 @@
+<section class="principles" aria-labelledby="principles-title">
+  <div class="container principles__layout">
+    <div class="principles__intro" mrfReveal="left">
+      <div class="section-label">{{ 'sections.principles.section-label' | translate }}</div>
+      <h2 id="principles-title" class="section-title">
+        {{ 'sections.principles.section-title1' | translate }}
+        <em>{{ 'sections.principles.section-title2' | translate }}</em>
+      </h2>
+      <p class="section-body">{{ 'sections.principles.section-body' | translate }}</p>
+    </div>
+
+    <ol class="principles__list">
+      @for (key of content.principles; track key; let i = $index) {
+        <li class="principles__item" mrfReveal="up" [revealDelay]="i * 0.08">
+          <span class="principles__num">0{{ i + 1 }}</span>
+          <div class="principles__body">
+            <h3 class="principles__title">
+              {{ ('sections.principles.items.' + key + '.title') | translate }}
+            </h3>
+            <p class="principles__text">
+              {{ ('sections.principles.items.' + key + '.description') | translate }}
+            </p>
+          </div>
+        </li>
+      }
+    </ol>
+  </div>
+</section>

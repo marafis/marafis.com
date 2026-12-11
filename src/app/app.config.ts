@@ -4,8 +4,7 @@ import { provideRouter, withViewTransitions, withInMemoryScrolling } from '@angu
 
 import { routes } from './app.routes';
 import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
-import { strapiInterceptor } from '@core/interceptors/strapi.interceptor';
-import {provideHttpClient, withFetch, withInterceptors} from '@angular/common/http';
+import {provideHttpClient, withFetch} from '@angular/common/http';
 import {provideTranslateService} from '@ngx-translate/core';
 import {provideTranslateHttpLoader} from '@ngx-translate/http-loader';
 import {firstValueFrom} from 'rxjs';
@@ -32,9 +31,11 @@ export const appConfig: ApplicationConfig = {
         localeRouting.activate(localeRouting.localeFromUrl(initialUrl)),
       );
     }),
+    // Strapi authentication is intentionally NOT registered here. A CMS token
+    // must never be reachable from the browser bundle; CMS access belongs
+    // server-side (SSR only) when publishing returns.
     provideHttpClient(
-      withFetch(),
-      withInterceptors([strapiInterceptor])
+      withFetch()
     ),
     provideTranslateService({
       fallbackLang: 'en',

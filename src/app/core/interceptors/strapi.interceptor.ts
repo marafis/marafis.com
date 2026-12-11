@@ -1,17 +1,8 @@
 import { HttpInterceptorFn } from '@angular/common/http';
-import { environment } from '../../../environments/environment';
 
-export const strapiInterceptor: HttpInterceptorFn = (req, next) => {
-  // Only add the token if the request is going to our Strapi API
-  if (req.url.startsWith(environment.strapiApiUrl)) {
-    const authReq = req.clone({
-      setHeaders: {
-        Authorization: `Bearer ${environment.strapiToken}`
-      }
-    });
-    return next(authReq);
-  }
-
-  // If it's a request to another API, pass it through untouched
-  return next(req);
-};
+/**
+ * Retired: this interceptor previously attached a CMS bearer token that was
+ * shipped to the browser. It is intentionally a no-op now and must not be
+ * re-registered. If CMS publishing returns, authenticate on the server.
+ */
+export const strapiInterceptor: HttpInterceptorFn = (req, next) => next(req);

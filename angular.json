@@ -91,16 +91,6 @@
             }
           },
           "defaultConfiguration": "development"
-        },
-        "prerender": {
-          "builder": "@angular-devkit/build-angular:prerender",
-          "options": {
-            "routes": [
-              "/", "/services", "/how-we-work", "/about", "/insights", "/contact",
-              "/nl", "/nl/services", "/nl/how-we-work", "/nl/about", "/nl/insights", "/nl/contact",
-              "/de", "/de/services", "/de/how-we-work", "/de/about", "/de/insights", "/de/contact"
-            ]
-          }
         }
       }
     }

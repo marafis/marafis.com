@@ -1,0 +1,37 @@
+<section class="engagement" aria-labelledby="engagement-title">
+  <div class="container">
+    <div class="engagement__head">
+      <div mrfReveal="up">
+        <div class="section-label">{{ 'sections.engagement.section-label' | translate }}</div>
+        <h2 id="engagement-title" class="section-title">
+          {{ 'sections.engagement.section-title1' | translate }}
+          <em>{{ 'sections.engagement.section-title2' | translate }}</em>
+        </h2>
+      </div>
+      <p class="section-body" mrfReveal="up" [revealDelay]="0.15">
+        {{ 'sections.engagement.section-body' | translate }}
+      </p>
+    </div>
+
+    <div class="engagement__grid">
+      @for (model of content.engagementModels; track model; let i = $index) {
+        <article class="engagement__card" mrfReveal="up" [revealDelay]="i * 0.1">
+          <div class="engagement__top">
+            <span class="engagement__index">0{{ i + 1 }}</span>
+            <span class="engagement__duration">
+              {{ ('sections.engagement.models.' + model + '.duration') | translate }}
+            </span>
+          </div>
+
+          <h3 class="engagement__name">
+            {{ ('sections.engagement.models.' + model + '.name') | translate }}
+          </h3>
+
+          <p class="engagement__desc">
+            {{ ('sections.engagement.models.' + model + '.description') | translate }}
+          </p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

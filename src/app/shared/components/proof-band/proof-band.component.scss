@@ -1,0 +1,82 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.proof {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+  background: $black-3;
+}
+
+.proof__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-bottom: 2.5rem;
+
+  .section-label {
+    margin-bottom: 0;
+  }
+}
+
+.proof__note {
+  @include body-text;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.proof__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5px;
+  margin: 0;
+  background: $gold-line;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include responsive($bp-mobile) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.proof__item {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.5rem;
+  padding: 2rem 1.75rem;
+  background: $black-3;
+  transition: background $transition-base;
+
+  &:hover {
+    background: rgba(201, 168, 76, 0.04);
+  }
+}
+
+.proof__value {
+  margin: 0;
+  font-family: $font-serif;
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1;
+  color: $gold-light;
+}
+
+.proof__suffix {
+  font-size: 1.5rem;
+  color: $gold;
+}
+
+.proof__label {
+  font-family: $font-sans;
+  font-size: 0.63rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: $white-dim;
+}

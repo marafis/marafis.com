@@ -1,83 +1,363 @@
 {
   "nav": {
     "primary": "Primary navigation",
-    "home":   "Home",
-    "services":   "Services",
-    "about":      "About",
-    "approach":   "Approach",
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "approach": "Approach",
     "industries": "Industries",
-    "insights":   "Insights",
     "how-we-work": "How We Work",
     "contact": "Contact",
-    "engage":     "Engage Us",
+    "engage": "Engage Us",
     "open-menu": "Open menu",
     "close-menu": "Close menu",
-    "technology-consultancy": "Technology Consultancy"
+    "brand-tagline": "Practical AI Engineering"
   },
-  "services": {
-    "label":    "Our Expertise",
-    "title":    "What We Deliver",
-    "body":     "We bring decades of hands-on engineering..."
+  "sections": {
+    "hero": {
+      "eyebrow": "AI Engineering Consultancy",
+      "headline1": "Your AI Engineering Partner",
+      "headline2-part1": "From idea to ",
+      "headline2-part2": "production",
+      "sub": "Marafis is an individual-led AI engineering consultancy. We help you find the right AI opportunity, design the architecture, build it, integrate it into your systems and take it into production — then hand over ownership.",
+      "cta1": "Explore Services",
+      "cta2": "Start a Conversation",
+      "scroll": "Scroll"
+    },
+    "services": {
+      "section-label": "Our Expertise",
+      "section-title1": "What We",
+      "section-title2": "Deliver",
+      "section-body": "Six disciplines, one outcome: AI systems that run reliably inside your environment, under your governance, on your data.",
+      "explore": "Explore",
+      "view-all": "View all services",
+      "service-item": {
+        "solution": {
+          "name": "AI Architecture & Readiness",
+          "description": "Use-case triage, target architecture and a build-versus-buy position you can defend — including the guardrails, data boundaries and cost model, before a line of code."
+        },
+        "cloud": {
+          "name": "AI Application Engineering",
+          "description": "Retrieval assistants, agents and copilots engineered for production: retrieval quality, evaluation harnesses, human-in-the-loop and accuracy you can measure."
+        },
+        "microservices": {
+          "name": "Enterprise Integration",
+          "description": "Connect models to the systems that run your business — events, APIs and tool layers that respect existing contracts, legacy constraints and security boundaries."
+        },
+        "digital": {
+          "name": "AI & Data Platforms",
+          "description": "Retrieval pipelines, vector and relational stores, lineage and quality controls — the data foundation that keeps answers grounded and auditable."
+        },
+        "dev-ops": {
+          "name": "Cloud & Platform Modernisation",
+          "description": "Landing zones, inference cost control and delivery pipelines for models and services, so AI workloads scale without breaking budgets or operations."
+        },
+        "ai": {
+          "name": "Production AI Operations",
+          "description": "Evaluation suites, observability, guardrails and incident readiness — the discipline that keeps quality, latency and spend under control after launch."
+        }
+      }
+    },
+    "about": {
+      "who-we-are": "Who we are",
+      "title-part1": "An engineer-led",
+      "title-part2": "practice",
+      "title-part3": ", not a delivery machine",
+      "section-body-part1": "Marafis is an individual-led AI engineering consultancy. The person who scopes the work is the person who does it — architecture, code, evaluation and the conversation with your team.",
+      "section-body-part2": "When an engagement needs more hands than one engineer, Marafis brings in specialist engineers for the parts that need them, under the same accountability. There is no layer between you and the work.",
+      "years-experience": "Years of Enterprise Engineering",
+      "projects-delivered": "Platforms Delivered",
+      "industry-sectors": "Sectors Served",
+      "cloud-platforms": "Cloud Platforms",
+      "pillar-text1-strong": "Architecture first.",
+      "pillar-text1": "Models change every quarter; boundaries, contracts and data design do not. We design the seams before the prompts.",
+      "pillar-text2-strong": "Hands-on delivery.",
+      "pillar-text2": "The engineer who agrees the scope writes the code and runs the evaluations — no hand-off to a team you have never met.",
+      "pillar-text3-strong": "Honest about limits.",
+      "pillar-text3": "If AI is the wrong answer, we say so. That conversation is far cheaper before the build than after it."
+    },
+    "approach": {
+      "section-label": "How we deliver",
+      "approach1-title1": "Six stages,",
+      "approach1-title2": "one arc",
+      "section-body": "Every engagement follows the same rhythm — short enough to keep momentum, rigorous enough that production is never a surprise.",
+      "processSteps": {
+        "discovery": {
+          "title": "Frame",
+          "description": "We interrogate the use case, the data, the constraints and the economics — and decide together what is genuinely worth building."
+        },
+        "design": {
+          "title": "Prototype",
+          "description": "A thin vertical slice against your real data and systems, delivered in weeks, so feasibility and value are proven rather than assumed."
+        },
+        "delivery": {
+          "title": "Productionise",
+          "description": "Hardening: evaluation, guardrails, observability, cost and latency. The point where a demonstration becomes a system."
+        },
+        "evolution": {
+          "title": "Embed",
+          "description": "Documentation, enablement and handover — or a continued partnership as embedded engineering capacity."
+        },
+        "discover": {
+          "title": "Discover",
+          "description": "Understand the business problem, the systems involved, the constraints and who owns the outcome."
+        },
+        "frame": {
+          "title": "Frame",
+          "description": "Agree what success means, what is out of scope, and which architectural decisions have to be made first."
+        },
+        "prototype": {
+          "title": "Prototype",
+          "description": "Build a thin vertical slice against real data and real systems, so feasibility is demonstrated rather than assumed."
+        },
+        "productionise": {
+          "title": "Productionise",
+          "description": "Harden it: evaluation, guardrails, observability, cost and failure behaviour. This is where a demo becomes a system."
+        },
+        "embed": {
+          "title": "Embed",
+          "description": "Work inside your team and your tools — pairing, review, and decisions recorded where your engineers will find them."
+        },
+        "transfer": {
+          "title": "Transfer",
+          "description": "Documentation, enablement and a deliberate handover, so ownership sits with you and not with us."
+        }
+      }
+    },
+    "industries": {
+      "section-label": "Sectors We Serve",
+      "industry": "Industry",
+      "expertise": "Expertise",
+      "industries-right-industries-quote": "The most valuable AI systems are the least glamorous: grounded in clean data, bounded by clear rules and trusted by the people who use them.",
+      "industries-right-section-body": "Regulation, legacy estates and data sensitivity differ in every sector. We bring the domain literacy to design AI that satisfies auditors as readily as it serves users."
+    },
+    "cta": {
+      "title-part1": "Ready to move from",
+      "title-part2": "idea to production?",
+      "section-body": "Whether you are choosing your first use case, hardening a pilot or modernising the platform underneath it — start with a conversation about where you actually are.",
+      "details": "Tell us the problem, the constraints and what has already been tried. We will tell you honestly whether we can help, and what the first step should be.",
+      "send": "Send a Message",
+      "services": "View Services"
+    },
+    "tech": {
+      "label": "Technology Bench",
+      "title": "Proven Stacks, Applied to AI",
+      "body": "We are pragmatic about tooling: the platforms you already run, extended only where AI genuinely requires something new."
+    },
+    "engagement": {
+      "section-label": "How We Engage",
+      "section-title1": "Three Ways to",
+      "section-title2": "Work Together",
+      "section-body": "Scope follows the problem, not the other way round — from a focused advisory sprint to an engineer embedded in your team.",
+      "models": {
+        "advisory": {
+          "name": "Architecture Sprint",
+          "duration": "2–4 weeks",
+          "description": "A fixed-scope engagement: use-case triage, target architecture, delivery roadmap and an honest build-versus-buy recommendation."
+        },
+        "build": {
+          "name": "Build Sprint",
+          "duration": "6–12 weeks",
+          "description": "One production-grade capability, delivered end to end — retrieval, integration, evaluation and the operational safeguards around it."
+        },
+        "embedded": {
+          "name": "Embedded Engineering",
+          "duration": "Ongoing",
+          "description": "A senior engineer inside your team: architecture, code, reviews and enablement, at the cadence of a colleague rather than a vendor."
+        }
+      }
+    },
+    "principles": {
+      "section-label": "Operating principles",
+      "section-title1": "How we",
+      "section-title2": "operate",
+      "section-body": "A small practice, deliberately. The way we work is the product.",
+      "items": {
+        "evidence": {
+          "title": "Evidence over enthusiasm.",
+          "description": "If it cannot be evaluated, it is not ready. Success metrics are agreed before anything is built."
+        },
+        "scope": {
+          "title": "Small systems, kept small.",
+          "description": "Narrow scope, explicit data boundaries, and components that can be replaced as the model landscape shifts."
+        },
+        "transfer": {
+          "title": "Your team, not ours.",
+          "description": "Knowledge transfer is part of delivery. We leave documentation, tests and people who can run the system."
+        },
+        "honesty": {
+          "title": "Honest about limits.",
+          "description": "We will say when AI is the wrong answer. That conversation is far cheaper before the build than after it."
+        }
+      }
+    },
+    "contact": {
+      "channels-label": "Direct",
+      "email-label": "Email",
+      "email-note": "The fastest route — read and answered personally.",
+      "linkedin-label": "LinkedIn",
+      "linkedin-note": "Background, writing and current work.",
+      "web-label": "Website",
+      "web-note": "Services, approach and insights in detail.",
+      "next-title": "What Happens Next",
+      "step-1-title": "Your note",
+      "step-1-body": "A short description of the challenge and where you are in the process.",
+      "step-2-title": "A conversation",
+      "step-2-body": "Thirty minutes to test fit and understand your constraints.",
+      "step-3-title": "A written path",
+      "step-3-body": "Options, sequencing and a realistic route to production — at no obligation.",
+      "note": "Every enquiry is read and answered personally."
+    },
+    "promise": {
+      "label": "What Marafis is",
+      "title": "An engineering partner across the whole path — not a vendor at one end of it.",
+      "body": "Most AI initiatives fail between the pilot and the systems that run the business. Marafis works across that gap: assessing the opportunity, engineering the solution, integrating it and staying accountable until it operates in production."
+    },
+    "chain": {
+      "label": "The delivery chain",
+      "title1": "Six services,",
+      "title2": "one chain",
+      "body": "The services are not a menu. They compose: foundations, an AI layer, build, and the operations that keep it working. Engage one discipline, or the whole path.",
+      "groups": {
+        "foundation": {
+          "title": "Foundations",
+          "body": "Platforms and data that AI can actually rely on."
+        },
+        "ai-layer": {
+          "title": "AI layer",
+          "body": "Shared, governed capability that many applications can use."
+        },
+        "build": {
+          "title": "Build",
+          "body": "The applications and agents that do the work."
+        },
+        "sustain": {
+          "title": "Sustain",
+          "body": "Evaluation, observability and cost control in production."
+        }
+      }
+    },
+    "gaps": {
+      "label": "Where AI stalls",
+      "title1": "Three gaps between pilot",
+      "title2": "and production",
+      "body": "Almost every stalled AI initiative fails at one of three points. They are engineering problems, not model problems.",
+      "items": {
+        "production": {
+          "title": "Production discipline",
+          "body": "Retrieval quality, evaluation, guardrails and failure behaviour — decided before launch, not after the first incident."
+        },
+        "integration": {
+          "title": "Integration literacy",
+          "body": "Models only matter when they reach the systems of record: APIs, events, permissions and legacy constraints."
+        },
+        "operation": {
+          "title": "Measurable operation",
+          "body": "Quality, latency and cost per decision observed continuously — so the system can still be trusted a year after handover."
+        }
+      }
+    },
+    "entry": {
+      "label": "Where to start",
+      "title1": "AI Architecture &",
+      "title2": "Readiness",
+      "body": "If you are not sure what is worth building, start here. An advisory engagement that turns an ambition into a scoped, defensible decision — before any delivery commitment.",
+      "includes": "What the assessment covers",
+      "points": {
+        "scope": "A prioritised inventory of candidate use cases, scored for value and feasibility.",
+        "architecture": "A target architecture sketch and the main architectural decisions, with trade-offs stated.",
+        "data": "A readiness view of data, integration points, permissions and governance constraints.",
+        "roadmap": "A sequenced roadmap, an honest build-versus-buy position and a recommended next step."
+      },
+      "note": "Scope is agreed with you before work starts. We do not publish a fixed price or timeline for work we have not scoped.",
+      "cta": "Request an assessment"
+    }
   },
-
+  "pages": {
+    "services": {
+      "eyebrow": "Services",
+      "title1": "AI engineering,",
+      "title-em": "end to end",
+      "sub": "Six disciplines that compose into one delivery chain — engage the piece you need, or the whole path from assessment to production."
+    },
+    "howWeWork": {
+      "eyebrow": "How we work",
+      "title1": "Rigour, without",
+      "title-em": "theatre",
+      "sub": "An individual-led operating model built for short feedback loops, explicit decisions and production-grade handover."
+    },
+    "about": {
+      "eyebrow": "About Marafis",
+      "title1": "An engineer-led",
+      "title-em": "practice",
+      "sub": "Applied to the most consequential technology shift of the decade — with the person who does the work in the room."
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title1": "Start a",
+      "title-em": "conversation",
+      "sub": "Tell us where you are: a first use case, a stalled pilot, or a platform that needs to support AI properly."
+    },
+    "notFound": {
+      "eyebrow": "404",
+      "title": "Page Not Found",
+      "body": "The page you requested could not be found. It may have moved, or the address may be incomplete.",
+      "cta": "Return Home"
+    }
+  },
   "cta": {
-    "title":    "Ready to Build Something Remarkable?",
-    "email":    "Send a Message",
-    "services": "View Services",
-    "contact":  "Contact",
     "linkedin": "Connect on LinkedIn",
     "facebook": "Follow on Facebook"
   },
   "footer": {
-    "footer-brand": "Precision-crafted technology solutions for enterprises that demand excellence. Architecture, cloud, and digital transformation - delivered with rigour and care.",
-    "tagline":  "Engineered with precision. Delivered with integrity.",
-    "copy":     "Marafis Technology Consultancy. All rights reserved.",
-    "company":  "Company",
+    "footer-brand": "Practical AI engineering for enterprises that need it to work. Architecture, integration and delivery — led by the person doing the work.",
+    "tagline": "Engineered with rigour. Delivered with integrity.",
+    "copy": "Marafis. All rights reserved.",
+    "company": "Company",
     "services": "Services",
-    "about":    "About",
+    "about": "About",
     "our-approach": "Our Approach",
     "industries": "Industries",
     "contact-us": "Contact us",
     "serviceItems": {
-      "solutionArchitecture": "Solution Architecture",
-      "cloudTransformation": "Cloud Transformation",
-      "microservicesDesign": "Microservices Design",
-      "digitalModernisation": "Digital Modernisation",
-      "devOpsEngineering": "DevOps Engineering",
-      "aiIntegration": "AI Integration"
+      "aiArchitecture": "AI Architecture & Readiness",
+      "aiApplication": "AI Application Engineering",
+      "enterpriseIntegration": "Enterprise Integration",
+      "aiDataPlatforms": "AI & Data Platforms",
+      "platformModernisation": "Platform Modernisation",
+      "aiOperations": "Production AI Operations"
     }
   },
   "blog": {
     "allCategories": "All",
     "englishStatus": "Insights articles are currently published in English.",
-    "readMore":     "Read article",
+    "readMore": "Read article",
     "relatedTitle": "Related Insights",
     "relatedLabel": "Continue Reading",
-    "notFound":     "Article not found.",
-    "backToAll":    "All Insights",
-    "share":        "Share",
-    "related":      "Related",
-    "insights":     "Insights",
-    "reading":      "Reading",
+    "notFound": "Article not found.",
+    "backToAll": "All Insights",
+    "share": "Share",
+    "related": "Related",
+    "reading": "Reading",
     "back-to-insights": "Back to Insights",
-    "topics":        "Topics",
-    "most-read":      "Most Read",
+    "topics": "Topics",
+    "most-read": "Most Read",
     "recent-articles": "Recent Articles",
     "featured-article": "Featured Article",
     "principal-architect": "Principal Architect",
-    "read":       "Read",
+    "read": "Read",
     "cta": {
       "heading": "Building something that needs to",
       "heading-sub": "last?",
-      "body":    "Marafis brings 20+ years of hands-on architecture and engineering leadership to enterprises that demand systems built for the long term.",
+      "body": "Marafis brings hands-on architecture and engineering leadership to enterprises that need systems built for the long term.",
       "contact": "Get in touch",
-      "services":"View services"
+      "services": "View services"
     },
     "hero": {
       "eyebrow": "Insights &amp; Perspectives",
       "title1": "Thinking in",
       "title2": "Systems",
-      "sub":    "Architecture decisions, cloud strategy, and engineering leadership — from the Marafis consultancy."
+      "sub": "Architecture decisions, AI delivery and engineering leadership — from the Marafis consultancy."
     }
   },
   "industries": {
@@ -89,132 +369,40 @@
     "enterprise": "Enterprise & B2B"
   },
   "marqueeItems": {
-    "solution-architecture":"Solution Architecture",
-    "cloud-transformation":"Cloud Transformation",
-    "microservices-design":"Microservices Design",
-    "ai-enabled-systems":"AI-Enabled Systems",
-    "devops-observability":"DevOps & Observability",
-    "platform-engineering":"Platform Engineering",
-    "digital-modernisation":"Digital Modernisation",
-    "event-driven-architecture":"Event-Driven Architecture"
-  },
-  "sections": {
-    "about": {
-      "who-we-are":    "Who We Are",
-      "title-part1":    "Where",
-      "title-part2":    "Engineering Depth",
-      "title-part3":    "Meets Strategic Vision",
-      "section-body-part1": "Marafis is a specialist technology consultancy founded on a single conviction: that exceptional software and architecture decisions are the highest-leverage investment a business can make. We bring over two decades of hands-on engineering and technical leadership to every engagement.",
-      "section-body-part2": "From greenfield platforms to complex legacy transformations - across finance, insurance, e-commerce, and telecoms - we've led the initiatives that matter most." ,
-      "years-experience": "Years of Experience",
-      "projects-delivered": "Projects Delivered",
-      "industry-sectors": "Industry Sectors",
-      "cloud-platforms": "Cloud Platforms",
-      "pillar-text1-strong": "Architecture-first thinking.",
-      "pillar-text1": "We design before we build - ensuring every decision is intentional, documented, and aligned to your business goals.",
-      "pillar-text2-strong": "Hands-on delivery.",
-      "pillar-text2": "We don't hand off slide decks. Our consultants write code, lead teams, and stay accountable through delivery.",
-      "pillar-text3-strong": "Outcome-oriented partnership.",
-      "pillar-text3": "We measure our success by yours - reduced time-to-market, lower operational risk, and platforms that last."
-    },
-    "cta": {
-      "title-part1": "Ready to Build Something",
-      "title-part2": "Remarkable?",
-      "section-body": "Whether you're architecting a new platform, modernising a legacy system, or accelerating a cloud migration - Marafis brings the expertise to do it right.",
-      "details": "Get in touch to discuss your challenges. We offer an initial discovery conversation at no obligation - to understand your context and share how we might help.",
-      "send": "Send a Message",
-      "services":"View Services"
-     },
-    "hero": {
-      "eyebrow":   "Premium Technology Consultancy",
-      "headline1": "Architecting Systems",
-      "headline2-part1": "Built to ",
-      "headline2-part2": "Endure",
-      "sub":       "We partner with forward-thinking enterprises to design, build, and evolve scalable technology platforms - from cloud-native architecture to AI-enabled transformation.",
-      "cta1":      "Explore Services",
-      "cta2":      "Start a Conversation",
-      "scroll":    "Scroll"
-    },
-    "industries": {
-      "section-label": "Sectors We Serve",
-      "industry": "Industry",
-      "expertise": "Expertise",
-      "industries-right-industries-quote": "The best systems are those that remain comprehensible, adaptable, and trustworthy - long after the architects have left the room.",
-      "industries-right-section-body": "We bring domain literacy to every sector we serve. Understanding the regulatory, compliance, and operational pressures of your industry allows us to design systems that are not merely technically sound, but genuinely fit for purpose."
-    },
-    "services": {
-      "section-label": "Our Expertise",
-      "section-title1": "What We",
-      "section-title2": "Deliver",
-      "section-body": "We bring decades of hands-on engineering and architectural leadership to every engagement - designing systems that are resilient, secure, and engineered for long-term growth.",
-      "service-item": {
-        "solution": {
-          "name": "Solution & System Architecture",
-          "description": "End-to-end architecture design tailored to your business context — scalable, secure blueprints that form the backbone of your digital platform."
-        },
-        "cloud": {
-          "name": "Cloud Transformation",
-          "description": "Strategic migration and modernisation across AWS, GCP, and Azure — multi-cloud architectures designed for performance, cost efficiency, and resilience."
-        },
-        "microservices": {
-          "name": "Microservices & Event-Driven Design",
-          "description": "Decompose monoliths, design domain-driven services, and build event-driven architectures that scale independently and evolve with your organisation."
-        },
-        "digital": {
-          "name": "Digital Modernisation",
-          "description": "Evolve legacy platforms into modern, maintainable systems — preserving business value while eliminating technical debt and unlocking new capability."
-        },
-        "dev-ops": {
-          "name": "DevOps & Platform Engineering",
-          "description": "CI/CD pipelines, infrastructure-as-code, observability platforms, and developer experience tooling that accelerate delivery and reduce operational risk."
-        },
-        "ai": {
-          "name": "AI-Enabled Solutions",
-          "description": "Integrate AI and machine learning into your products and operations — from architecture advisory to building production-grade, AI-powered systems at scale."
-        }
-      }
-    },
-    "approach": {
-      "section-label": "Our Approach",
-      "approach1-title1": "A Disciplined",
-      "approach1-title2": "Craft",
-      "section-body": "Every engagement follows a proven methodology — rigorous enough to produce consistent results, flexible enough to meet you where you are.",
-      "processSteps": {
-        "discovery": {
-          "title": "Discovery",
-          "description": "Deep-dive into your technology landscape, business context, constraints, and objectives to establish a shared foundation."
-        },
-        "design": {
-          "title": "Architect",
-          "description": "Produce rigorous architectural blueprints — decision records, trade-off analyses, and roadmaps with clear rationale."
-        },
-        "delivery": {
-          "title": "Deliver",
-          "description": "Hands-on implementation with embedded quality gates, iterative review cycles, and engineering excellence throughout."
-        },
-        "evolution": {
-          "title": "Evolve",
-          "description": "Ongoing advisory, observability review, and strategic guidance to ensure your platform continues to serve your ambitions."
-        }
-      }
-    }
+    "ai-architecture": "AI Architecture",
+    "retrieval-rag": "Retrieval & RAG",
+    "agentic-workflows": "Agentic Workflows",
+    "enterprise-integration": "Enterprise Integration",
+    "ai-data-platforms": "AI & Data Platforms",
+    "model-evaluation": "Model Evaluation",
+    "mlops-observability": "LLMOps & Observability",
+    "production-readiness": "Production Readiness"
   },
   "pageMeta": {
-    "home": { "title": "Marafis | Practical AI Engineering", "description": "Practical AI engineering grounded in enterprise architecture. Founder-led support for AI architecture, applications, integration, data platforms and modernisation." },
-    "services": { "title": "AI Engineering Services | Marafis", "description": "Explore Marafis services across AI architecture, AI application engineering, enterprise integration, AI and data platforms, and cloud and backend modernisation." },
-    "howWeWork": { "title": "How We Work | Marafis", "description": "Learn about Marafis’s collaborative, founder-led and FDE-inspired approach to practical AI engineering." },
-    "about": { "title": "About Marafis", "description": "Meet Marafis, a founder-led consultancy focused on practical AI engineering grounded in enterprise architecture." },
-    "insights": { "title": "AI Engineering Insights | Marafis", "description": "Read Marafis insights on AI engineering, enterprise architecture, integration, data platforms and cloud modernisation." },
-    "contact": { "title": "Contact Marafis", "description": "Contact Marafis to discuss a practical AI engineering or enterprise architecture challenge." },
-    "notFound": { "title": "Page Not Found | Marafis", "description": "The requested Marafis page could not be found." }
-  },
-  "pageContent": {
-    "interimLabel": "Page foundation in progress",
-    "services": { "title": "AI Engineering Services", "description": "Detailed service content will be added in a later approved milestone." },
-    "howWeWork": { "title": "How We Work", "description": "A collaborative, founder-led and FDE-inspired approach to practical AI engineering. Detailed content will follow in a later approved milestone." },
-    "about": { "title": "About Marafis", "description": "Verifiable founder experience and qualifications will be presented here in a later approved milestone." },
-    "contact": { "title": "Contact Marafis", "description": "For enquiries, email hello@marafis.com.", "emailCta": "Email Marafis" },
-    "notFound": { "title": "Page Not Found", "description": "The page you requested could not be found." }
+    "home": {
+      "title": "Marafis | Practical AI Engineering",
+      "description": "Your AI engineering partner, from idea to production. Individual-led AI architecture, application engineering, integration, data platforms and modernisation."
+    },
+    "services": {
+      "title": "AI Engineering Services | Marafis",
+      "description": "Six disciplines that compose into end-to-end AI engineering: applications, platforms, agents, modernisation, data and production operations."
+    },
+    "howWeWork": {
+      "title": "How We Work | Marafis",
+      "description": "Forward-deployed engineering in practice: six stages from discovery to handover, with the engineer who scopes the work doing the work."
+    },
+    "about": {
+      "title": "About Marafis",
+      "description": "Marafis is an individual-led AI engineering consultancy: architecture, delivery and handover led by the engineer doing the work."
+    },
+    "contact": {
+      "title": "Contact Marafis",
+      "description": "Discuss an AI use case, a stalled pilot or a platform that needs to support AI properly. Direct contact with the engineer."
+    },
+    "notFound": {
+      "title": "Page Not Found | Marafis",
+      "description": "The requested Marafis page could not be found."
+    }
   },
   "accessibility": {
     "skipToContent": "Skip to main content"
@@ -235,5 +423,634 @@
     "platform-engineering": "Platform Engineering",
     "digital-modernisation": "Digital Modernisation",
     "event-driven-architecture": "Event-Driven Architecture"
+  },
+  "services": {
+    "hub": {
+      "proposition": {
+        "label": "The practice",
+        "title1": "End-to-end AI engineering,",
+        "title2": "not a service menu",
+        "body": "Marafis can take a business problem from assessment to production. The six disciplines below are how that work is organised — you can engage one, or the whole path."
+      },
+      "router": {
+        "label": "Find your starting point",
+        "title1": "Where are you",
+        "title2": "now?",
+        "body": "Pick the sentence that sounds closest. It points to the discipline that usually fits — not a diagnosis.",
+        "legend": "Which of these sounds like you?",
+        "resultLabel": "Suggested next step",
+        "entryOfferLink": "Start with an AI Architecture & Readiness assessment",
+        "symptoms": {
+          "unsure": {
+            "label": "We want to use AI but do not know where to start.",
+            "answer": "Start with an assessment: the first move is to find which use case is genuinely worth building."
+          },
+          "prototype": {
+            "label": "We have a prototype that will not survive production.",
+            "answer": "That is application engineering: retrieval quality, evaluation and deliberate failure behaviour."
+          },
+          "sprawl": {
+            "label": "Every team is building its own AI stack.",
+            "answer": "That is platform work: shared retrieval, model access, governance and cost control."
+          },
+          "workflows": {
+            "label": "We want AI to execute multi-step business workflows.",
+            "answer": "That is agentic automation: tool contracts, permissions, human escalation and audit."
+          },
+          "platform": {
+            "label": "Our legacy platform cannot expose what AI needs.",
+            "answer": "That is modernisation: stable APIs, events and observability, delivered in increments."
+          },
+          "data": {
+            "label": "Our data is not trustworthy enough for AI.",
+            "answer": "That is data engineering: validation, lineage and retrieval-ready datasets."
+          },
+          "operations": {
+            "label": "Our AI is live, but quality and cost are drifting.",
+            "answer": "That is production operations: evaluation gates, tracing and cost control."
+          }
+        }
+      },
+      "list": {
+        "label": "The six services",
+        "title1": "Choose by",
+        "title2": "discipline",
+        "body": "Each page explains the problem, what we deliver, how we engineer it and where Google Cloud genuinely fits."
+      },
+      "integration": {
+        "label": "Cross-cutting capability",
+        "title1": "Enterprise",
+        "title2": "integration",
+        "body": "Integration is not a separate service here. It runs through application engineering and data engineering, because that is where AI meets the systems that already run your business.",
+        "points": {
+          "systems": "Connects to systems of record through their real interfaces, not through extracts.",
+          "contracts": "Treats APIs, events and schemas as contracts that are versioned and tested.",
+          "permissions": "Enforces identity and access rules at retrieval and action time, not in a prompt."
+        }
+      }
+    },
+    "detail": {
+      "ai-application-engineering": {
+        "name": "AI Application Engineering",
+        "summary": "AI features, assistants and copilots engineered for production — retrieval, evaluation and access control included.",
+        "hero": {
+          "eyebrow": "AI Application Engineering",
+          "title": "AI features that",
+          "titleEmphasis": "survive real users",
+          "sub": "Retrieval, evaluation and permissions engineered properly — so the assistant answers from the right sources, cites them, and behaves predictably when it cannot."
+        },
+        "problem": {
+          "heading": "The prototype worked. Production is harder.",
+          "body": "A notebook demo proves a model can answer. A production application has to answer from the right documents, respect who may see what, admit uncertainty and keep working when a model version changes.",
+          "points": [
+            "Answers are plausible but unverifiable — no grounding, no citations, no evaluation set.",
+            "Retrieval returns the wrong passages and prompt changes are used to compensate.",
+            "Permission rules live in the prompt instead of the retrieval layer, so access control cannot be enforced."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "One production capability at a time, with the measurement to prove it works.",
+          "items": [
+            {
+              "title": "Application architecture",
+              "body": "Service boundaries, model and provider separation, streaming and failure design, recorded as decisions."
+            },
+            {
+              "title": "Retrieval pipeline",
+              "body": "Chunking, hybrid search, re-ranking and metadata filters, tuned against a real evaluation set."
+            },
+            {
+              "title": "Evaluation harness",
+              "body": "A regression suite with baseline metrics, run before every prompt or model change."
+            },
+            {
+              "title": "Grounded answers with citations",
+              "body": "Responses that point to their sources and say so when the sources do not support an answer."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Evaluation first, retrieval before generation, and failure behaviour designed rather than discovered.",
+          "points": [
+            "Define what correct means and measure it before building the interface.",
+            "Treat the model as a swappable dependency behind a narrow interface.",
+            "Design refusal and degraded paths deliberately, not as an afterthought."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "The application meets your systems where they are.",
+          "points": [
+            "Authenticates through your identity provider and passes caller context into retrieval.",
+            "Calls your existing APIs through versioned contracts, with timeouts and retries.",
+            "Deploys into your cloud project and your observability stack."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "Chosen because it removes undifferentiated platform work, not because it is the only option."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Building an AI application?",
+          "body": "Bring the use case and the constraints. We will tell you what production actually requires.",
+          "label": "Discuss your AI application"
+        }
+      },
+      "ai-data-platforms": {
+        "name": "AI & Data Platforms",
+        "summary": "Shared, governed AI capability that many applications can build on — instead of five disconnected stacks.",
+        "hero": {
+          "eyebrow": "AI & Data Platforms",
+          "title": "One AI platform,",
+          "titleEmphasis": "not five prototypes",
+          "sub": "Shared retrieval, model access, governance and cost control — designed so the next team ships faster than the first."
+        },
+        "problem": {
+          "heading": "Every team is building its own AI stack",
+          "body": "When AI arrives team by team, each team solves retrieval, model access and evaluation differently. Cost becomes invisible, permissions drift apart, and nothing is reusable.",
+          "points": [
+            "Several retrieval implementations, none of them evaluated the same way.",
+            "Model access spread across ad-hoc keys with no quota or cost ownership.",
+            "No shared permission model, so each application re-invents access control."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "A platform with named consumers, not a framework nobody adopts.",
+          "items": [
+            {
+              "title": "Platform architecture",
+              "body": "Named consumers, capability boundaries and the decisions that constrain later teams."
+            },
+            {
+              "title": "Retrieval and knowledge layer",
+              "body": "A shared index with lifecycle management, filters and per-tenant boundaries."
+            },
+            {
+              "title": "Model access layer",
+              "body": "One way to call models, with routing, quotas and cost attribution."
+            },
+            {
+              "title": "Golden-path templates",
+              "body": "Templates that make the approved path easier than the workaround."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Designed for the second and third consumer, not for the first demo.",
+          "points": [
+            "Keep the model provider behind the platform boundary so models can change.",
+            "Expose stable contracts instead of leaking vendor SDKs to application teams.",
+            "Instrument cost and quotas from the first week, not after the first invoice."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "The platform is the integration surface that applications consume.",
+          "points": [
+            "Connects to existing single sign-on, data catalogues and change management.",
+            "Publishes retrieval and model access as versioned internal contracts.",
+            "Keeps tenant and permission boundaries visible to consumers."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "BigQuery and Vertex AI provide the governed substrate; the platform decides how it is consumed."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Standing up an AI platform?",
+          "body": "Start with who will consume it and what they must not re-implement.",
+          "label": "Discuss your AI platform"
+        }
+      },
+      "ai-agents-automation": {
+        "name": "AI Agents & Automation",
+        "summary": "Multi-step workflows that complete safely — with tool contracts, permissions, human escalation and audit.",
+        "hero": {
+          "eyebrow": "AI Agents & Automation",
+          "title": "Agents that finish",
+          "titleEmphasis": "the work",
+          "sub": "Bounded workflows, explicit tool contracts and human escalation — designed for the day something goes wrong."
+        },
+        "problem": {
+          "heading": "Agents demo well and fail operationally",
+          "body": "An agent produces a convincing transcript, then meets production: a tool returns an error nobody handles, the action needs a permission the agent does not have, and nobody can reconstruct what happened.",
+          "points": [
+            "Tool failures and retries are undefined, so partial actions are left behind.",
+            "The agent holds more permission than the decision it is making justifies.",
+            "There is no human approval point where the workflow actually needs one."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "One bounded workflow, engineered end to end.",
+          "items": [
+            {
+              "title": "Workflow decomposition",
+              "body": "The process mapped with its decision points, failure modes and approval gates."
+            },
+            {
+              "title": "Agent architecture",
+              "body": "Where the model decides and where deterministic code decides — deliberately separated."
+            },
+            {
+              "title": "Tool contract layer",
+              "body": "Versioned tools with explicit error semantics and idempotent behaviour."
+            },
+            {
+              "title": "Human-in-the-loop and audit",
+              "body": "Approval paths, action limits and a replayable record of every run."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Model the business process before the model.",
+          "points": [
+            "Prefer deterministic code; use the model only where judgement is genuinely needed.",
+            "Design the escalation path as a first-class flow, not an exception handler.",
+            "Make every run replayable so failures can be explained, not guessed at."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "Agents act inside your systems, under your rules.",
+          "points": [
+            "Actions run through permissioned APIs, never ambient super-user credentials.",
+            "Reads and writes to CRM, ERP, ticketing and document systems.",
+            "Emits audit events into your existing logging and case tooling."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "Vertex AI and Gemini for reasoning; Cloud Run, Pub/Sub and Firestore for tools, coordination and state."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Automating a workflow?",
+          "body": "Bring the process and its exception cases. Those decide whether agents are the right tool.",
+          "label": "Discuss an agentic workflow"
+        }
+      },
+      "platform-modernisation": {
+        "name": "Platform Modernisation",
+        "summary": "Incremental modernisation that creates the APIs, events and observability AI needs — without a rewrite.",
+        "hero": {
+          "eyebrow": "Platform Modernisation",
+          "title": "Modernise towards",
+          "titleEmphasis": "something",
+          "sub": "Incremental, reversible migrations that give AI the interfaces, observability and release discipline it needs."
+        },
+        "problem": {
+          "heading": "AI exposes platform debt",
+          "body": "AI needs stable APIs, event feeds and observability. Legacy platforms were not built for that, and a big-bang rewrite is rarely affordable or politically survivable.",
+          "points": [
+            "Critical logic sits behind interfaces nobody can describe confidently.",
+            "Releases are manual, so observability and rollback are guesswork.",
+            "Integration points exist as one-off extracts rather than contracts."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "A path where every increment ships and can be reversed.",
+          "items": [
+            {
+              "title": "Current-state assessment",
+              "body": "A dependency map and an honest view of what is load-bearing."
+            },
+            {
+              "title": "Target architecture and sequencing",
+              "body": "The modernisation path, ordered by business value rather than technical tidiness."
+            },
+            {
+              "title": "API and event enablement",
+              "body": "The seams AI needs, exposed as versioned contracts."
+            },
+            {
+              "title": "Delivery baseline",
+              "body": "Pipeline, environments and observability established as the new normal."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Strangle the legacy path; never rewrite it in one step.",
+          "points": [
+            "Keep the old path working until the new one is proven in production.",
+            "Choose the first increment for business value, not architectural purity.",
+            "Measure before and after so the case survives scrutiny."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "This service is integration work: it creates the contracts other services consume.",
+          "points": [
+            "Meets hybrid estates where they are rather than forcing a single cloud.",
+            "Preserves systems of record while adding modern interfaces in front of them.",
+            "Makes permissions and identity explicit at every new boundary."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "Cloud Run, GKE and Cloud Build for workloads and delivery — alongside whatever the estate already runs."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Blocked by your platform?",
+          "body": "Start with the interfaces AI needs, not with the tidiest boundary.",
+          "label": "Assess your modernisation path"
+        }
+      },
+      "data-engineering": {
+        "name": "Data Engineering",
+        "summary": "Validated, lineage-tracked pipelines that make AI answers correct and defensible.",
+        "hero": {
+          "eyebrow": "Data Engineering",
+          "title": "If the data is wrong,",
+          "titleEmphasis": "the AI is wrong",
+          "sub": "Pipelines with validation, lineage and incremental refresh — so retrieval returns what is true, not what happens to be indexed."
+        },
+        "problem": {
+          "heading": "The answer is wrong because the source is wrong",
+          "body": "Most bad AI answers are data defects: stale extracts, duplicates, undocumented transformations and no lineage. Prompt tuning cannot repair a broken source.",
+          "points": [
+            "Extracts run on schedules nobody owns, with no idea how stale they are.",
+            "Duplicates and conflicting records are resolved differently in every team.",
+            "No lineage, so a wrong answer cannot be traced back to its origin."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "Pipelines that are trusted because their failures are visible.",
+          "items": [
+            {
+              "title": "Source inventory and contracts",
+              "body": "What exists, who owns it and what guarantees are realistic."
+            },
+            {
+              "title": "Pipelines with quality gates",
+              "body": "Validation at ingestion, with alerting when expectations fail."
+            },
+            {
+              "title": "Lineage and documentation",
+              "body": "Every derived value traceable to its source and transformation."
+            },
+            {
+              "title": "Retrieval-ready datasets",
+              "body": "Chunking, incremental refresh and metadata that retrieval can filter on."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Validate at ingestion, not in the report.",
+          "points": [
+            "Make pipelines idempotent and replayable before adding volume.",
+            "Model for retrieval and evaluation from the start.",
+            "Treat data contracts with source owners as a deliverable."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "Where enterprise integration becomes data reality.",
+          "points": [
+            "Connects to ERP, CRM, billing and document systems through agreed contracts.",
+            "Replaces one-off extracts with owned, monitored interfaces.",
+            "Publishes freshness and quality signals other teams can consume."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "BigQuery, Dataflow and Pub/Sub for modelling and movement; Dataplex for catalogue and lineage."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Distrusting your data?",
+          "body": "Start with the dataset behind the failing use case, not the whole estate.",
+          "label": "Discuss your data foundation"
+        }
+      },
+      "production-ai-operations": {
+        "name": "Production AI Operations",
+        "summary": "Evaluation gates, tracing and cost control — the discipline that keeps a working AI system working.",
+        "hero": {
+          "eyebrow": "Production AI Operations",
+          "title": "AI in production is",
+          "titleEmphasis": "an operations problem",
+          "sub": "Quality drifts silently, cost arrives with the invoice, and model changes shift behaviour. We make all three measurable."
+        },
+        "problem": {
+          "heading": "It launched. Nobody knows if it still works.",
+          "body": "After launch, behaviour changes without warning: prompts, models, data and usage drift. Without a baseline, teams learn about problems from users rather than from signals.",
+          "points": [
+            "No evaluation baseline, so a regression is invisible until it becomes a complaint.",
+            "Cost per decision is unknown until the monthly invoice arrives.",
+            "No runbook, so every incident is diagnosed from scratch."
+          ]
+        },
+        "deliverables": {
+          "heading": "What we deliver",
+          "intro": "The operating discipline that most AI projects skip.",
+          "items": [
+            {
+              "title": "Evaluation suite and release gate",
+              "body": "Regression datasets, thresholds and a gate that is allowed to say no."
+            },
+            {
+              "title": "Monitoring and tracing",
+              "body": "Quality, latency and error signals, with traces that let a failure be reconstructed."
+            },
+            {
+              "title": "Cost model",
+              "body": "Cost per feature and per decision, attributed and watched."
+            },
+            {
+              "title": "Runbook and governance pack",
+              "body": "Incident response, rollback and the documentation auditors ask for."
+            }
+          ]
+        },
+        "approach": {
+          "heading": "How we engineer it",
+          "body": "Evaluation is a release gate, not a report.",
+          "points": [
+            "Alert on quality, not only on availability.",
+            "Track cost like latency, per feature and per decision.",
+            "Document for the auditor as well as the engineer."
+          ]
+        },
+        "integration": {
+          "heading": "Enterprise integration",
+          "body": "Operations that watch the whole path, not just the model.",
+          "points": [
+            "Monitors the APIs and data feeds the AI depends on.",
+            "Plugs into existing incident and change processes.",
+            "Feeds findings back into data and retrieval work."
+          ]
+        },
+        "gcp": {
+          "heading": "Where Google Cloud fits",
+          "body": "Vertex AI evaluation, Cloud Monitoring, Cloud Logging, Cloud Trace and BigQuery for analysis."
+        },
+        "related": {
+          "heading": "Where this connects"
+        },
+        "cta": {
+          "heading": "Already live?",
+          "body": "Bring the current quality and cost picture. We will tell you what is missing.",
+          "label": "Review your production AI"
+        }
+      }
+    }
+  },
+  "credibility": {
+    "preview": {
+      "label": "Technical credibility",
+      "title1": "How we show our",
+      "title2": "engineering",
+      "body": "We do not publish fabricated case studies. We publish reference architectures: how we would build it, what we would measure and why.",
+      "note": "Each figure is a reference architecture — illustrative engineering, not client work."
+    },
+    "artefacts": {
+      "rag": {
+        "title": "Reference RAG architecture",
+        "body": "Retrieval, grounding, citations and an evaluation gate — with permissions enforced at retrieval time."
+      },
+      "agents": {
+        "title": "Reference agent workflow",
+        "body": "Tool contracts, state, human escalation and an audit trail for multi-step automation."
+      },
+      "data-pipeline": {
+        "title": "Reference data pipeline",
+        "body": "Validation, lineage and incremental index refresh before anything reaches an AI system."
+      },
+      "operations": {
+        "title": "Reference operations blueprint",
+        "body": "Evaluation gate, telemetry, cost attribution, rollback and a runbook."
+      }
+    }
+  },
+  "common": {
+    "referenceLabel": "Reference architecture — illustrative, not client work",
+    "referenceArchitecture": "Reference architecture",
+    "referenceHeading": "How this is engineered",
+    "theProblem": "The problem",
+    "whatWeDeliver": "What we deliver",
+    "howWeEngineer": "How we engineer it",
+    "integration": "Enterprise integration",
+    "gcpLabel": "Google Cloud where it fits"
+  },
+  "howWeWork": {
+    "fde": {
+      "label": "Delivery model",
+      "title1": "Forward-deployed",
+      "title2": "engineering",
+      "body": "Forward-deployed engineering means we work inside your environment, on your systems, alongside your team — rather than handing over a document and leaving. It is an approach, not a job title.",
+      "points": {
+        "embedded": {
+          "title": "Inside your environment",
+          "body": "Your repositories, your cloud project, your ticket queue and your review process. The work happens where the system lives."
+        },
+        "direct": {
+          "title": "Direct access to the engineer",
+          "body": "The person making the architectural decisions is the person you speak to. No account layer, no relay."
+        },
+        "accountable": {
+          "title": "Accountable to production",
+          "body": "The work is organised so that it ends with the system running in production and your team able to operate it."
+        }
+      },
+      "note": "We describe how we work, not what we promise contractually. Scope, responsibilities and exit criteria are agreed per engagement."
+    }
+  },
+  "about": {
+    "practice": {
+      "label": "How the practice is shaped",
+      "title1": "Individual-led,",
+      "title2": "deliberately",
+      "body": "Marafis is small by design. You work with the engineer who does the work; specialists are added when an engagement genuinely needs them.",
+      "points": {
+        "led": {
+          "title": "Led by the engineer doing the work",
+          "body": "Assessment, architecture, code and handover are delivered by the same person, so nothing is lost in translation."
+        },
+        "specialists": {
+          "title": "Specialists when needed",
+          "body": "For broader engagements, Marafis brings in specialist engineers for the capability the engagement needs — always under the same accountability."
+        },
+        "access": {
+          "title": "Direct engagement",
+          "body": "No intermediary layer. Decisions are made in conversations with the people implementing them."
+        }
+      }
+    }
+  },
+  "contact": {
+    "form": {
+      "label": "Start a conversation",
+      "title1": "Tell us where",
+      "title2": "you are",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company (optional)",
+      "service": "Which service is closest?",
+      "serviceUnsure": "Not sure yet — help me choose",
+      "message": "What are you trying to solve?",
+      "hint": "A few sentences is enough: the problem, the systems involved, and what has already been tried.",
+      "submit": "Send enquiry",
+      "emailFallback": "Or email hello@marafis.com directly",
+      "statusSending": "Sending…",
+      "statusSent": "Thank you — your enquiry has been sent.",
+      "statusMailto": "Your email client should open with the enquiry. If it did not, write to hello@marafis.com.",
+      "statusError": "Something went wrong sending the form. Please email hello@marafis.com instead.",
+      "errors": {
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email address.",
+        "message": "Please give us at least a couple of sentences (20 characters)."
+      }
+    }
+  },
+  "seo": {
+    "services": {
+      "ai-application-engineering": {
+        "title": "AI Application Engineering | Marafis",
+        "description": "Production AI applications: retrieval, evaluation and access control engineered properly — built by the engineer who scopes the work."
+      },
+      "ai-data-platforms": {
+        "title": "AI & Data Platforms | Marafis",
+        "description": "A shared, governed AI platform: retrieval, model access, permissions and cost control designed for multiple application teams."
+      },
+      "ai-agents-automation": {
+        "title": "AI Agents & Automation | Marafis",
+        "description": "Agentic workflows with tool contracts, permissions, human escalation and audit — engineered to complete real business processes."
+      },
+      "platform-modernisation": {
+        "title": "Platform Modernisation | Marafis",
+        "description": "Incremental, reversible modernisation that creates the APIs, events and observability AI needs — without a rewrite."
+      },
+      "data-engineering": {
+        "title": "Data Engineering | Marafis",
+        "description": "Validated, lineage-tracked pipelines and retrieval-ready datasets that make AI answers correct and defensible."
+      },
+      "production-ai-operations": {
+        "title": "Production AI Operations | Marafis",
+        "description": "Evaluation gates, tracing, cost control and runbooks that keep a live AI system working — and prove it still does."
+      }
+    }
   }
 }

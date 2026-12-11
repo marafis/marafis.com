@@ -1,27 +1,41 @@
-<section id="services">
+<section id="services" [class.services--flush]="!showHeader">
   <div class="container">
-
-    <div class="services-header">
-      <div mrfReveal="up">
-        <div class="section-label">{{"sections.services.section-label" | translate}}</div>
-        <h2 class="section-title">{{"sections.services.section-title1" | translate}} <em>{{"sections.services.section-title2" | translate}}</em></h2>
+    @if (showHeader) {
+      <div class="services-header">
+        <div mrfReveal="up">
+          <div class="section-label">{{ "sections.services.section-label" | translate }}</div>
+          <h2 class="section-title">
+            {{ "sections.services.section-title1" | translate }}
+            <em>{{ "sections.services.section-title2" | translate }}</em>
+          </h2>
+        </div>
+        <p class="section-body" mrfReveal="up" [revealDelay]="0.15">
+          {{ "sections.services.section-body" | translate }}
+        </p>
       </div>
-      <p class="section-body" mrfReveal="up" [revealDelay]="0.15">
-        {{"sections.services.section-body" | translate}}
-      </p>
-    </div>
+    }
 
     <div class="services-grid">
-      @for (service of content.services; track service.number; let i = $index) {
+      @for (service of items; track service.number; let i = $index) {
         <div class="service-card" mrfReveal="up" [revealDelay]="(i % 3) * 0.1">
           <span class="service-num">{{ service.number }}</span>
           <div class="service-icon" [innerHTML]="safeIcon(service)"></div>
-          <div class="service-name">{{ service.name | translate}}</div>
-          <p class="service-desc">{{ service.description  | translate}}</p>
-          <div class="service-arrow">Explore &#8594;</div>
+          <div class="service-name">{{ service.nameKey | translate }}</div>
+          <p class="service-desc">{{ service.summaryKey | translate }}</p>
+          <div class="service-arrow">{{ "sections.services.explore" | translate }} &#8594;</div>
         </div>
       }
     </div>
 
+    @if (showLink) {
+      <div class="services-footer">
+        <a
+          class="services-link"
+          [routerLink]="localeRouting.equivalentUrl('/services', localeRouting.currentLocale())">
+          {{ "sections.services.view-all" | translate }}
+          <span aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+    }
   </div>
 </section>

@@ -1,75 +1,59 @@
 import { Route, Routes } from '@angular/router';
 import { localeResolver, pageMetadataResolver } from '@core/services/locale-routing.service';
+import { serviceMetadataResolver } from '@core/resolvers/service-metadata.resolver';
+import { serviceSlugGuard } from '@core/guards/service-slug.guard';
 
 type Locale = 'en' | 'nl' | 'de';
-type PageKey = 'home' | 'services' | 'howWeWork' | 'about' | 'insights' | 'contact' | 'notFound';
+type PageKey = 'home' | 'services' | 'howWeWork' | 'about' | 'contact' | 'notFound';
 
-function page(path: string, key: PageKey): Route {
+/** Every localized page carries its own SEO metadata keys. */
+function meta(pageKey: PageKey) {
+  return {
+    pageKey,
+    titleKey: `pageMeta.${pageKey}.title`,
+    descriptionKey: `pageMeta.${pageKey}.description`,
+  };
+}
+
+function page(path: string, key: PageKey, component: Route['loadComponent']): Route {
   return {
     path,
-    loadComponent: () => import('./pages/route-placeholder/route-placeholder.component')
-      .then(module => module.RoutePlaceholderComponent),
-    data: {
-      pageKey: key,
-      titleKey: `pageMeta.${key}.title`,
-      descriptionKey: `pageMeta.${key}.description`,
-    },
+    loadComponent: component,
+    data: meta(key),
     resolve: { metadata: pageMetadataResolver },
   };
 }
 
 function localeRoutes(locale: Locale, prefix: string): Route {
-  const children: Routes = [
+  const children: Route[] = [
+    page('', 'home', () =>
+      import('@pages/home/home.component').then(module => module.HomeComponent),
+    ),
+    page('services', 'services', () =>
+      import('@pages/services/services.component').then(module => module.ServicesPageComponent),
+    ),
     {
-      path: '',
-      pathMatch: 'full',
-      loadComponent: () => import('./pages/home/home.component').then(module => module.HomeComponent),
-      data: {
-        pageKey: 'home',
-        titleKey: 'pageMeta.home.title',
-        descriptionKey: 'pageMeta.home.description',
-      },
-      resolve: { metadata: pageMetadataResolver },
+      path: 'services/:slug',
+      loadComponent: () =>
+        import('@pages/services/service-detail.component')
+          .then(module => module.ServiceDetailPageComponent),
+      canMatch: [serviceSlugGuard],
+      data: { pageKey: 'service' },
+      resolve: { metadata: serviceMetadataResolver },
     },
-    page('services', 'services'),
-    page('how-we-work', 'howWeWork'),
-    page('about', 'about'),
-    {
-      path: 'insights',
-      loadComponent: () => import('@pages/blog/blog-index.component')
-        .then(module => module.BlogIndexComponent),
-      data: {
-        pageKey: 'insights',
-        titleKey: 'pageMeta.insights.title',
-        descriptionKey: 'pageMeta.insights.description',
-      },
-      resolve: { metadata: pageMetadataResolver },
-    },
-    {
-      path: 'insights/:category',
-      loadComponent: () => import('@pages/blog/blog-index.component')
-        .then(module => module.BlogIndexComponent),
-      data: {
-        pageKey: 'insights',
-        titleKey: 'pageMeta.insights.title',
-        descriptionKey: 'pageMeta.insights.description',
-      },
-      resolve: { metadata: pageMetadataResolver },
-    },
-    // CMS article routes remain English-only until real translations are confirmed.
-    ...(locale === 'en' ? [{
-      path: 'insights/:category/:slug',
-      loadComponent: () => import('@pages/blog/common/article-details/article-details')
-        .then(module => module.ArticleDetails),
-      data: {
-        pageKey: 'insights',
-        titleKey: 'pageMeta.insights.title',
-        descriptionKey: 'pageMeta.insights.description',
-      },
-      resolve: { metadata: pageMetadataResolver },
-    } satisfies Route] : []),
-    page('contact', 'contact'),
-    page('**', 'notFound'),
+    page('how-we-work', 'howWeWork', () =>
+      import('@pages/how-we-work/how-we-work.component')
+        .then(module => module.HowWeWorkPageComponent),
+    ),
+    page('about', 'about', () =>
+      import('@pages/about/about.component').then(module => module.AboutPageComponent),
+    ),
+    page('contact', 'contact', () =>
+      import('@pages/contact/contact.component').then(module => module.ContactPageComponent),
+    ),
+    page('**', 'notFound', () =>
+      import('@pages/not-found/not-found.component').then(module => module.NotFoundPageComponent),
+    ),
   ];
 
   return {

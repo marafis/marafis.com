@@ -1,0 +1,84 @@
+@use 'variables' as *;
+
+:host {
+  display: block;
+}
+
+.entry {
+  padding: clamp(3.5rem, 7vw, 5.5rem) 0;
+  background: $black-2;
+  border-top: 0.5px solid $gold-line;
+  border-bottom: 0.5px solid $gold-line;
+}
+
+.entry__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 5rem;
+  align-items: start;
+
+  @include responsive($bp-laptop) {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.entry__cta {
+  margin-top: 1.75rem;
+}
+
+.entry__panel {
+  padding: 2rem;
+  border: 0.5px solid $gold-line;
+  background: rgba(201, 168, 76, 0.02);
+}
+
+.entry__heading {
+  font-family: $font-sans;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $gold;
+  margin: 0 0 1.25rem;
+}
+
+.entry__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    font-family: $font-sans;
+    font-size: 0.85rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: $white-dim;
+  }
+}
+
+.entry__dot {
+  width: 5px;
+  height: 5px;
+  margin-top: 0.55rem;
+  background: $gold;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.entry__note {
+  margin: 1.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 0.5px solid $gold-line;
+  font-family: $font-sans;
+  font-size: 0.75rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: $white-dim;
+}

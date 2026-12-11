@@ -10,6 +10,120 @@ export type MarafisLocale = 'en' | 'nl' | 'de';
 const SUPPORTED_LOCALES: readonly MarafisLocale[] = ['en', 'nl', 'de'];
 const CANONICAL_ORIGIN = 'https://marafis.com';
 
+/** Injection-context services, captured at resolver level and passed in. */
+export interface MetadataContext {
+  document: Document;
+  meta: Meta;
+  title: Title;
+}
+
+/** Absolute URLs for the same page in every supported locale. */
+function alternateUrls(relativePath: string) {
+  const path = relativePath === '/' ? '' : relativePath;
+  return {
+    en: path === '' ? '/' : path,
+    nl: path === '' ? '/nl/' : `/nl${path}`,
+    de: path === '' ? '/de/' : `/de${path}`,
+  } as Record<MarafisLocale, string>;
+}
+
+/**
+ * Writes title, description, social tags, canonical URL and hreflang
+ * alternates for the current route. Shared by the static page resolver and the
+ * service-page resolver so both behave identically.
+ *
+ * Takes its dependencies as arguments (rather than injecting) because it is
+ * called from resolver callbacks, which run outside the injection context.
+ */
+export function applyPageMetadata(
+  ctx: MetadataContext,
+  options: {
+    title: string;
+    description: string;
+    relativePath: string;
+    locale: MarafisLocale;
+    isNotFound?: boolean;
+  },
+): { canonicalUrl: string } {
+  const { document, meta } = ctx;
+  const { title, description, relativePath, locale, isNotFound } = options;
+
+  ctx.title.setTitle(title);
+  meta.updateTag({ name: 'description', content: description });
+  meta.updateTag({ property: 'og:title', content: title });
+  meta.updateTag({ property: 'og:description', content: description });
+  meta.updateTag({ name: 'twitter:title', content: title });
+  meta.updateTag({ name: 'twitter:description', content: description });
+
+  const head = document.head;
+  const clearTag = (selector: string) => head.querySelectorAll(selector).forEach(tag => tag.remove());
+
+  if (isNotFound) {
+    clearTag('link[rel="canonical"]');
+    clearTag('link[rel="alternate"][hreflang]');
+    meta.removeTag('property="og:url"');
+    meta.updateTag({ name: 'robots', content: 'noindex,follow' });
+    return { canonicalUrl: `${CANONICAL_ORIGIN}${relativePath}` };
+  }
+
+  meta.removeTag('name="robots"');
+
+  const localizedHome = relativePath === '/' && locale !== 'en';
+  const canonicalPath = localizedHome
+    ? `/${locale}/`
+    : locale === 'en'
+      ? relativePath
+      : `/${locale}${relativePath}`;
+  const canonicalUrl = `${CANONICAL_ORIGIN}${canonicalPath}`;
+
+  let canonicalLink = head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!canonicalLink) {
+    canonicalLink = document.createElement('link');
+    canonicalLink.rel = 'canonical';
+    head.appendChild(canonicalLink);
+  }
+  canonicalLink.href = canonicalUrl;
+  meta.updateTag({ property: 'og:url', content: canonicalUrl });
+
+  // hreflang: identical slugs in every locale, so the mapping is mechanical.
+  clearTag('link[rel="alternate"][hreflang]');
+  const alternates = alternateUrls(relativePath);
+  (['en', 'nl', 'de'] as MarafisLocale[]).forEach(code => {
+    const link = document.createElement('link');
+    link.rel = 'alternate';
+    link.hreflang = code;
+    link.href = `${CANONICAL_ORIGIN}${alternates[code]}`;
+    head.appendChild(link);
+  });
+  const defaultLink = document.createElement('link');
+  defaultLink.rel = 'alternate';
+  defaultLink.hreflang = 'x-default';
+  defaultLink.href = `${CANONICAL_ORIGIN}${alternates.en}`;
+  head.appendChild(defaultLink);
+
+  return { canonicalUrl };
+}
+
+/** Path segments relative to the locale root, e.g. `/services/ai-data-platforms`. */
+export function relativePathFromRoute(segments: readonly string[]): {
+  relativePath: string;
+  locale: MarafisLocale;
+} {
+  const first = segments[0];
+  const locale: MarafisLocale = first === 'nl' || first === 'de' ? first : 'en';
+  const rest = locale === 'en' ? segments : segments.slice(1);
+  const relativePath = rest.length === 0 ? '/' : `/${rest.join('/')}`;
+  return { relativePath, locale };
+}
+
+export function metadataContext(): MetadataContext {
+  return {
+    document: inject(DOCUMENT),
+    meta: inject(Meta),
+    title: inject(Title),
+  };
+}
+
 @Injectable({ providedIn: 'root' })
 export class LocaleRoutingService {
   private readonly translate = inject(TranslateService);
@@ -58,13 +172,6 @@ export class LocaleRoutingService {
       segments.shift();
     }
 
-    // Article detail pages are currently English-only. Keep the category when
-    // switching away from English, and never manufacture a translated slug.
-    const articleDetail = segments[0] === 'insights' && segments.length > 2;
-    if (articleDetail && (currentLocale !== 'en' || targetLocale !== 'en')) {
-      segments.splice(2);
-    }
-
     const localizedPath = segments.length === 0
       ? (targetLocale === 'en' ? '/' : `/${targetLocale}/`)
       : `/${(targetLocale === 'en' ? segments : [targetLocale, ...segments]).join('/')}`;
@@ -79,50 +186,37 @@ export const localeResolver: ResolveFn<boolean> = route => {
 };
 
 export const pageMetadataResolver: ResolveFn<boolean> = route => {
-  const document = inject(DOCUMENT);
+  // Captured here, while the injection context is still active.
+  const ctx = metadataContext();
   const translate = inject(TranslateService);
-  const title = inject(Title);
-  const meta = inject(Meta);
   const titleKey = route.data['titleKey'] as string;
   const descriptionKey = route.data['descriptionKey'] as string;
+  const isNotFound = route.data['pageKey'] === 'notFound';
+
+  const segments = route.pathFromRoot
+    .flatMap(snapshot => snapshot.url.map(segment => segment.path))
+    .filter(Boolean);
+  const { relativePath, locale } = relativePathFromRoute(segments);
+
+  if (isNotFound) {
+    applyPageMetadata(ctx, {
+      title: 'Page Not Found | Marafis',
+      description: '',
+      relativePath,
+      locale,
+      isNotFound: true,
+    });
+    return of(true);
+  }
 
   return translate.get([titleKey, descriptionKey]).pipe(
     tap(translations => {
-      const pageTitle = translations[titleKey] as string;
-      const description = translations[descriptionKey] as string;
-      title.setTitle(pageTitle);
-      meta.updateTag({ name: 'description', content: description });
-      meta.updateTag({ property: 'og:title', content: pageTitle });
-      meta.updateTag({ property: 'og:description', content: description });
-      meta.updateTag({ name: 'twitter:title', content: pageTitle });
-      meta.updateTag({ name: 'twitter:description', content: description });
-
-      if (route.data['pageKey'] === 'notFound') {
-        document.head.querySelector('link[rel="canonical"]')?.remove();
-        meta.removeTag('property="og:url"');
-        meta.updateTag({ name: 'robots', content: 'noindex,follow' });
-        return;
-      }
-
-      meta.removeTag('name="robots"');
-      const pathSegments = route.pathFromRoot
-        .flatMap(snapshot => snapshot.url.map(segment => segment.path))
-        .filter(Boolean)
-        .map(segment => encodeURIComponent(segment));
-      const localizedHome = pathSegments.length === 1
-        && (pathSegments[0] === 'nl' || pathSegments[0] === 'de');
-      const canonicalPath = pathSegments.length === 0
-        ? '/'
-        : `/${pathSegments.join('/')}${localizedHome ? '/' : ''}`;
-      const canonicalUrl = `${CANONICAL_ORIGIN}${canonicalPath}`;
-      let canonicalLink = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-      if (!canonicalLink) {
-        canonicalLink = document.createElement('link');
-        canonicalLink.rel = 'canonical';
-        document.head.appendChild(canonicalLink);
-      }
-      canonicalLink.href = canonicalUrl;
-      meta.updateTag({ property: 'og:url', content: canonicalUrl });
+      applyPageMetadata(ctx, {
+        title: translations[titleKey] as string,
+        description: translations[descriptionKey] as string,
+        relativePath,
+        locale,
+      });
     }),
     map(() => true),
   );

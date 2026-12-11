@@ -1,0 +1,36 @@
+<section class="not-found" aria-labelledby="not-found-title">
+  <div class="not-found__veil" aria-hidden="true"></div>
+  <div class="not-found__grid" aria-hidden="true"></div>
+
+  <svg class="not-found__corner not-found__corner--tl" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <path d="M0 60 V0 H60" stroke="#C9A84C" stroke-width="0.5"/>
+    <path d="M0 40 V20 H20" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+    <rect x="0" y="0" width="4" height="4" fill="#C9A84C"/>
+  </svg>
+  <svg class="not-found__corner not-found__corner--br" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <path d="M60 0 V60 H0" stroke="#C9A84C" stroke-width="0.5"/>
+    <path d="M60 20 V40 H40" stroke="#C9A84C" stroke-width="0.5" opacity="0.5"/>
+    <rect x="56" y="56" width="4" height="4" fill="#C9A84C"/>
+  </svg>
+
+  <div class="container not-found__inner">
+    <p class="not-found__eyebrow">{{ 'pages.notFound.eyebrow' | translate }}</p>
+    <h1 id="not-found-title" class="not-found__title">
+      {{ 'pages.notFound.title' | translate }}
+    </h1>
+
+    <div class="not-found__rule" aria-hidden="true">
+      <span class="not-found__rule-line"></span>
+      <span class="not-found__rule-diamond"></span>
+      <span class="not-found__rule-line"></span>
+    </div>
+
+    <p class="not-found__body">{{ 'pages.notFound.body' | translate }}</p>
+
+    <a
+      class="btn-primary"
+      [routerLink]="localeRouting.equivalentUrl('/', localeRouting.currentLocale())">
+      {{ 'pages.notFound.cta' | translate }}
+    </a>
+  </div>
+</section>
